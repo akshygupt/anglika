@@ -1,0 +1,83 @@
+{
+  "id": "conditions",
+  "level": "B1",
+  "title": "Αν…",
+  "image": "which",
+  "words": [
+    {"en": "if", "el": "αν", "image": "why", "example": "If it rains, I will stay home.", "exampleEl": "Αν βρέξει, θα μείνω σπίτι."},
+    {"en": "unless", "el": "εκτός αν", "image": "never", "example": "I won't go unless you come.", "exampleEl": "Δεν θα πάω, εκτός αν έρθεις."},
+    {"en": "lottery", "el": "το λαχείο", "image": "lottery", "example": "Imagine winning the lottery!", "exampleEl": "Φαντάσου να κερδίζεις το λαχείο!"},
+    {"en": "probably", "el": "πιθανότατα", "image": "how", "example": "She will probably be late.", "exampleEl": "Πιθανότατα θα αργήσει."},
+    {"en": "decide", "el": "αποφασίζω", "image": "reason", "example": "We have to decide today.", "exampleEl": "Πρέπει να αποφασίσουμε σήμερα."},
+    {"en": "chance", "el": "η ευκαιρία", "image": "chance", "example": "This is your chance.", "exampleEl": "Αυτή είναι η ευκαιρία σου."},
+    {"en": "dream", "el": "το όνειρο", "image": "dream", "example": "My dream is to see Paris.", "exampleEl": "Το όνειρό μου είναι να δω το Παρίσι."},
+    {"en": "wish", "el": "η ευχή", "image": "wish", "example": "Close your eyes and make a wish.", "exampleEl": "Κλείσε τα μάτια σου και κάνε μια ευχή."},
+    {"en": "worry", "el": "ανησυχώ", "image": "worry", "example": "Don't worry about me.", "exampleEl": "Μην ανησυχείς για μένα."},
+    {"en": "promise", "el": "υπόσχομαι", "image": "promise", "example": "I promise to call you.", "exampleEl": "Υπόσχομαι να σου τηλεφωνήσω."}
+  ],
+  "phrases": [
+    {"en": "What will you do if it rains?", "el": "Τι θα κάνεις αν βρέξει;"},
+    {"en": "If I were you, I would wait.", "el": "Στη θέση σου, θα περίμενα."},
+    {"en": "I would love to!", "el": "Θα το ήθελα πολύ!"},
+    {"en": "It is up to you.", "el": "Από σένα εξαρτάται."},
+    {"en": "Let's hope for the best.", "el": "Ας ελπίσουμε για το καλύτερο."}
+  ],
+  "build": [
+    {
+      "frame": "If it rains, we will ….",
+      "options": [
+        {"en": "stay at home", "el": "Αν βρέξει, θα μείνουμε στο σπίτι."},
+        {"en": "watch a film", "el": "Αν βρέξει, θα δούμε μια ταινία."},
+        {"en": "take a taxi", "el": "Αν βρέξει, θα πάρουμε ταξί."},
+        {"en": "go another day", "el": "Αν βρέξει, θα πάμε άλλη μέρα."}
+      ]
+    },
+    {
+      "frame": "If I had more time, I would ….",
+      "options": [
+        {"en": "travel", "el": "Αν είχα περισσότερο χρόνο, θα ταξίδευα."},
+        {"en": "read more books", "el": "Αν είχα περισσότερο χρόνο, θα διάβαζα περισσότερα βιβλία."},
+        {"en": "learn to dance", "el": "Αν είχα περισσότερο χρόνο, θα μάθαινα να χορεύω."},
+        {"en": "visit you often", "el": "Αν είχα περισσότερο χρόνο, θα σε επισκεπτόμουν συχνά."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "If it ____ tomorrow, we will stay home.",
+      "hint": "Αν βρέξει αύριο, θα μείνουμε σπίτι.",
+      "say": "If it rains tomorrow, we will stay home.",
+      "options": [{"text": "rains", "correct": true}, {"text": "will rain", "why": "Μετά το «if» δεν βάζουμε «will», ακόμα κι αν μιλάμε για το μέλλον. Λέμε «if it rains»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "If I had money, I ____ travel more.",
+      "hint": "Αν είχα χρήματα, θα ταξίδευα περισσότερο.",
+      "say": "If I had money, I would travel more.",
+      "options": [
+        {"text": "would", "correct": true},
+        {"text": "will", "why": "Μιλάμε για κάτι φανταστικό, αφού δεν έχω τα χρήματα. Τότε το «θα» γίνεται «would»."},
+        {"text": "had", "why": "Στο δεύτερο μέρος λέμε τι θα κάναμε, άρα χρειάζεται το «would»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς δίνεις μια φιλική συμβουλή;",
+      "options": [
+        {"text": "If I were you, I would wait.", "correct": true},
+        {"text": "If I was in your position, I will wait.", "why": "Το «will» δεν ταιριάζει με κάτι φανταστικό. Η συνηθισμένη έκφραση είναι «If I were you, I would»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Υπόσχομαι να σου τηλεφωνήσω.",
+      "words": ["I", "promise", "to", "call", "you."],
+      "why": "Ξεκίνα με «I promise». Μετά λέμε «to call», και το «you» μπαίνει μετά το ρήμα.",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Τι θα έκανες αν κέρδιζες το λαχείο;", "starter": "If I won the lottery, I would ", "help": ["buy", "travel to", "help", "a big house", "with my family", "and"]}
+}

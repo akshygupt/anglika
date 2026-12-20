@@ -1,0 +1,79 @@
+{
+  "id": "street",
+  "level": "A1",
+  "title": "Στον δρόμο",
+  "image": "traffic-light",
+  "words": [
+    {"en": "bus", "el": "το λεωφορείο", "image": "bus", "example": "The bus is here.", "exampleEl": "Το λεωφορείο είναι εδώ."},
+    {"en": "taxi", "el": "το ταξί", "image": "taxi", "example": "I need a taxi.", "exampleEl": "Χρειάζομαι ένα ταξί."},
+    {"en": "car", "el": "το αυτοκίνητο", "image": "car", "example": "The car is red.", "exampleEl": "Το αυτοκίνητο είναι κόκκινο."},
+    {"en": "bicycle", "el": "το ποδήλατο", "image": "bicycle", "example": "I have a bicycle.", "exampleEl": "Έχω ένα ποδήλατο."},
+    {"en": "traffic light", "el": "το φανάρι", "image": "traffic-light", "example": "Stop at the traffic light.", "exampleEl": "Σταμάτα στο φανάρι."},
+    {"en": "bus stop", "el": "η στάση λεωφορείου", "image": "bus-stop", "example": "Where is the bus stop?", "exampleEl": "Πού είναι η στάση λεωφορείου;"},
+    {"en": "bank", "el": "η τράπεζα", "image": "bank", "example": "The bank is open.", "exampleEl": "Η τράπεζα είναι ανοιχτή."},
+    {"en": "hospital", "el": "το νοσοκομείο", "image": "hospital", "example": "The hospital is near here.", "exampleEl": "Το νοσοκομείο είναι εδώ κοντά."},
+    {"en": "church", "el": "η εκκλησία", "image": "church", "example": "The church is old.", "exampleEl": "Η εκκλησία είναι παλιά."},
+    {"en": "toilet", "el": "η τουαλέτα", "image": "toilet", "example": "Where is the toilet, please?", "exampleEl": "Πού είναι η τουαλέτα, παρακαλώ;"}
+  ],
+  "phrases": [
+    {"en": "Excuse me, can you help me?", "el": "Συγγνώμη, μπορείτε να με βοηθήσετε;"},
+    {"en": "Go straight on.", "el": "Πηγαίνετε ευθεία."},
+    {"en": "Is it far?", "el": "Είναι μακριά;"},
+    {"en": "Turn left.", "el": "Στρίψτε αριστερά."},
+    {"en": "Turn right.", "el": "Στρίψτε δεξιά."}
+  ],
+  "build": [
+    {
+      "frame": "Excuse me, where is …?",
+      "options": [
+        {"en": "the bank", "el": "Συγγνώμη, πού είναι η τράπεζα;"},
+        {"en": "the bus stop", "el": "Συγγνώμη, πού είναι η στάση λεωφορείου;"},
+        {"en": "the hospital", "el": "Συγγνώμη, πού είναι το νοσοκομείο;"},
+        {"en": "the toilet", "el": "Συγγνώμη, πού είναι η τουαλέτα;"}
+      ]
+    },
+    {
+      "frame": "It is next to ….",
+      "options": [
+        {"en": "the bank", "el": "Είναι δίπλα στην τράπεζα."},
+        {"en": "the church", "el": "Είναι δίπλα στην εκκλησία."},
+        {"en": "the hospital", "el": "Είναι δίπλα στο νοσοκομείο."},
+        {"en": "the bus stop", "el": "Είναι δίπλα στη στάση λεωφορείου."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Θέλεις να ρωτήσεις κάποιον στον δρόμο. Πώς ξεκινάς;",
+      "options": [
+        {"text": "Excuse me!", "correct": true},
+        {"text": "I'm sorry!", "why": "Στα ελληνικά λέμε «συγγνώμη» και στις δύο περιπτώσεις. Στα αγγλικά το «I'm sorry» είναι για να απολογηθούμε. Για να μας προσέξει κάποιος, λέμε «Excuse me»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς «Είναι μακριά;»",
+      "options": [
+        {"text": "Is it far?", "correct": true},
+        {"text": "Is far?", "why": "Στα ελληνικά λέμε μόνο «είναι». Στα αγγλικά χρειάζεται και το «it»: «Is it far?»"},
+        {"text": "It is far.", "why": "Αυτό σημαίνει «Είναι μακριά», χωρίς ερώτηση. Για να ρωτήσουμε, το «is» πηγαίνει πρώτο: «Is it far?»"}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Μπορείτε να με βοηθήσετε;",
+      "words": ["Can", "you", "help", "me?"],
+      "why": "Η σειρά είναι: «Can you», μετά «help» και στο τέλος «me». Στα αγγλικά το «me» μπαίνει μετά το ρήμα.",
+      "mistakes": [{"starts": "You can", "why": "Για να κάνουμε ερώτηση, το «can» πηγαίνει πρώτο: «Can you»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Πού είναι η τράπεζα;",
+      "words": ["Where", "is", "the", "bank?"],
+      "why": "Ξεκίνα με «Where is», δηλαδή «Πού είναι», και μετά πες τι ψάχνεις: «the bank».",
+      "mistakes": [{"starts": "Where the", "why": "Το «is» μπαίνει αμέσως μετά το «Where»: «Where is»."}]
+    }
+  ],
+  "message": {"text": "Πού θα πας σήμερα;", "starter": "Today I am going to ", "help": ["the bank", "the church", "the beach", "by bus", "by car", "and"]}
+}

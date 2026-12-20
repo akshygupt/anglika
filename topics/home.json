@@ -1,0 +1,84 @@
+{
+  "id": "home",
+  "level": "A2",
+  "title": "Στο σπίτι",
+  "image": "home",
+  "words": [
+    {"en": "kitchen", "el": "η κουζίνα", "image": "kitchen", "example": "The kitchen is next to the living room.", "exampleEl": "Η κουζίνα είναι δίπλα στο σαλόνι."},
+    {"en": "bathroom", "el": "το μπάνιο", "image": "bathroom", "example": "The bathroom is upstairs.", "exampleEl": "Το μπάνιο είναι επάνω."},
+    {"en": "window", "el": "το παράθυρο", "image": "window", "example": "Can you open the window?", "exampleEl": "Μπορείς να ανοίξεις το παράθυρο;"},
+    {"en": "door", "el": "η πόρτα", "image": "came", "example": "Please close the door.", "exampleEl": "Κλείσε την πόρτα, παρακαλώ."},
+    {"en": "garden", "el": "ο κήπος", "image": "garden", "example": "There are flowers in the garden.", "exampleEl": "Υπάρχουν λουλούδια στον κήπο."},
+    {"en": "chair", "el": "η καρέκλα", "image": "chair", "example": "The cat is under the chair.", "exampleEl": "Η γάτα είναι κάτω από την καρέκλα."},
+    {"en": "sofa", "el": "ο καναπές", "image": "sofa", "example": "My father is on the sofa.", "exampleEl": "Ο πατέρας μου είναι στον καναπέ."},
+    {"en": "clean", "el": "καθαρίζω", "image": "clean", "example": "I clean the house every Saturday.", "exampleEl": "Καθαρίζω το σπίτι κάθε Σάββατο."},
+    {"en": "wash", "el": "πλένω", "image": "wash", "example": "I have to wash the dishes.", "exampleEl": "Πρέπει να πλύνω τα πιάτα."},
+    {"en": "neighbour", "el": "ο γείτονας", "image": "neighbour", "example": "My neighbour is very friendly.", "exampleEl": "Ο γείτονάς μου είναι πολύ φιλικός."}
+  ],
+  "phrases": [
+    {"en": "There are three rooms.", "el": "Υπάρχουν τρία δωμάτια."},
+    {"en": "Make yourself at home!", "el": "Σαν στο σπίτι σου!"},
+    {"en": "Can you help me with the dishes?", "el": "Μπορείς να με βοηθήσεις με τα πιάτα;"},
+    {"en": "Where are the glasses?", "el": "Πού είναι τα ποτήρια;"},
+    {"en": "It is in front of the sofa.", "el": "Είναι μπροστά από τον καναπέ."}
+  ],
+  "build": [
+    {
+      "frame": "There is … in the kitchen.",
+      "options": [
+        {"en": "a table", "el": "Υπάρχει ένα τραπέζι στην κουζίνα."},
+        {"en": "a big window", "el": "Υπάρχει ένα μεγάλο παράθυρο στην κουζίνα."},
+        {"en": "some bread", "el": "Υπάρχει λίγο ψωμί στην κουζίνα."},
+        {"en": "a cat", "el": "Υπάρχει μια γάτα στην κουζίνα."}
+      ]
+    },
+    {
+      "frame": "I have to ….",
+      "options": [
+        {"en": "wash the dishes", "el": "Πρέπει να πλύνω τα πιάτα."},
+        {"en": "clean the bathroom", "el": "Πρέπει να καθαρίσω το μπάνιο."},
+        {"en": "go home", "el": "Πρέπει να πάω σπίτι."},
+        {"en": "cook dinner", "el": "Πρέπει να μαγειρέψω βραδινό."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "There ____ two chairs in the room.",
+      "hint": "Υπάρχουν δύο καρέκλες στο δωμάτιο.",
+      "say": "There are two chairs in the room.",
+      "options": [
+        {"text": "are", "correct": true},
+        {"text": "is", "why": "Οι καρέκλες είναι δύο, άρα λέμε «There are». Το «There is» είναι για ένα πράγμα."},
+        {"text": "have", "why": "Στα ελληνικά λέμε και «έχει δύο καρέκλες», αλλά στα αγγλικά λέμε «There are»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Πηγαίνω σπίτι»;",
+      "options": [
+        {"text": "I am going home.", "correct": true},
+        {"text": "I am going to home.", "why": "Με το «home» δεν βάζουμε «to»: «go home». Λέμε όμως «go to the house»."},
+        {"text": "I am going at home.", "why": "Το «at home» σημαίνει ότι είσαι ήδη στο σπίτι. Όταν πηγαίνεις, λες «going home»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Πρέπει να πλύνω τα πιάτα.",
+      "words": ["I", "have", "to", "wash", "the", "dishes."],
+      "why": "Ξεκίνα με «I have to», δηλαδή «πρέπει να». Μετά το ρήμα «wash» και στο τέλος «the dishes».",
+      "mistakes": []
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Άνοιξε το φως»;",
+      "options": [
+        {"text": "Turn on the light.", "correct": true},
+        {"text": "Open the light.", "why": "Στα ελληνικά «ανοίγουμε» το φως, αλλά στα αγγλικά το «open» είναι για πόρτες και παράθυρα. Για το φως λέμε «turn on»."}
+      ]
+    }
+  ],
+  "message": {"text": "Περίγραψε το σπίτι σου.", "starter": "In my house there is ", "help": ["a big kitchen", "a small garden", "a sofa", "There are", "two rooms", "and"]}
+}

@@ -1,0 +1,87 @@
+{
+  "id": "debate",
+  "level": "B2",
+  "title": "Συζήτηση",
+  "image": "claim",
+  "words": [
+    {"en": "although", "el": "αν και", "image": "which", "example": "Although it was late, we kept talking.", "exampleEl": "Αν και ήταν αργά, συνεχίσαμε να μιλάμε."},
+    {"en": "however", "el": "ωστόσο", "image": "opinions", "example": "It is expensive. However, it is worth it.", "exampleEl": "Είναι ακριβό. Ωστόσο, αξίζει."},
+    {"en": "despite", "el": "παρά", "image": "rain", "example": "We went out despite the rain.", "exampleEl": "Βγήκαμε παρά τη βροχή."},
+    {"en": "therefore", "el": "επομένως", "image": "tomorrow", "example": "He was ill and therefore stayed home.", "exampleEl": "Ήταν άρρωστος και επομένως έμεινε σπίτι."},
+    {"en": "whereas", "el": "ενώ", "image": "justice", "example": "I like tea, whereas he prefers coffee.", "exampleEl": "Μου αρέσει το τσάι, ενώ εκείνος προτιμά τον καφέ."},
+    {"en": "advantage", "el": "το πλεονέκτημα", "image": "agree", "example": "The main advantage is the price.", "exampleEl": "Το κύριο πλεονέκτημα είναι η τιμή."},
+    {"en": "drawback", "el": "το μειονέκτημα", "image": "disagree", "example": "The only drawback is the noise.", "exampleEl": "Το μόνο μειονέκτημα είναι ο θόρυβος."},
+    {"en": "convince", "el": "πείθω", "image": "reason", "example": "You will never convince him.", "exampleEl": "Δεν θα τον πείσεις ποτέ."},
+    {"en": "consider", "el": "εξετάζω, λαμβάνω υπόψη", "image": "interesting", "example": "We should consider every option.", "exampleEl": "Πρέπει να εξετάσουμε κάθε επιλογή."},
+    {"en": "point of view", "el": "η άποψη", "image": "went", "example": "I respect your point of view.", "exampleEl": "Σέβομαι την άποψή σου."}
+  ],
+  "phrases": [
+    {"en": "On the one hand, it is cheap.", "el": "Από τη μία, είναι φτηνό."},
+    {"en": "On the other hand, it is far away.", "el": "Από την άλλη, είναι μακριά."},
+    {"en": "That is a good point.", "el": "Αυτό είναι ένα καλό επιχείρημα."},
+    {"en": "I am not entirely convinced.", "el": "Δεν έχω πειστεί απόλυτα."},
+    {"en": "Let's agree to disagree.", "el": "Ας συμφωνήσουμε ότι διαφωνούμε."}
+  ],
+  "build": [
+    {
+      "frame": "Although …, I enjoyed it.",
+      "options": [
+        {"en": "it was expensive", "el": "Αν και ήταν ακριβό, το απόλαυσα."},
+        {"en": "it rained", "el": "Αν και έβρεξε, το απόλαυσα."},
+        {"en": "I was tired", "el": "Αν και είχα κούραση, το απόλαυσα."},
+        {"en": "the film was long", "el": "Αν και η ταινία ήταν μεγάλη, το απόλαυσα."}
+      ]
+    },
+    {
+      "frame": "The main advantage is ….",
+      "options": [
+        {"en": "the price", "el": "Το κύριο πλεονέκτημα είναι η τιμή."},
+        {"en": "the location", "el": "Το κύριο πλεονέκτημα είναι η τοποθεσία."},
+        {"en": "that it saves time", "el": "Το κύριο πλεονέκτημα είναι ότι εξοικονομεί χρόνο."},
+        {"en": "that anyone can use it", "el": "Το κύριο πλεονέκτημα είναι ότι μπορεί να το χρησιμοποιήσει ο καθένας."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "We went out ____ the rain.",
+      "hint": "Βγήκαμε παρά τη βροχή.",
+      "say": "We went out despite the rain.",
+      "options": [
+        {"text": "despite", "correct": true},
+        {"text": "although", "why": "Μετά το «although» χρειάζεται ολόκληρη πρόταση, όπως «although it was raining». Πριν από ένα ουσιαστικό λέμε «despite»."},
+        {"text": "despite of", "why": "Το «despite» δεν παίρνει ποτέ «of». Υπάρχει όμως το «in spite of»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Ποια πρόταση είναι σωστή;",
+      "options": [
+        {"text": "Although it was late, we stayed.", "correct": true},
+        {"text": "Although it was late, but we stayed.", "why": "Στα ελληνικά λέμε «αν και… όμως». Στα αγγλικά αρκεί το «although», χωρίς «but»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "She suggested ____ a taxi.",
+      "hint": "Πρότεινε να πάρουμε ταξί.",
+      "say": "She suggested taking a taxi.",
+      "options": [{"text": "taking", "correct": true}, {"text": "to take", "why": "Μετά το «suggest» δεν βάζουμε «to». Βάζουμε το ρήμα με «-ing»: «suggested taking»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Δεν έχω πειστεί απόλυτα.",
+      "words": ["I", "am", "not", "entirely", "convinced."],
+      "why": "Μετά το «I am not» μπαίνει το «entirely», δηλαδή «απόλυτα», και στο τέλος το «convinced».",
+      "mistakes": []
+    }
+  ],
+  "message": {
+    "text": "Πόλη ή χωριό; Πες μου ένα υπέρ και ένα κατά.",
+    "starter": "On the one hand, ",
+    "help": ["On the other hand,", "the main advantage is", "although", "however", "In my view,", "What do you think?"]
+  }
+}

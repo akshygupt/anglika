@@ -1,0 +1,83 @@
+{
+  "id": "relationships",
+  "level": "B2",
+  "title": "Σχέσεις",
+  "image": "meet",
+  "words": [
+    {"en": "get along", "el": "τα πάω καλά", "image": "meet", "example": "We get along very well.", "exampleEl": "Τα πάμε πολύ καλά."},
+    {"en": "look after", "el": "φροντίζω", "image": "look-after", "example": "I look after my grandchildren.", "exampleEl": "Φροντίζω τα εγγόνια μου."},
+    {"en": "fall out", "el": "μαλώνω, τα χαλάω", "image": "complain", "example": "Friends sometimes fall out.", "exampleEl": "Οι φίλοι μερικές φορές τα χαλάνε."},
+    {"en": "make up", "el": "τα ξαναβρίσκω", "image": "make-up", "example": "They always make up quickly.", "exampleEl": "Πάντα τα ξαναβρίσκουν γρήγορα."},
+    {"en": "rely on", "el": "βασίζομαι σε", "image": "rely-on", "example": "You can rely on me.", "exampleEl": "Μπορείς να βασιστείς σε μένα."},
+    {"en": "trust", "el": "εμπιστεύομαι", "image": "promise", "example": "I trust her completely.", "exampleEl": "Την εμπιστεύομαι απόλυτα."},
+    {"en": "support", "el": "στηρίζω", "image": "support", "example": "My family has always tried to support me.", "exampleEl": "Η οικογένειά μου πάντα προσπαθούσε να με στηρίζει."},
+    {"en": "stubborn", "el": "πεισματάρης", "image": "stubborn", "example": "My grandfather is as stubborn as ever.", "exampleEl": "Ο παππούς μου είναι πεισματάρης όπως πάντα."},
+    {"en": "thoughtful", "el": "που σκέφτεται τους άλλους", "image": "thoughtful", "example": "How thoughtful of you!", "exampleEl": "Τι ευγενικό από μέρους σου!"},
+    {"en": "apologise", "el": "ζητάω συγγνώμη", "image": "apologise", "example": "I would like to apologise for being late.", "exampleEl": "Θα ήθελα να ζητήσω συγγνώμη που άργησα."}
+  ],
+  "phrases": [
+    {"en": "I am looking forward to seeing you.", "el": "Ανυπομονώ να σε δω."},
+    {"en": "We have a lot in common.", "el": "Έχουμε πολλά κοινά."},
+    {"en": "It wasn't my intention to hurt you.", "el": "Δεν είχα πρόθεση να σε πληγώσω."},
+    {"en": "She takes after her mother.", "el": "Μοιάζει στη μητέρα της."},
+    {"en": "I owe you an apology.", "el": "Σου χρωστάω μια συγγνώμη."}
+  ],
+  "build": [
+    {
+      "frame": "I am looking forward to ….",
+      "options": [
+        {"en": "seeing you", "el": "Ανυπομονώ να σε δω."},
+        {"en": "hearing from you", "el": "Ανυπομονώ να έχω νέα σου."},
+        {"en": "meeting your friends", "el": "Ανυπομονώ να γνωρίσω τους φίλους σου."},
+        {"en": "the holidays", "el": "Ανυπομονώ για τις διακοπές."}
+      ]
+    },
+    {
+      "frame": "I get along well with ….",
+      "options": [
+        {"en": "my neighbours", "el": "Τα πάω καλά με τους γείτονές μου."},
+        {"en": "my sister", "el": "Τα πάω καλά με την αδελφή μου."},
+        {"en": "everyone", "el": "Τα πάω καλά με όλους."},
+        {"en": "my colleagues", "el": "Τα πάω καλά με τους συναδέλφους μου."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I am looking forward to ____ you.",
+      "hint": "Ανυπομονώ να σε δω.",
+      "say": "I am looking forward to seeing you.",
+      "options": [{"text": "seeing", "correct": true}, {"text": "see", "why": "Εδώ το «to» δεν είναι σαν το «να». Μετά το «looking forward to» βάζουμε «-ing»: «seeing»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Μοιάζει στη μητέρα της»;",
+      "options": [
+        {"text": "She takes after her mother.", "correct": true},
+        {"text": "She looks after her mother.", "why": "Το «look after» σημαίνει «φροντίζω». Για την ομοιότητα μέσα στην οικογένεια λέμε «take after»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I can't stand ____ in queues.",
+      "hint": "Δεν αντέχω να περιμένω σε ουρές.",
+      "say": "I can't stand waiting in queues.",
+      "options": [{"text": "waiting", "correct": true}, {"text": "to wait", "why": "Μετά το «can't stand» βάζουμε συνήθως το ρήμα με «-ing»: «waiting»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Σου χρωστάω μια συγγνώμη.",
+      "words": ["I", "owe", "you", "an", "apology."],
+      "why": "Ξεκίνα με «I owe you». Το «you» μπαίνει αμέσως μετά το ρήμα και πριν από το «an apology».",
+      "mistakes": []
+    }
+  ],
+  "message": {
+    "text": "Γράψε κάτι όμορφο για έναν άνθρωπο που αγαπάς.",
+    "starter": "I can always rely on ",
+    "help": ["because", "we have a lot in common", "is very thoughtful", "I trust", "I am looking forward to", "seeing you"]
+  }
+}

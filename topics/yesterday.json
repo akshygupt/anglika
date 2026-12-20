@@ -1,0 +1,84 @@
+{
+  "id": "yesterday",
+  "level": "A2",
+  "title": "Χθες",
+  "image": "yesterday",
+  "words": [
+    {"en": "went", "el": "πήγα", "image": "went", "example": "I went to the market yesterday.", "exampleEl": "Πήγα στην αγορά χθες."},
+    {"en": "saw", "el": "είδα", "image": "saw", "example": "We saw a good film.", "exampleEl": "Είδαμε μια καλή ταινία."},
+    {"en": "ate", "el": "έφαγα", "image": "ate", "example": "They ate fish last night.", "exampleEl": "Έφαγαν ψάρι χθες το βράδυ."},
+    {"en": "drank", "el": "ήπια", "image": "drank", "example": "She drank two coffees.", "exampleEl": "Ήπιε δύο καφέδες."},
+    {"en": "bought", "el": "αγόρασα", "image": "bought", "example": "I bought a new coat.", "exampleEl": "Αγόρασα ένα καινούριο παλτό."},
+    {"en": "cooked", "el": "μαγείρεψα", "image": "cooked", "example": "My father cooked for us.", "exampleEl": "Ο πατέρας μου μαγείρεψε για εμάς."},
+    {"en": "slept", "el": "κοιμήθηκα", "image": "slept", "example": "I slept very well.", "exampleEl": "Κοιμήθηκα πολύ καλά."},
+    {"en": "called", "el": "τηλεφώνησα", "image": "called", "example": "My daughter called me yesterday.", "exampleEl": "Η κόρη μου μου τηλεφώνησε χθες."},
+    {"en": "lost", "el": "έχασα", "image": "lost", "example": "He lost his keys.", "exampleEl": "Έχασε τα κλειδιά του."},
+    {"en": "came", "el": "ήρθα", "image": "came", "example": "They came home late.", "exampleEl": "Ήρθαν σπίτι αργά."}
+  ],
+  "phrases": [
+    {"en": "What did you do yesterday?", "el": "Τι έκανες χθες;"},
+    {"en": "I stayed at home.", "el": "Έμεινα στο σπίτι."},
+    {"en": "Did you have a good time?", "el": "Πέρασες καλά;"},
+    {"en": "I didn't sleep well.", "el": "Δεν κοιμήθηκα καλά."},
+    {"en": "It was a long day.", "el": "Ήταν μια κουραστική μέρα."}
+  ],
+  "build": [
+    {
+      "frame": "Yesterday I ….",
+      "options": [
+        {"en": "went to the beach", "el": "Χθες πήγα στην παραλία."},
+        {"en": "bought a book", "el": "Χθες αγόρασα ένα βιβλίο."},
+        {"en": "saw my friends", "el": "Χθες είδα τους φίλους μου."},
+        {"en": "cooked fish", "el": "Χθες μαγείρεψα ψάρι."}
+      ]
+    },
+    {
+      "frame": "I didn't … yesterday.",
+      "options": [
+        {"en": "go out", "el": "Δεν βγήκα χθες."},
+        {"en": "eat meat", "el": "Δεν έφαγα κρέας χθες."},
+        {"en": "call you", "el": "Δεν σου τηλεφώνησα χθες."},
+        {"en": "watch television", "el": "Δεν είδα τηλεόραση χθες."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς κάποιον τι έκανε χθες;",
+      "options": [
+        {"text": "What did you do yesterday?", "correct": true},
+        {"text": "What you did yesterday?", "why": "Στις ερωτήσεις για το παρελθόν χρειάζεται το «did» πριν από το «you»: «What did you do»."},
+        {"text": "What did you did yesterday?", "why": "Το «did» δείχνει ήδη το παρελθόν. Το δεύτερο ρήμα μένει απλό: «What did you do»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I didn't ____ to work.",
+      "hint": "Δεν πήγα στη δουλειά.",
+      "say": "I didn't go to work.",
+      "options": [{"text": "go", "correct": true}, {"text": "went", "why": "Το «didn't» δείχνει ήδη το παρελθόν. Μετά από αυτό, το ρήμα γυρίζει στην απλή του μορφή: «go»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Δεν κοιμήθηκα καλά.",
+      "words": ["I", "didn't", "sleep", "well."],
+      "why": "Ξεκίνα με «I didn't», δηλαδή «δεν» στο παρελθόν. Μετά το απλό ρήμα «sleep» και στο τέλος «well».",
+      "mistakes": []
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I ____ my friend two days ago.",
+      "hint": "Είδα τον φίλο μου πριν από δύο μέρες.",
+      "say": "I saw my friend two days ago.",
+      "options": [
+        {"text": "saw", "correct": true},
+        {"text": "see", "why": "Το «two days ago» δείχνει παρελθόν, άρα το «see» γίνεται «saw»."},
+        {"text": "seen", "why": "Το «seen» χρειάζεται μαζί του το «have». Μόνο του, το παρελθόν είναι «saw»."}
+      ]
+    }
+  ],
+  "message": {"text": "Τι έκανες χθες;", "starter": "Yesterday I ", "help": ["went to", "saw", "cooked", "bought", "It was nice.", "and then"]}
+}

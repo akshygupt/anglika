@@ -1,0 +1,96 @@
+{
+  "id": "restaurant",
+  "level": "A1",
+  "title": "Εστιατόριο",
+  "image": "menu",
+  "words": [
+    {"en": "menu", "el": "ο κατάλογος", "image": "menu", "example": "Can I see the menu, please?", "exampleEl": "Μπορώ να δω τον κατάλογο, παρακαλώ;"},
+    {"en": "water", "el": "το νερό", "image": "water", "example": "Some water, please.", "exampleEl": "Λίγο νερό, παρακαλώ."},
+    {"en": "bread", "el": "το ψωμί", "image": "bread", "example": "Can I have some bread, please?", "exampleEl": "Μπορώ να έχω λίγο ψωμί, παρακαλώ;"},
+    {"en": "salad", "el": "η σαλάτα", "image": "salad", "example": "I would like a salad.", "exampleEl": "Θα ήθελα μια σαλάτα."},
+    {"en": "fish", "el": "το ψάρι", "image": "fish", "example": "I would like the fish.", "exampleEl": "Θα ήθελα το ψάρι."},
+    {"en": "chicken", "el": "το κοτόπουλο", "image": "chicken", "example": "The chicken is very good.", "exampleEl": "Το κοτόπουλο είναι πολύ καλό."},
+    {"en": "soup", "el": "η σούπα", "image": "soup", "example": "The soup is hot.", "exampleEl": "Η σούπα είναι ζεστή."},
+    {"en": "cake", "el": "το κέικ", "image": "cake", "example": "A piece of cake, please.", "exampleEl": "Ένα κομμάτι κέικ, παρακαλώ."},
+    {"en": "wine", "el": "το κρασί", "image": "wine", "example": "A glass of wine, please.", "exampleEl": "Ένα ποτήρι κρασί, παρακαλώ."},
+    {"en": "beer", "el": "η μπίρα", "image": "beer", "example": "Two beers, please.", "exampleEl": "Δύο μπίρες, παρακαλώ."},
+    {"en": "coffee", "el": "ο καφές", "image": "coffee", "example": "A coffee, please.", "exampleEl": "Έναν καφέ, παρακαλώ."},
+    {"en": "bill", "el": "ο λογαριασμός", "image": "bill", "example": "Can I have the bill, please?", "exampleEl": "Μπορώ να έχω τον λογαριασμό, παρακαλώ;"}
+  ],
+  "phrases": [
+    {"en": "A table for two, please.", "el": "Ένα τραπέζι για δύο, παρακαλώ."},
+    {"en": "I would like the fish, please.", "el": "Θα ήθελα το ψάρι, παρακαλώ."},
+    {"en": "I don't eat meat.", "el": "Δεν τρώω κρέας."},
+    {"en": "It was very good.", "el": "Ήταν πολύ καλό."},
+    {"en": "Can I have the bill, please?", "el": "Μπορώ να έχω τον λογαριασμό, παρακαλώ;"}
+  ],
+  "build": [
+    {
+      "frame": "Can I have …, please?",
+      "options": [
+        {"en": "the menu", "el": "Μπορώ να έχω τον κατάλογο, παρακαλώ;"},
+        {"en": "some water", "el": "Μπορώ να έχω λίγο νερό, παρακαλώ;"},
+        {"en": "some bread", "el": "Μπορώ να έχω λίγο ψωμί, παρακαλώ;"},
+        {"en": "a coffee", "el": "Μπορώ να έχω έναν καφέ, παρακαλώ;"}
+      ]
+    },
+    {
+      "frame": "I would like … and a glass of wine.",
+      "options": [
+        {"en": "the fish", "el": "Θα ήθελα το ψάρι και ένα ποτήρι κρασί."},
+        {"en": "the chicken", "el": "Θα ήθελα το κοτόπουλο και ένα ποτήρι κρασί."},
+        {"en": "the soup", "el": "Θα ήθελα τη σούπα και ένα ποτήρι κρασί."},
+        {"en": "a salad", "el": "Θα ήθελα μια σαλάτα και ένα ποτήρι κρασί."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "Can I have ___ bread, please?",
+      "hint": "Μπορώ να έχω λίγο ψωμί, παρακαλώ;",
+      "say": "Can I have some bread, please?",
+      "options": [{"text": "some", "correct": true}, {"text": "a", "why": "Στα ελληνικά λέμε «ένα ψωμί», αλλά στα αγγλικά το «bread» δεν μετριέται με το «a». Λέμε «some bread», δηλαδή λίγο ψωμί."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς ζητάς τον κατάλογο;",
+      "options": [
+        {"text": "Can I have the menu, please?", "correct": true},
+        {"text": "Can I to have the menu, please?", "why": "Στα ελληνικά λέμε «μπορώ να έχω», αλλά στα αγγλικά μετά το «can» δεν βάζουμε «to». Λέμε «Can I have»."},
+        {"text": "Can have the menu, please?", "why": "Στα ελληνικά το «μπορώ» δείχνει μόνο του ποιος μιλάει. Στα αγγλικά πρέπει να πούμε και το «I»: «Can I have»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Μπορώ να έχω τον λογαριασμό;",
+      "words": ["Can", "I", "have", "the", "bill?"],
+      "why": "Ξεκίνα με «Can I have» και στο τέλος πες τι θέλεις. Το «the» μπαίνει πριν από το «bill», όπως το «τον» πριν από το «λογαριασμό».",
+      "mistakes": [
+        {"starts": "I can", "why": "Το «I can» σημαίνει «εγώ μπορώ». Για να κάνουμε ερώτηση, το «can» πηγαίνει πρώτο: «Can I»."},
+        {"starts": "Can have", "why": "Μετά το «Can» λέμε αμέσως ποιος ζητάει: «Can I have»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Ο σερβιτόρος σε ρωτάει. Τι απαντάς αν θέλεις νερό;",
+      "prompt": "Would you like some water?",
+      "hint": "Θα θέλατε λίγο νερό;",
+      "audio": "Would you like some water?",
+      "options": [
+        {"text": "Yes, please.", "correct": true},
+        {"text": "Yes, I like.", "why": "Το «I like» σημαίνει «μου αρέσει». Όταν δεχόμαστε κάτι που μας προσφέρουν, λέμε «Yes, please»."},
+        {"text": "No, thank you.", "why": "Το «No, thank you» σημαίνει «Όχι, ευχαριστώ». Εσύ όμως θέλεις νερό, άρα λες «Yes, please»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Θα ήθελα το κοτόπουλο.",
+      "words": ["I", "would", "like", "the", "chicken."],
+      "why": "Το «Θα ήθελα» είναι «I would like». Μετά λέμε τι θέλουμε: «the chicken».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Φαντάσου ότι είμαστε μαζί σε εστιατόριο. Τι θα ήθελες;", "starter": "I would like ", "help": ["the fish", "a salad", "some water", "a coffee", "and", "please"]}
+}

@@ -1,0 +1,80 @@
+{
+  "id": "work",
+  "level": "B1",
+  "title": "Δουλειά",
+  "image": "work",
+  "words": [
+    {"en": "job", "el": "η δουλειά, το επάγγελμα", "image": "work", "example": "She has found a new job.", "exampleEl": "Έχει βρει μια καινούρια δουλειά."},
+    {"en": "colleague", "el": "ο συνάδελφος", "image": "colleague", "example": "My colleague is on holiday.", "exampleEl": "Ο συνάδελφός μου είναι σε διακοπές."},
+    {"en": "meeting", "el": "η σύσκεψη", "image": "meeting", "example": "The meeting starts in ten minutes.", "exampleEl": "Η σύσκεψη ξεκινάει σε δέκα λεπτά."},
+    {"en": "salary", "el": "ο μισθός", "image": "money", "example": "The salary is not very high.", "exampleEl": "Ο μισθός δεν είναι πολύ υψηλός."},
+    {"en": "boss", "el": "το αφεντικό", "image": "boss", "example": "My boss used to be a teacher.", "exampleEl": "Το αφεντικό μου ήταν παλιά δάσκαλος."},
+    {"en": "apply", "el": "κάνω αίτηση", "image": "apply", "example": "I would like to apply for this job.", "exampleEl": "Θα ήθελα να κάνω αίτηση για αυτή τη δουλειά."},
+    {"en": "experience", "el": "η πείρα", "image": "experience", "example": "Do you have any experience?", "exampleEl": "Έχετε κάποια πείρα;"},
+    {"en": "retire", "el": "βγαίνω στη σύνταξη", "image": "retire", "example": "He is going to retire next year.", "exampleEl": "Θα βγει στη σύνταξη του χρόνου."},
+    {"en": "deadline", "el": "η προθεσμία", "image": "deadline", "example": "The deadline is on Friday.", "exampleEl": "Η προθεσμία είναι την Παρασκευή."},
+    {"en": "busy", "el": "απασχολημένος", "image": "busy", "example": "I am too busy at the moment.", "exampleEl": "Είμαι πολύ απασχολημένος αυτή τη στιγμή."}
+  ],
+  "phrases": [
+    {"en": "What do you do for a living?", "el": "Τι δουλειά κάνεις;"},
+    {"en": "I used to work in a bank.", "el": "Δούλευα παλιά σε τράπεζα."},
+    {"en": "I am good at my job.", "el": "Είμαι καλός στη δουλειά μου."},
+    {"en": "Could you send me an email?", "el": "Θα μπορούσες να μου στείλεις ένα μήνυμα;"},
+    {"en": "I have a day off tomorrow.", "el": "Έχω ρεπό αύριο."}
+  ],
+  "build": [
+    {
+      "frame": "I used to ….",
+      "options": [
+        {"en": "work in a school", "el": "Δούλευα παλιά σε σχολείο."},
+        {"en": "have a shop", "el": "Είχα παλιά ένα κατάστημα."},
+        {"en": "wake up very early", "el": "Ξυπνούσα παλιά πολύ νωρίς."},
+        {"en": "travel for work", "el": "Ταξίδευα παλιά για δουλειά."}
+      ]
+    },
+    {
+      "frame": "Could you …, please?",
+      "options": [
+        {"en": "help me", "el": "Θα μπορούσατε να με βοηθήσετε, παρακαλώ;"},
+        {"en": "call me later", "el": "Θα μπορούσατε να με πάρετε αργότερα, παρακαλώ;"},
+        {"en": "say that again", "el": "Θα μπορούσατε να το ξαναπείτε, παρακαλώ;"},
+        {"en": "wait a minute", "el": "Θα μπορούσατε να περιμένετε ένα λεπτό, παρακαλώ;"}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λες τι δουλειά έκανες παλιά;",
+      "options": [
+        {"text": "I used to be a teacher.", "correct": true},
+        {"text": "I used to be teacher.", "why": "Στα ελληνικά λέμε «ήμουν δάσκαλος», αλλά στα αγγλικά πριν από το επάγγελμα χρειάζεται το «a»."},
+        {"text": "I am used to be a teacher.", "why": "Το «I am used to» σημαίνει «έχω συνηθίσει». Για κάτι που ίσχυε παλιά λέμε «I used to»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I am good ____ cooking.",
+      "hint": "Είμαι καλός στη μαγειρική.",
+      "say": "I am good at cooking.",
+      "options": [{"text": "at", "correct": true}, {"text": "in", "why": "Στα ελληνικά λέμε «καλός σε κάτι», αλλά στα αγγλικά η έκφραση είναι «good at»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I ____ a mistake at work.",
+      "hint": "Έκανα ένα λάθος στη δουλειά.",
+      "say": "I made a mistake at work.",
+      "options": [{"text": "made", "correct": true}, {"text": "did", "why": "Στα ελληνικά το «κάνω» πάει με όλα. Στα αγγλικά λέμε «make a mistake», αλλά «do a job»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Δούλευα παλιά σε τράπεζα.",
+      "words": ["I", "used", "to", "work", "in", "a", "bank."],
+      "why": "Ξεκίνα με «I used to», που δείχνει μια παλιά συνήθεια. Μετά το απλό ρήμα «work» και στο τέλος ο τόπος.",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Γράψε τι δουλειά έκανες ή κάνεις.", "starter": "I used to ", "help": ["work in", "I was a", "for many years", "I liked it because", "my colleagues", "Now I"]}
+}

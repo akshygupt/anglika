@@ -1,0 +1,69 @@
+{
+  "id": "animals",
+  "level": "A1",
+  "title": "Ζώα",
+  "image": "cat",
+  "words": [
+    {"en": "cat", "el": "η γάτα", "image": "cat", "example": "The cat is sleeping.", "exampleEl": "Η γάτα κοιμάται."},
+    {"en": "horse", "el": "το άλογο", "image": "horse", "example": "The horse is very fast.", "exampleEl": "Το άλογο είναι πολύ γρήγορο."},
+    {"en": "cow", "el": "η αγελάδα", "image": "cow", "example": "The cow gives milk.", "exampleEl": "Η αγελάδα δίνει γάλα."},
+    {"en": "sheep", "el": "το πρόβατο", "image": "sheep", "example": "The sheep is white.", "exampleEl": "Το πρόβατο είναι λευκό."},
+    {"en": "goat", "el": "η κατσίκα", "image": "goat", "example": "The goat eats everything.", "exampleEl": "Η κατσίκα τρώει τα πάντα."},
+    {"en": "pig", "el": "το γουρούνι", "image": "pig", "example": "The pig is pink.", "exampleEl": "Το γουρούνι είναι ροζ."},
+    {"en": "rabbit", "el": "το κουνέλι", "image": "rabbit", "example": "The rabbit has long ears.", "exampleEl": "Το κουνέλι έχει μακριά αυτιά."},
+    {"en": "lion", "el": "το λιοντάρι", "image": "lion", "example": "The lion is very strong.", "exampleEl": "Το λιοντάρι είναι πολύ δυνατό."},
+    {"en": "elephant", "el": "ο ελέφαντας", "image": "elephant", "example": "The elephant is very big.", "exampleEl": "Ο ελέφαντας είναι πολύ μεγάλος."},
+    {"en": "bear", "el": "η αρκούδα", "image": "bear", "example": "The bear is brown.", "exampleEl": "Η αρκούδα είναι καφέ."}
+  ],
+  "phrases": [
+    {"en": "I love animals.", "el": "Αγαπώ τα ζώα."},
+    {"en": "Do you have a pet?", "el": "Έχεις κατοικίδιο;"},
+    {"en": "Is your dog friendly?", "el": "Είναι φιλικός ο σκύλος σου;"},
+    {"en": "What is your cat's name?", "el": "Πώς λένε τη γάτα σου;"},
+    {"en": "I am afraid of snakes.", "el": "Φοβάμαι τα φίδια."}
+  ],
+  "build": [
+    {
+      "frame": "My favourite animal is ….",
+      "options": [
+        {"en": "the cat", "el": "Το αγαπημένο μου ζώο είναι η γάτα."},
+        {"en": "the horse", "el": "Το αγαπημένο μου ζώο είναι το άλογο."},
+        {"en": "the elephant", "el": "Το αγαπημένο μου ζώο είναι ο ελέφαντας."},
+        {"en": "the rabbit", "el": "Το αγαπημένο μου ζώο είναι το κουνέλι."}
+      ]
+    },
+    {
+      "frame": "I have ….",
+      "options": [{"en": "a cat", "el": "Έχω μια γάτα."}, {"en": "a dog", "el": "Έχω έναν σκύλο."}, {"en": "two goats", "el": "Έχω δύο κατσίκες."}, {"en": "a white rabbit", "el": "Έχω ένα λευκό κουνέλι."}]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λες ότι γενικά αγαπάς τα ζώα;",
+      "options": [{"text": "I love animals.", "correct": true}, {"text": "I love the animals.", "why": "Στα ελληνικά λέμε «τα ζώα». Στα αγγλικά, όταν μιλάμε γενικά, δεν βάζουμε «the»: «I love animals»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «η λευκή γάτα»;",
+      "say": "The white cat.",
+      "options": [{"text": "the white cat", "correct": true}, {"text": "the cat white", "why": "Στα αγγλικά το χρώμα μπαίνει πάντα πριν από το ζώο ή το πράγμα: «the white cat»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Έχεις κατοικίδιο;",
+      "words": ["Do", "you", "have", "a", "pet?"],
+      "why": "Ξεκίνα με «Do you have», δηλαδή «έχεις». Στο τέλος λέμε «a pet».",
+      "mistakes": [{"starts": "You have", "why": "Για να κάνουμε ερώτηση, ξεκινάμε με το «Do»: «Do you have»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Φοβάμαι τα φίδια»;",
+      "options": [
+        {"text": "I am afraid of snakes.", "correct": true},
+        {"text": "I afraid the snakes.", "why": "Στα ελληνικά το «φοβάμαι» είναι μία λέξη. Στα αγγλικά λέμε «I am afraid of», και όταν μιλάμε γενικά δεν βάζουμε «the»."}
+      ]
+    }
+  ],
+  "message": {"text": "Ποιο είναι το αγαπημένο σου ζώο;", "starter": "My favourite animal is ", "help": ["the cat", "the dog", "the horse", "because it is", "beautiful", "funny"]}
+}

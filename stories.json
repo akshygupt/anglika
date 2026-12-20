@@ -1,0 +1,261 @@
+[
+  {
+    "id": "dinner",
+    "level": "A1",
+    "title": "Δείπνο στη θάλασσα",
+    "images": ["beach", "fish", "wine"],
+    "sentences": [
+      {"en": "Anna and her mother are on holiday.", "el": "Η Άννα και η μητέρα της είναι διακοπές."},
+      {"en": "They are very hungry.", "el": "Πεινάνε πολύ."},
+      {"en": "They see a small restaurant near the beach.", "el": "Βλέπουν ένα μικρό εστιατόριο κοντά στην παραλία."},
+      {"en": "\"A table for two, please,\" says Anna.", "el": "«Ένα τραπέζι για δύο, παρακαλώ», λέει η Άννα."},
+      {"en": "Her mother would like the fish.", "el": "Η μητέρα της θα ήθελε το ψάρι."},
+      {"en": "Anna would like a salad and some bread.", "el": "Η Άννα θα ήθελε μια σαλάτα και λίγο ψωμί."},
+      {"en": "The food is very good.", "el": "Το φαγητό είναι πολύ καλό."},
+      {"en": "\"Can I have the bill, please?\" says her mother in English.", "el": "«Μπορώ να έχω τον λογαριασμό, παρακαλώ;» λέει η μητέρα της στα αγγλικά."},
+      {"en": "Anna is very proud of her!", "el": "Η Άννα είναι πολύ περήφανη γι’ αυτήν!"}
+    ],
+    "questions": [
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Where is the restaurant?",
+        "hint": "Πού είναι το εστιατόριο;",
+        "audio": "Where is the restaurant?",
+        "options": [
+          {"text": "Near the beach.", "correct": true},
+          {"text": "In the hotel.", "why": "Η ιστορία δεν λέει για ξενοδοχείο. Λέει «near the beach», δηλαδή κοντά στην παραλία."},
+          {"text": "Near the station.", "why": "Το «station» είναι ο σταθμός. Η ιστορία λέει «near the beach», δηλαδή κοντά στην παραλία."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "What would her mother like?",
+        "hint": "Τι θα ήθελε η μητέρα της;",
+        "audio": "What would her mother like?",
+        "options": [
+          {"text": "The fish.", "correct": true},
+          {"text": "A salad.", "why": "Τη σαλάτα τη θέλει η Άννα. Η μητέρα της θα ήθελε «the fish», το ψάρι."},
+          {"text": "Some soup.", "why": "Δεν υπάρχει σούπα στην ιστορία. Η μητέρα της θα ήθελε «the fish», το ψάρι."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Why is Anna proud?",
+        "hint": "Γιατί είναι περήφανη η Άννα;",
+        "audio": "Why is Anna proud?",
+        "options": [
+          {"text": "Her mother speaks English.", "correct": true},
+          {"text": "Her mother cooks well.", "why": "Το φαγητό το έφτιαξε το εστιατόριο. Η Άννα είναι περήφανη γιατί η μητέρα της μίλησε αγγλικά."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suitcase",
+    "level": "A1",
+    "title": "Μια βαριά βαλίτσα",
+    "images": ["plane", "suitcase", "honey"],
+    "sentences": [
+      {"en": "Eleni is at the airport.", "el": "Η Ελένη είναι στο αεροδρόμιο."},
+      {"en": "Her son lives in London.", "el": "Ο γιος της μένει στο Λονδίνο."},
+      {"en": "She has a ticket, a passport and a big suitcase.", "el": "Έχει ένα εισιτήριο, ένα διαβατήριο και μια μεγάλη βαλίτσα."},
+      {"en": "The suitcase is full of cheese and honey.", "el": "Η βαλίτσα είναι γεμάτη τυρί και μέλι."},
+      {"en": "The plane is late, but Eleni is happy.", "el": "Το αεροπλάνο έχει καθυστέρηση, αλλά η Ελένη είναι χαρούμενη."},
+      {"en": "In London, her son is waiting for her.", "el": "Στο Λονδίνο, ο γιος της την περιμένει."},
+      {"en": "\"Mum! I missed you!\" he says.", "el": "«Μαμά! Μου έλειψες!» της λέει."},
+      {"en": "\"I missed you too,\" says Eleni. \"Are you hungry?\"", "el": "«Κι εμένα μου έλειψες», λέει η Ελένη. «Πεινάς;»"}
+    ],
+    "questions": [
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Where does her son live?",
+        "hint": "Πού μένει ο γιος της;",
+        "audio": "Where does her son live?",
+        "options": [
+          {"text": "In London.", "correct": true},
+          {"text": "In Greece.", "why": "Η Ελένη ταξιδεύει για να τον δει. Η ιστορία λέει «Her son lives in London», δηλαδή μένει στο Λονδίνο."},
+          {"text": "At the airport.", "why": "Στο αεροδρόμιο είναι η Ελένη στην αρχή. Ο γιος της μένει στο Λονδίνο."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "What is in the suitcase?",
+        "hint": "Τι έχει μέσα η βαλίτσα;",
+        "audio": "What is in the suitcase?",
+        "options": [
+          {"text": "Cheese and honey.", "correct": true},
+          {"text": "Books and shoes.", "why": "Τα «books» είναι βιβλία και τα «shoes» παπούτσια. Η βαλίτσα έχει «cheese and honey», τυρί και μέλι."},
+          {"text": "Bread and wine.", "why": "Το «bread» είναι ψωμί και το «wine» κρασί. Η βαλίτσα έχει «cheese and honey», τυρί και μέλι."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "What does Eleni ask her son?",
+        "hint": "Τι ρωτάει η Ελένη τον γιο της;",
+        "audio": "What does Eleni ask her son?",
+        "options": [
+          {"text": "Are you hungry?", "correct": true},
+          {"text": "Where are you?", "why": "Αυτό σημαίνει «Πού είσαι;», αλλά ο γιος της είναι ήδη μπροστά της. Τον ρωτάει «Are you hungry?», δηλαδή «Πεινάς;»"},
+          {"text": "How old are you?", "why": "Αυτό σημαίνει «Πόσων χρονών είσαι;». Η Ελένη ρωτάει «Are you hungry?», δηλαδή «Πεινάς;»"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "umbrella",
+    "level": "A2",
+    "title": "Η ομπρέλα",
+    "images": ["umbrella", "rain", "coffee"],
+    "sentences": [
+      {"en": "Yesterday Nikos went to work without an umbrella.", "el": "Χθες ο Νίκος πήγε στη δουλειά χωρίς ομπρέλα."},
+      {"en": "In the afternoon, it started to rain.", "el": "Το απόγευμα άρχισε να βρέχει."},
+      {"en": "He ran into a small cafe and ordered a coffee.", "el": "Μπήκε τρέχοντας σε ένα μικρό καφέ και παρήγγειλε έναν καφέ."},
+      {"en": "An old woman was sitting next to him.", "el": "Μια ηλικιωμένη γυναίκα καθόταν δίπλα του."},
+      {"en": "\"Take my umbrella,\" she said. \"I live upstairs.\"", "el": "«Πάρε την ομπρέλα μου», του είπε. «Μένω από πάνω»."},
+      {"en": "Nikos thanked her and went home.", "el": "Ο Νίκος την ευχαρίστησε και πήγε σπίτι."},
+      {"en": "The next day he came back with the umbrella and a cake.", "el": "Την επόμενη μέρα επέστρεψε με την ομπρέλα και ένα κέικ."},
+      {"en": "Now they have coffee together every Friday.", "el": "Τώρα πίνουν καφέ μαζί κάθε Παρασκευή."}
+    ],
+    "questions": [
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Why did Nikos go into the cafe?",
+        "hint": "Γιατί μπήκε ο Νίκος στο καφέ;",
+        "audio": "Why did Nikos go into the cafe?",
+        "options": [
+          {"text": "Because it was raining.", "correct": true},
+          {"text": "Because he was hungry.", "why": "Η ιστορία δεν λέει ότι πεινούσε. Άρχισε να βρέχει: «it started to rain»."},
+          {"text": "Because he lost his keys.", "why": "Δεν υπάρχουν κλειδιά στην ιστορία. Μπήκε γιατί άρχισε να βρέχει."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Why didn't the woman need her umbrella?",
+        "hint": "Γιατί δεν χρειαζόταν την ομπρέλα της η γυναίκα;",
+        "audio": "Why didn't the woman need her umbrella?",
+        "options": [{"text": "She lived upstairs.", "correct": true}, {"text": "She had a car.", "why": "Η ιστορία δεν λέει για αυτοκίνητο. Λέει «I live upstairs», δηλαδή μένει από πάνω."}]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "What did Nikos bring the next day?",
+        "hint": "Τι έφερε ο Νίκος την επόμενη μέρα;",
+        "audio": "What did Nikos bring the next day?",
+        "options": [
+          {"text": "The umbrella and a cake.", "correct": true},
+          {"text": "Only a coffee.", "why": "Τον καφέ τον πίνουν μαζί στο καφέ. Εκείνος έφερε «the umbrella and a cake»."},
+          {"text": "Some flowers.", "why": "Δεν υπάρχουν λουλούδια στην ιστορία. Έφερε την ομπρέλα και ένα κέικ."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dance",
+    "level": "B1",
+    "title": "Ποτέ δεν είναι αργά",
+    "images": ["music", "family", "party"],
+    "sentences": [
+      {"en": "Katerina had always wanted to learn to dance.", "el": "Η Κατερίνα πάντα ήθελε να μάθει να χορεύει."},
+      {"en": "She used to say that she was too old.", "el": "Έλεγε ότι ήταν πολύ μεγάλη πια."},
+      {"en": "\"If I were younger, I would try,\" she told her granddaughter.", "el": "«Αν ήμουν νεότερη, θα δοκίμαζα», είπε στην εγγονή της."},
+      {"en": "Her granddaughter secretly paid for ten lessons.", "el": "Η εγγονή της πλήρωσε κρυφά δέκα μαθήματα."},
+      {"en": "At first Katerina was nervous and made a lot of mistakes.", "el": "Στην αρχή η Κατερίνα είχε άγχος και έκανε πολλά λάθη."},
+      {"en": "Nobody laughed, because everyone was making mistakes too.", "el": "Κανείς δεν γέλασε, γιατί όλοι έκαναν λάθη."},
+      {"en": "She has been dancing for two years now.", "el": "Χορεύει εδώ και δύο χρόνια."},
+      {"en": "Last month she danced at her granddaughter's wedding.", "el": "Τον περασμένο μήνα χόρεψε στον γάμο της εγγονής της."}
+    ],
+    "questions": [
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Why hadn't Katerina tried to dance before?",
+        "hint": "Γιατί δεν είχε δοκιμάσει η Κατερίνα να χορέψει νωρίτερα;",
+        "audio": "Why hadn't Katerina tried to dance before?",
+        "options": [
+          {"text": "She thought she was too old.", "correct": true},
+          {"text": "She didn't like music.", "why": "Το αντίθετο: πάντα ήθελε να μάθει. Έλεγε όμως ότι ήταν «too old»."},
+          {"text": "It was too expensive.", "why": "Η ιστορία δεν λέει ότι ήταν ακριβό. Έλεγε ότι ήταν «too old»."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Who paid for the lessons?",
+        "hint": "Ποιος πλήρωσε τα μαθήματα;",
+        "audio": "Who paid for the lessons?",
+        "options": [{"text": "Her granddaughter.", "correct": true}, {"text": "Katerina.", "why": "Η Κατερίνα δεν το ήξερε. Η εγγονή της τα πλήρωσε «secretly», δηλαδή κρυφά."}]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Does Katerina still dance?",
+        "hint": "Χορεύει ακόμα η Κατερίνα;",
+        "audio": "Does Katerina still dance?",
+        "options": [
+          {"text": "Yes, she started two years ago.", "correct": true},
+          {"text": "No, she stopped after the wedding.", "why": "Το «has been dancing for two years now» δείχνει κάτι που ξεκίνησε πριν από δύο χρόνια και συνεχίζεται."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "letter",
+    "level": "B2",
+    "title": "Το γράμμα",
+    "images": ["invite", "home", "relief"],
+    "sentences": [
+      {"en": "While cleaning the attic, Petros came across an old letter.", "el": "Καθαρίζοντας τη σοφίτα, ο Πέτρος βρήκε τυχαία ένα παλιό γράμμα."},
+      {"en": "It had been written by his brother thirty years earlier.", "el": "Το είχε γράψει ο αδελφός του τριάντα χρόνια πριν."},
+      {"en": "They had fallen out over money and had hardly spoken since.", "el": "Είχαν μαλώσει για χρήματα και από τότε σχεδόν δεν είχαν ξαναμιλήσει."},
+      {"en": "\"I should have apologised,\" the letter said. \"I hope you can forgive me.\"", "el": "«Έπρεπε να είχα ζητήσει συγγνώμη», έλεγε το γράμμα. «Ελπίζω να μπορέσεις να με συγχωρήσεις»."},
+      {"en": "Petros realised that he had never opened it.", "el": "Ο Πέτρος συνειδητοποίησε ότι δεν το είχε ανοίξει ποτέ."},
+      {"en": "Despite the late hour, he picked up the phone.", "el": "Παρά την περασμένη ώρα, σήκωσε το τηλέφωνο."},
+      {"en": "\"I have just read your letter,\" he said.", "el": "«Μόλις διάβασα το γράμμα σου», είπε."},
+      {"en": "There was a long silence. \"Better late than never,\" his brother replied.", "el": "Ακολούθησε μεγάλη σιωπή. «Κάλλιο αργά παρά ποτέ», απάντησε ο αδελφός του."}
+    ],
+    "questions": [
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "Why had the brothers stopped talking?",
+        "hint": "Γιατί είχαν σταματήσει να μιλάνε τα αδέλφια;",
+        "audio": "Why had the brothers stopped talking?",
+        "options": [
+          {"text": "They had argued about money.", "correct": true},
+          {"text": "They lived in different countries.", "why": "Η ιστορία δεν λέει πού έμεναν. Λέει «fallen out over money», δηλαδή μάλωσαν για χρήματα."},
+          {"text": "Petros had lost his phone.", "why": "Το τηλέφωνο το σηκώνει στο τέλος. Είχαν μαλώσει για χρήματα."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "What does Petros realise?",
+        "hint": "Τι συνειδητοποιεί ο Πέτρος;",
+        "audio": "What does Petros realise?",
+        "options": [
+          {"text": "He had never opened the letter.", "correct": true},
+          {"text": "He had written the letter himself.", "why": "Το «written by his brother» δείχνει ότι το έγραψε ο αδελφός του. Ο Πέτρος δεν το είχε ανοίξει ποτέ."}
+        ]
+      },
+      {
+        "type": "choose",
+        "question": "Τι κατάλαβες;",
+        "prompt": "How does his brother react?",
+        "hint": "Πώς αντιδρά ο αδελφός του;",
+        "audio": "How does his brother react?",
+        "options": [
+          {"text": "He is glad, even after so many years.", "correct": true},
+          {"text": "He is angry and hangs up.", "why": "Το «Better late than never» σημαίνει «Κάλλιο αργά παρά ποτέ». Είναι μια ζεστή απάντηση, όχι θυμωμένη."}
+        ]
+      }
+    ]
+  }
+]

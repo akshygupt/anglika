@@ -1,0 +1,80 @@
+{
+  "id": "travel",
+  "level": "A1",
+  "title": "Ταξίδι",
+  "image": "suitcase",
+  "words": [
+    {"en": "passport", "el": "το διαβατήριο", "image": "passport", "example": "Here is my passport.", "exampleEl": "Ορίστε το διαβατήριό μου."},
+    {"en": "plane", "el": "το αεροπλάνο", "image": "plane", "example": "The plane is late.", "exampleEl": "Το αεροπλάνο έχει καθυστέρηση."},
+    {"en": "ticket", "el": "το εισιτήριο", "image": "ticket", "example": "I have a ticket.", "exampleEl": "Έχω ένα εισιτήριο."},
+    {"en": "suitcase", "el": "η βαλίτσα", "image": "suitcase", "example": "This is my suitcase.", "exampleEl": "Αυτή είναι η βαλίτσα μου."},
+    {"en": "train", "el": "το τρένο", "image": "train", "example": "The train is fast.", "exampleEl": "Το τρένο είναι γρήγορο."},
+    {"en": "hotel", "el": "το ξενοδοχείο", "image": "hotel", "example": "The hotel is near the beach.", "exampleEl": "Το ξενοδοχείο είναι κοντά στην παραλία."},
+    {"en": "key", "el": "το κλειδί", "image": "key", "example": "Can I have the key, please?", "exampleEl": "Μπορώ να έχω το κλειδί, παρακαλώ;"},
+    {"en": "bed", "el": "το κρεβάτι", "image": "bed", "example": "The bed is big.", "exampleEl": "Το κρεβάτι είναι μεγάλο."},
+    {"en": "beach", "el": "η παραλία", "image": "beach", "example": "The beach is beautiful.", "exampleEl": "Η παραλία είναι όμορφη."},
+    {"en": "map", "el": "ο χάρτης", "image": "map", "example": "I have a map.", "exampleEl": "Έχω έναν χάρτη."}
+  ],
+  "phrases": [
+    {"en": "I am from Greece.", "el": "Είμαι από την Ελλάδα."},
+    {"en": "One ticket to London, please.", "el": "Ένα εισιτήριο για Λονδίνο, παρακαλώ."},
+    {"en": "Where is the train station?", "el": "Πού είναι ο σταθμός του τρένου;"},
+    {"en": "I have a reservation.", "el": "Έχω κάνει κράτηση."},
+    {"en": "What time is breakfast?", "el": "Τι ώρα είναι το πρωινό;"}
+  ],
+  "build": [
+    {
+      "frame": "Where is …?",
+      "options": [
+        {"en": "the hotel", "el": "Πού είναι το ξενοδοχείο;"},
+        {"en": "the beach", "el": "Πού είναι η παραλία;"},
+        {"en": "the train", "el": "Πού είναι το τρένο;"},
+        {"en": "my suitcase", "el": "Πού είναι η βαλίτσα μου;"}
+      ]
+    },
+    {
+      "frame": "I need ….",
+      "options": [
+        {"en": "a ticket", "el": "Χρειάζομαι ένα εισιτήριο."},
+        {"en": "a map", "el": "Χρειάζομαι έναν χάρτη."},
+        {"en": "a taxi", "el": "Χρειάζομαι ένα ταξί."},
+        {"en": "the key", "el": "Χρειάζομαι το κλειδί."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λες από πού είσαι;",
+      "options": [
+        {"text": "I am from Greece.", "correct": true},
+        {"text": "I am from the Greece.", "why": "Στα ελληνικά λέμε «από την Ελλάδα», αλλά στα αγγλικά οι περισσότερες χώρες δεν παίρνουν «the». Λέμε «from Greece»."},
+        {"text": "Am from Greece.", "why": "Στα ελληνικά λέμε απλώς «είμαι». Στα αγγλικά πρέπει να πούμε και το «I»: «I am»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς πού είναι το ξενοδοχείο;",
+      "options": [
+        {"text": "Where is the hotel?", "correct": true},
+        {"text": "Where the hotel is?", "why": "Σε αυτή την ερώτηση, το «is» μπαίνει αμέσως μετά το «Where»: «Where is the hotel?»"},
+        {"text": "Where is hotel?", "why": "Λείπει το «the». Όπως λέμε «το ξενοδοχείο», έτσι λέμε «the hotel»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Πού είναι η παραλία;",
+      "words": ["Where", "is", "the", "beach?"],
+      "why": "Ξεκίνα με «Where is», δηλαδή «Πού είναι», και μετά πες τι ψάχνεις: «the beach».",
+      "mistakes": [{"starts": "Where the", "why": "Το «is» μπαίνει αμέσως μετά το «Where»: «Where is»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Έχω κάνει κράτηση.",
+      "words": ["I", "have", "a", "reservation."],
+      "why": "Ξεκίνα με «I have», δηλαδή «έχω». Το «a» μπαίνει ακριβώς πριν από το «reservation».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Πού θα ήθελες να ταξιδέψεις;", "starter": "I would like to go to ", "help": ["London", "Italy", "the beach", "by plane", "with you", "and"]}
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="el" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#170d3b">
+<meta name="robots" content="noindex">
+<meta name="google" content="notranslate">
+<title>Αγγλικά</title>
+<link rel="icon" href="images/mascot.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="back" class="back" aria-label="Πίσω" hidden>←</button>
+  <div id="bar" class="bar" role="progressbar" aria-label="Πρόοδος" aria-valuemin="0" aria-valuemax="100" hidden><div id="fill"></div></div>
+  <button id="buddy" class="buddy" aria-label="Βοήθεια ή επιστροφή στην αρχική" hidden></button>
+</header>
+<div id="failed" class="failed" hidden>
+  <p>Κάτι δεν φόρτωσε. Ίσως φταίει το ίντερνετ.</p>
+  <button class="next" onclick="location.reload()">Δοκίμασε ξανά</button>
+</div>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <div id="feedback" class="feedback" aria-live="polite"></div>
+  <button id="next" class="next" hidden></button>
+  <nav id="nav" aria-label="Η πρόοδός μου" hidden>
+    <a id="level" href="#/learn"></a>
+    <a id="streak" href="#/calendar" title="Μέρες στη σειρά"></a>
+    <a href="#/calendar">📅 Πρόγραμμα</a>
+  </nav>
+</footer>
+<script type="module" src="app.js" onerror="document.getElementById('failed').hidden = false"></script>
+</body>
+</html>

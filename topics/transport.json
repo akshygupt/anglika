@@ -1,0 +1,79 @@
+{
+  "id": "transport",
+  "level": "A1",
+  "title": "Μέσα μεταφοράς",
+  "image": "metro",
+  "words": [
+    {"en": "metro", "el": "το μετρό", "image": "metro", "example": "The metro is fast.", "exampleEl": "Το μετρό είναι γρήγορο."},
+    {"en": "tram", "el": "το τραμ", "image": "tram", "example": "The tram stops here.", "exampleEl": "Το τραμ σταματάει εδώ."},
+    {"en": "station", "el": "ο σταθμός", "image": "station", "example": "The station is near here.", "exampleEl": "Ο σταθμός είναι εδώ κοντά."},
+    {"en": "seat", "el": "η θέση", "image": "seat", "example": "This is my seat.", "exampleEl": "Αυτή είναι η θέση μου."},
+    {"en": "ship", "el": "το πλοίο", "image": "ship", "example": "The ship goes to Crete.", "exampleEl": "Το πλοίο πηγαίνει στην Κρήτη."},
+    {"en": "boat", "el": "η βάρκα", "image": "boat", "example": "The boat is small.", "exampleEl": "Η βάρκα είναι μικρή."},
+    {"en": "motorbike", "el": "η μηχανή", "image": "motorbike", "example": "My motorbike is old.", "exampleEl": "Η μηχανή μου είναι παλιά."},
+    {"en": "lorry", "el": "το φορτηγό", "image": "lorry", "example": "The lorry is very big.", "exampleEl": "Το φορτηγό είναι πολύ μεγάλο."},
+    {"en": "ambulance", "el": "το ασθενοφόρο", "image": "ambulance", "example": "Please call an ambulance!", "exampleEl": "Καλέστε ένα ασθενοφόρο, παρακαλώ!"},
+    {"en": "helicopter", "el": "το ελικόπτερο", "image": "helicopter", "example": "I can hear a helicopter.", "exampleEl": "Ακούω ένα ελικόπτερο."}
+  ],
+  "phrases": [
+    {"en": "Is this seat free?", "el": "Είναι ελεύθερη αυτή η θέση;"},
+    {"en": "Which bus goes to the centre?", "el": "Ποιο λεωφορείο πηγαίνει στο κέντρο;"},
+    {"en": "When is the next train?", "el": "Πότε είναι το επόμενο τρένο;"},
+    {"en": "I want to get off here.", "el": "Θέλω να κατέβω εδώ."},
+    {"en": "Does this bus go to the airport?", "el": "Πηγαίνει αυτό το λεωφορείο στο αεροδρόμιο;"}
+  ],
+  "build": [
+    {
+      "frame": "I am going by ….",
+      "options": [
+        {"en": "bus", "el": "Πηγαίνω με το λεωφορείο."},
+        {"en": "metro", "el": "Πηγαίνω με το μετρό."},
+        {"en": "ship", "el": "Πηγαίνω με το πλοίο."},
+        {"en": "car", "el": "Πηγαίνω με το αυτοκίνητο."}
+      ]
+    },
+    {
+      "frame": "Does this bus go to …?",
+      "options": [
+        {"en": "the airport", "el": "Πηγαίνει αυτό το λεωφορείο στο αεροδρόμιο;"},
+        {"en": "the beach", "el": "Πηγαίνει αυτό το λεωφορείο στην παραλία;"},
+        {"en": "the hospital", "el": "Πηγαίνει αυτό το λεωφορείο στο νοσοκομείο;"},
+        {"en": "the station", "el": "Πηγαίνει αυτό το λεωφορείο στον σταθμό;"}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς αν μια θέση είναι ελεύθερη;",
+      "options": [
+        {"text": "Is this seat free?", "correct": true},
+        {"text": "This seat is free?", "why": "Για να κάνουμε ερώτηση, το «is» πηγαίνει πρώτο: «Is this seat free?»"},
+        {"text": "Is free this seat?", "why": "Μετά το «is» λέμε πρώτα για τι μιλάμε, «this seat», και μετά το «free»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Πηγαίνω με το λεωφορείο»;",
+      "options": [
+        {"text": "I am going by bus.", "correct": true},
+        {"text": "I am going with the bus.", "why": "Στα ελληνικά λέμε «με το λεωφορείο», αλλά στα αγγλικά για τα μέσα μεταφοράς λέμε «by», χωρίς «the»: «by bus»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Πότε είναι το επόμενο τρένο;",
+      "words": ["When", "is", "the", "next", "train?"],
+      "why": "Ξεκίνα με «When is», δηλαδή «πότε είναι». Το «next» μπαίνει πριν από το «train».",
+      "mistakes": [{"starts": "When the", "why": "Το «is» μπαίνει αμέσως μετά το «When»: «When is»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Θέλω να κατέβω εδώ.",
+      "words": ["I", "want", "to", "get", "off", "here."],
+      "why": "Ξεκίνα με «I want to», δηλαδή «θέλω να». Το «κατεβαίνω» είναι δύο λέξεις μαζί: «get off».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Πώς θα έρθεις να με δεις;", "starter": "I am coming by ", "help": ["bus", "car", "plane", "train", "See you soon!", "and"]}
+}

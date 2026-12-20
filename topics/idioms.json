@@ -1,0 +1,85 @@
+{
+  "id": "idioms",
+  "level": "B2",
+  "title": "Εκφράσεις",
+  "image": "masks",
+  "words": [
+    {"en": "a piece of cake", "el": "πανεύκολο", "image": "cake", "example": "The exam was a piece of cake.", "exampleEl": "Οι εξετάσεις ήταν πανεύκολες."},
+    {"en": "under the weather", "el": "αδιάθετος", "image": "cloud", "example": "I feel a bit under the weather.", "exampleEl": "Νιώθω λίγο αδιάθετος."},
+    {"en": "break the ice", "el": "σπάω τον πάγο", "image": "ice", "example": "He told a joke to break the ice.", "exampleEl": "Είπε ένα αστείο για να σπάσει τον πάγο."},
+    {"en": "once in a blue moon", "el": "στη χάση και στη φέξη", "image": "late", "example": "We go out once in a blue moon.", "exampleEl": "Βγαίνουμε στη χάση και στη φέξη."},
+    {"en": "cost a fortune", "el": "κοστίζω μια περιουσία", "image": "how-much", "example": "The repairs will cost a fortune.", "exampleEl": "Οι επισκευές θα κοστίσουν μια περιουσία."},
+    {"en": "hit the nail on the head", "el": "πετυχαίνω διάνα", "image": "hammer", "example": "You hit the nail on the head.", "exampleEl": "Πέτυχες διάνα."},
+    {"en": "pull my leg", "el": "με δουλεύω, με πειράζω", "image": "leg", "example": "Stop trying to pull my leg!", "exampleEl": "Σταμάτα να με δουλεύεις!"},
+    {
+      "en": "get cold feet",
+      "el": "δειλιάζω την τελευταία στιγμή",
+      "image": "socks",
+      "example": "Many people get cold feet before a wedding.",
+      "exampleEl": "Πολλοί δειλιάζουν πριν από έναν γάμο."
+    },
+    {"en": "cut corners", "el": "κάνω τσαπατσουλιές", "image": "cut", "example": "It is dangerous to cut corners.", "exampleEl": "Είναι επικίνδυνο να κάνεις τσαπατσουλιές."},
+    {"en": "over the moon", "el": "πετάω από τη χαρά μου", "image": "moon", "example": "She was over the moon about the news.", "exampleEl": "Πετούσε από τη χαρά της με τα νέα."}
+  ],
+  "phrases": [
+    {"en": "Better late than never.", "el": "Κάλλιο αργά παρά ποτέ."},
+    {"en": "It is raining cats and dogs.", "el": "Βρέχει καρεκλοπόδαρα."},
+    {"en": "That rings a bell.", "el": "Κάτι μου θυμίζει."},
+    {"en": "It is not my cup of tea.", "el": "Δεν είναι του γούστου μου."},
+    {"en": "Let's call it a day.", "el": "Ας σταματήσουμε εδώ για σήμερα."}
+  ],
+  "build": [
+    {
+      "frame": "… is not my cup of tea.",
+      "options": [
+        {"en": "Football", "el": "Το ποδόσφαιρο δεν είναι του γούστου μου."},
+        {"en": "Horror films", "el": "Οι ταινίες τρόμου δεν είναι του γούστου μου."},
+        {"en": "Loud music", "el": "Η δυνατή μουσική δεν είναι του γούστου μου."},
+        {"en": "Camping", "el": "Το κάμπινγκ δεν είναι του γούστου μου."}
+      ]
+    },
+    {
+      "frame": "I was over the moon when ….",
+      "options": [
+        {"en": "you called", "el": "Πέταξα από τη χαρά μου όταν τηλεφώνησες."},
+        {"en": "I got the job", "el": "Πέταξα από τη χαρά μου όταν πήρα τη δουλειά."},
+        {"en": "my son came home", "el": "Πέταξα από τη χαρά μου όταν ήρθε σπίτι ο γιος μου."},
+        {"en": "we won", "el": "Πέταξα από τη χαρά μου όταν κερδίσαμε."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Κάποιος λέει «It is a piece of cake». Τι εννοεί;",
+      "say": "It is a piece of cake.",
+      "options": [{"text": "Είναι πανεύκολο.", "correct": true}, {"text": "Είναι ένα κομμάτι κέικ.", "why": "Κατά λέξη ναι, αλλά εδώ είναι έκφραση. Σημαίνει ότι κάτι είναι πολύ εύκολο, «παιχνιδάκι»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Βρέχει καρεκλοπόδαρα»;",
+      "options": [
+        {"text": "It is raining cats and dogs.", "correct": true},
+        {"text": "It is raining chair legs.", "why": "Οι εκφράσεις σπάνια μεταφράζονται λέξη προς λέξη. Εδώ οι Άγγλοι βλέπουν «γάτες και σκύλους»!"}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Κάποιος λέει «Are you pulling my leg?». Τι σε ρωτάει;",
+      "say": "Are you pulling my leg?",
+      "options": [{"text": "Με δουλεύεις;", "correct": true}, {"text": "Μου τραβάς το πόδι;", "why": "Αυτή είναι η μετάφραση λέξη προς λέξη. Η έκφραση σημαίνει «με πειράζεις, μου κάνεις πλάκα;»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Κάλλιο αργά παρά ποτέ.",
+      "words": ["Better", "late", "than", "never."],
+      "why": "Η σειρά είναι ίδια με τα ελληνικά: «Better late», δηλαδή «κάλλιο αργά», και μετά «than never», δηλαδή «παρά ποτέ».",
+      "mistakes": []
+    }
+  ],
+  "message": {
+    "text": "Χρησιμοποίησε μια έκφραση που έμαθες!",
+    "starter": "Today I feel ",
+    "help": ["over the moon", "under the weather", "because", "It was a piece of cake.", "once in a blue moon", "Better late than never!"]
+  }
+}

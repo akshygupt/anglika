@@ -1,0 +1,76 @@
+{
+  "id": "opinions",
+  "level": "B1",
+  "title": "Γνώμες",
+  "image": "opinions",
+  "words": [
+    {"en": "agree", "el": "συμφωνώ", "image": "agree", "example": "I completely agree with you.", "exampleEl": "Συμφωνώ απόλυτα μαζί σου."},
+    {"en": "disagree", "el": "διαφωνώ", "image": "disagree", "example": "I am afraid I disagree.", "exampleEl": "Φοβάμαι ότι διαφωνώ."},
+    {"en": "opinion", "el": "η γνώμη", "image": "opinions", "example": "In my opinion, it is too expensive.", "exampleEl": "Κατά τη γνώμη μου, είναι υπερβολικά ακριβό."},
+    {"en": "boring", "el": "βαρετός", "image": "boring", "example": "The book was boring.", "exampleEl": "Το βιβλίο ήταν βαρετό."},
+    {"en": "interesting", "el": "ενδιαφέρων", "image": "interesting", "example": "That is an interesting idea.", "exampleEl": "Αυτή είναι μια ενδιαφέρουσα ιδέα."},
+    {"en": "important", "el": "σημαντικός", "image": "important", "example": "Family is very important to me.", "exampleEl": "Η οικογένεια είναι πολύ σημαντική για μένα."},
+    {"en": "useful", "el": "χρήσιμος", "image": "how", "example": "This app is very useful.", "exampleEl": "Αυτή η εφαρμογή είναι πολύ χρήσιμη."},
+    {"en": "prefer", "el": "προτιμώ", "image": "which", "example": "I prefer tea to coffee.", "exampleEl": "Προτιμώ το τσάι από τον καφέ."},
+    {"en": "reason", "el": "ο λόγος", "image": "reason", "example": "What is the reason for this?", "exampleEl": "Ποιος είναι ο λόγος για αυτό;"},
+    {"en": "true", "el": "αληθινός", "image": "already", "example": "I don't think that is true.", "exampleEl": "Δεν νομίζω ότι αυτό είναι αλήθεια."}
+  ],
+  "phrases": [
+    {"en": "What do you think?", "el": "Τι νομίζεις;"},
+    {"en": "I don't think so.", "el": "Δεν νομίζω."},
+    {"en": "I see what you mean.", "el": "Καταλαβαίνω τι εννοείς."},
+    {"en": "It depends on the weather.", "el": "Εξαρτάται από τον καιρό."},
+    {"en": "You are right.", "el": "Έχεις δίκιο."}
+  ],
+  "build": [
+    {
+      "frame": "I think this film is ….",
+      "options": [
+        {"en": "interesting", "el": "Νομίζω ότι αυτή η ταινία είναι ενδιαφέρουσα."},
+        {"en": "boring", "el": "Νομίζω ότι αυτή η ταινία είναι βαρετή."},
+        {"en": "too long", "el": "Νομίζω ότι αυτή η ταινία είναι υπερβολικά μεγάλη."},
+        {"en": "better than the book", "el": "Νομίζω ότι αυτή η ταινία είναι καλύτερη από το βιβλίο."}
+      ]
+    },
+    {
+      "frame": "It depends on ….",
+      "options": [
+        {"en": "the price", "el": "Εξαρτάται από την τιμή."},
+        {"en": "the weather", "el": "Εξαρτάται από τον καιρό."},
+        {"en": "you", "el": "Εξαρτάται από σένα."},
+        {"en": "the day", "el": "Εξαρτάται από τη μέρα."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Συμφωνώ»;",
+      "options": [{"text": "I agree.", "correct": true}, {"text": "I am agree.", "why": "Το «agree» είναι ήδη ρήμα, όπως το «συμφωνώ». Δεν χρειάζεται το «am»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Έχεις δίκιο»;",
+      "options": [{"text": "You are right.", "correct": true}, {"text": "You have right.", "why": "Στα ελληνικά «έχουμε» δίκιο. Στα αγγλικά «είμαστε» σωστοί: «You are right»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "The lesson was boring, so I was ____.",
+      "hint": "Το μάθημα ήταν βαρετό, οπότε βαριόμουν.",
+      "say": "The lesson was boring, so I was bored.",
+      "options": [
+        {"text": "bored", "correct": true},
+        {"text": "boring", "why": "Το «boring» περιγράφει αυτό που προκαλεί βαρεμάρα. Αν πεις «I was boring», λες ότι εσύ ήσουν βαρετός! Το πώς νιώθεις είναι «bored»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Εξαρτάται από τον καιρό.",
+      "words": ["It", "depends", "on", "the", "weather."],
+      "why": "Ξεκίνα με «It depends». Στα ελληνικά λέμε «από», αλλά στα αγγλικά μετά το «depends» μπαίνει το «on».",
+      "mistakes": [{"starts": "Depends", "why": "Στα αγγλικά χρειάζεται το «It» στην αρχή: «It depends»."}]
+    }
+  ],
+  "message": {"text": "Πες μου τη γνώμη σου για μια ταινία ή ένα βιβλίο.", "starter": "In my opinion, ", "help": ["it is", "interesting", "boring", "because", "I prefer", "What do you think?"]}
+}

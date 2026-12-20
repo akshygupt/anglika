@@ -1,0 +1,84 @@
+{
+  "id": "news",
+  "level": "B2",
+  "title": "Ειδήσεις",
+  "image": "news",
+  "words": [
+    {"en": "headline", "el": "ο τίτλος είδησης", "image": "news", "example": "I only read the headline.", "exampleEl": "Διάβασα μόνο τον τίτλο."},
+    {"en": "government", "el": "η κυβέρνηση", "image": "embassy", "example": "The government was criticised.", "exampleEl": "Η κυβέρνηση δέχτηκε κριτική."},
+    {"en": "environment", "el": "το περιβάλλον", "image": "environment", "example": "We must protect the environment.", "exampleEl": "Πρέπει να προστατεύσουμε το περιβάλλον."},
+    {"en": "increase", "el": "η αύξηση", "image": "increase", "example": "There has been an increase in prices.", "exampleEl": "Έχει υπάρξει αύξηση στις τιμές."},
+    {"en": "decrease", "el": "η μείωση", "image": "decrease", "example": "We expect a decrease in tourism.", "exampleEl": "Περιμένουμε μείωση στον τουρισμό."},
+    {"en": "evidence", "el": "οι αποδείξεις", "image": "detective", "example": "There is no evidence of that.", "exampleEl": "Δεν υπάρχουν αποδείξεις για αυτό."},
+    {"en": "rescue", "el": "διασώζω", "image": "rescue", "example": "They managed to rescue everyone.", "exampleEl": "Κατάφεραν να διασώσουν τους πάντες."},
+    {"en": "damage", "el": "η ζημιά", "image": "storm", "example": "The storm caused serious damage.", "exampleEl": "Η καταιγίδα προκάλεσε σοβαρές ζημιές."},
+    {"en": "claim", "el": "ισχυρίζομαι", "image": "claim", "example": "Many people claim it is safe.", "exampleEl": "Πολλοί ισχυρίζονται ότι είναι ασφαλές."},
+    {"en": "reliable", "el": "αξιόπιστος", "image": "already", "example": "Is this source reliable?", "exampleEl": "Είναι αξιόπιστη αυτή η πηγή;"}
+  ],
+  "phrases": [
+    {"en": "It is said to be true.", "el": "Λέγεται ότι είναι αλήθεια."},
+    {"en": "The bridge was built in 1932.", "el": "Η γέφυρα χτίστηκε το 1932."},
+    {"en": "Nobody was injured.", "el": "Κανείς δεν τραυματίστηκε."},
+    {"en": "According to the news, it will snow.", "el": "Σύμφωνα με τις ειδήσεις, θα χιονίσει."},
+    {"en": "It has been cancelled.", "el": "Έχει ακυρωθεί."}
+  ],
+  "build": [
+    {
+      "frame": "The road has been ….",
+      "options": [
+        {"en": "closed", "el": "Ο δρόμος έχει κλείσει."},
+        {"en": "repaired", "el": "Ο δρόμος έχει επισκευαστεί."},
+        {"en": "damaged", "el": "Ο δρόμος έχει υποστεί ζημιά."},
+        {"en": "opened again", "el": "Ο δρόμος έχει ανοίξει ξανά."}
+      ]
+    },
+    {
+      "frame": "According to …, prices will go up.",
+      "options": [
+        {"en": "the news", "el": "Σύμφωνα με τις ειδήσεις, οι τιμές θα ανέβουν."},
+        {"en": "the government", "el": "Σύμφωνα με την κυβέρνηση, οι τιμές θα ανέβουν."},
+        {"en": "this article", "el": "Σύμφωνα με αυτό το άρθρο, οι τιμές θα ανέβουν."},
+        {"en": "experts", "el": "Σύμφωνα με τους ειδικούς, οι τιμές θα ανέβουν."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "The museum ____ in 1990.",
+      "hint": "Το μουσείο χτίστηκε το 1990.",
+      "say": "The museum was built in 1990.",
+      "options": [
+        {"text": "was built", "correct": true},
+        {"text": "built", "why": "Το μουσείο δεν έχτισε κάτι, το έχτισαν άλλοι. Όπως λέμε «χτίστηκε», λέμε «was built»."},
+        {"text": "has been built", "why": "Όταν λέμε πότε ακριβώς έγινε κάτι, όπως «in 1990», χρησιμοποιούμε το απλό παρελθόν: «was built»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Οι ειδήσεις είναι καλές»;",
+      "options": [{"text": "The news is good.", "correct": true}, {"text": "The news are good.", "why": "Παρόλο που τελειώνει σε «s», το «news» είναι πάντα ενικός στα αγγλικά: «The news is»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I need some ____ about the trip.",
+      "hint": "Χρειάζομαι μερικές πληροφορίες για το ταξίδι.",
+      "say": "I need some information about the trip.",
+      "options": [{"text": "information", "correct": true}, {"text": "informations", "why": "Στα ελληνικά λέμε «πληροφορίες», αλλά το «information» δεν έχει ποτέ πληθυντικό."}]
+    },
+    {
+      "type": "order",
+      "hint": "Λέγεται ότι είναι αλήθεια.",
+      "words": ["It", "is", "said", "to", "be", "true."],
+      "why": "Το «λέγεται ότι» γίνεται «It is said». Μετά συνεχίζουμε με «to be».",
+      "mistakes": [{"starts": "Is said", "why": "Στα αγγλικά χρειάζεται το «It» στην αρχή: «It is said»."}]
+    }
+  ],
+  "message": {
+    "text": "Γράψε μου μια είδηση που σου έκανε εντύπωση.",
+    "starter": "I read that ",
+    "help": ["according to", "has been", "was built", "I was surprised because", "What do you think?", "apparently"]
+  }
+}

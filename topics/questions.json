@@ -1,0 +1,77 @@
+{
+  "id": "questions",
+  "level": "A1",
+  "title": "Ερωτήσεις",
+  "image": "why",
+  "words": [
+    {"en": "who", "el": "ποιος", "image": "who", "example": "Who is he?", "exampleEl": "Ποιος είναι αυτός;"},
+    {"en": "what", "el": "τι", "image": "what", "example": "What is this?", "exampleEl": "Τι είναι αυτό;"},
+    {"en": "where", "el": "πού", "image": "where", "example": "Where are you?", "exampleEl": "Πού είσαι;"},
+    {"en": "when", "el": "πότε", "image": "when", "example": "When is your birthday?", "exampleEl": "Πότε είναι τα γενέθλιά σου;"},
+    {"en": "why", "el": "γιατί", "image": "why", "example": "Why are you sad?", "exampleEl": "Γιατί είσαι στενοχωρημένος;"},
+    {"en": "how", "el": "πώς", "image": "how", "example": "How is your mother?", "exampleEl": "Πώς είναι η μητέρα σου;"},
+    {"en": "which", "el": "ποιο", "image": "which", "example": "Which is your bag?", "exampleEl": "Ποια είναι η τσάντα σου;"},
+    {"en": "how much", "el": "πόσο", "image": "how-much", "example": "How much is the coffee?", "exampleEl": "Πόσο κάνει ο καφές;"},
+    {"en": "how many", "el": "πόσα", "image": "how-many", "example": "How many children do you have?", "exampleEl": "Πόσα παιδιά έχεις;"},
+    {"en": "how old", "el": "πόσων χρονών", "image": "how-old", "example": "How old are you?", "exampleEl": "Πόσων χρονών είσαι;"}
+  ],
+  "phrases": [
+    {"en": "What is your name?", "el": "Πώς σε λένε;"},
+    {"en": "Where do you live?", "el": "Πού μένεις;"},
+    {"en": "What time is it?", "el": "Τι ώρα είναι;"},
+    {"en": "Why not?", "el": "Γιατί όχι;"},
+    {"en": "Who is calling?", "el": "Ποιος τηλεφωνεί;"}
+  ],
+  "build": [
+    {
+      "frame": "Where is …?",
+      "options": [
+        {"en": "my phone", "el": "Πού είναι το τηλέφωνό μου;"},
+        {"en": "the bank", "el": "Πού είναι η τράπεζα;"},
+        {"en": "your house", "el": "Πού είναι το σπίτι σου;"},
+        {"en": "the toilet", "el": "Πού είναι η τουαλέτα;"}
+      ]
+    },
+    {
+      "frame": "When is …?",
+      "options": [
+        {"en": "your birthday", "el": "Πότε είναι τα γενέθλιά σου;"},
+        {"en": "the next train", "el": "Πότε είναι το επόμενο τρένο;"},
+        {"en": "the film", "el": "Πότε είναι η ταινία;"},
+        {"en": "breakfast", "el": "Πότε είναι το πρωινό;"}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς κάποιον το όνομά του;",
+      "options": [
+        {"text": "What is your name?", "correct": true},
+        {"text": "How is your name?", "why": "Στα ελληνικά ρωτάμε «πώς σε λένε», αλλά στα αγγλικά ρωτάμε «ποιο είναι το όνομά σου»: «What is your name?»"}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς «Πού μένεις;»",
+      "options": [
+        {"text": "Where do you live?", "correct": true},
+        {"text": "Where you live?", "why": "Στα ελληνικά αρκεί το «πού μένεις». Στα αγγλικά χρειάζεται και το «do» πριν από το «you»: «Where do you live?»"},
+        {"text": "Where are you live?", "why": "Το «are» σημαίνει «είσαι». Με το ρήμα «live» χρησιμοποιούμε το «do»: «Where do you live?»"}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Πόσων χρονών είσαι;",
+      "words": ["How", "old", "are", "you?"],
+      "why": "Ξεκίνα με «How old». Μετά λέμε «are you», δηλαδή «είσαι».",
+      "mistakes": [{"starts": "How are", "why": "Το «How are you?» σημαίνει «Τι κάνεις;». Για την ηλικία, το «old» μπαίνει αμέσως μετά το «How»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς για την ηλικία;",
+      "options": [{"text": "How old are you?", "correct": true}, {"text": "How many years do you have?", "why": "Στα αγγλικά δεν «έχουμε» χρόνια. Ρωτάμε πόσο μεγάλος είναι κάποιος: «How old are you?»"}]
+    }
+  ],
+  "message": {"text": "Κάνε μου μια ερώτηση!", "starter": "Hello! ", "help": ["How are you?", "Where are you?", "What time is it?", "When", "Why", "the film"]}
+}

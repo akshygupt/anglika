@@ -1,0 +1,84 @@
+{
+  "id": "plans",
+  "level": "A2",
+  "title": "Σχέδια",
+  "image": "plans",
+  "words": [
+    {"en": "tomorrow", "el": "αύριο", "image": "tomorrow", "example": "I am going to rest tomorrow.", "exampleEl": "Αύριο θα ξεκουραστώ."},
+    {"en": "weekend", "el": "το σαββατοκύριακο", "image": "weekend", "example": "Are you free this weekend?", "exampleEl": "Είσαι ελεύθερος αυτό το σαββατοκύριακο;"},
+    {"en": "visit", "el": "επισκέπτομαι", "image": "visit", "example": "We are going to visit my son.", "exampleEl": "Θα επισκεφτούμε τον γιο μου."},
+    {"en": "holiday", "el": "οι διακοπές", "image": "holiday", "example": "Our holiday starts on Monday.", "exampleEl": "Οι διακοπές μας ξεκινούν τη Δευτέρα."},
+    {"en": "invite", "el": "προσκαλώ", "image": "invite", "example": "I want to invite my friends.", "exampleEl": "Θέλω να προσκαλέσω τους φίλους μου."},
+    {"en": "party", "el": "το πάρτι", "image": "party", "example": "The party is on Saturday.", "exampleEl": "Το πάρτι είναι το Σάββατο."},
+    {"en": "meet", "el": "συναντώ", "image": "meet", "example": "Let's meet at the station.", "exampleEl": "Ας συναντηθούμε στον σταθμό."},
+    {"en": "travel", "el": "ταξιδεύω", "image": "travel", "example": "I want to travel more.", "exampleEl": "Θέλω να ταξιδεύω περισσότερο."},
+    {"en": "early", "el": "νωρίς", "image": "early", "example": "We have to leave early.", "exampleEl": "Πρέπει να φύγουμε νωρίς."},
+    {"en": "late", "el": "αργά", "image": "late", "example": "Don't come home late.", "exampleEl": "Μην έρθεις σπίτι αργά."}
+  ],
+  "phrases": [
+    {"en": "What are you doing tonight?", "el": "Τι κάνεις απόψε;"},
+    {"en": "I am going to cook.", "el": "Θα μαγειρέψω."},
+    {"en": "Would you like to come?", "el": "Θα ήθελες να έρθεις;"},
+    {"en": "That sounds great!", "el": "Ακούγεται υπέροχο!"},
+    {"en": "I will call you later.", "el": "Θα σου τηλεφωνήσω αργότερα."}
+  ],
+  "build": [
+    {
+      "frame": "I am going to … tomorrow.",
+      "options": [
+        {"en": "visit my son", "el": "Αύριο θα επισκεφτώ τον γιο μου."},
+        {"en": "buy a gift", "el": "Αύριο θα αγοράσω ένα δώρο."},
+        {"en": "stay at home", "el": "Αύριο θα μείνω στο σπίτι."},
+        {"en": "call the doctor", "el": "Αύριο θα τηλεφωνήσω στον γιατρό."}
+      ]
+    },
+    {
+      "frame": "Let's meet ….",
+      "options": [
+        {"en": "at the station", "el": "Ας συναντηθούμε στον σταθμό."},
+        {"en": "on Saturday", "el": "Ας συναντηθούμε το Σάββατο."},
+        {"en": "at eight", "el": "Ας συναντηθούμε στις οκτώ."},
+        {"en": "after work", "el": "Ας συναντηθούμε μετά τη δουλειά."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λες ένα σχέδιο που έχεις ήδη αποφασίσει;",
+      "options": [
+        {"text": "I am going to visit my son.", "correct": true},
+        {"text": "I going to visit my son.", "why": "Λείπει το «am». Η έκφραση είναι «I am going to» και μετά το ρήμα."},
+        {"text": "I am going to visiting my son.", "why": "Μετά το «going to» το ρήμα μένει απλό: «visit»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς προσκαλείς ευγενικά κάποιον;",
+      "options": [
+        {"text": "Would you like to come?", "correct": true},
+        {"text": "Do you like to come?", "why": "Το «Do you like» σημαίνει «σου αρέσει». Για πρόσκληση λέμε «Would you like», δηλαδή «θα ήθελες»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Θα σου τηλεφωνήσω αργότερα.",
+      "words": ["I", "will", "call", "you", "later."],
+      "why": "Ξεκίνα με «I will call», δηλαδή «θα τηλεφωνήσω». Στα αγγλικά το «you» μπαίνει μετά το ρήμα.",
+      "mistakes": [{"starts": "I will you", "why": "Στα ελληνικά λέμε «θα σου τηλεφωνήσω». Στα αγγλικά το «you» μπαίνει μετά: «I will call you»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "See you ____ Monday!",
+      "hint": "Τα λέμε τη Δευτέρα!",
+      "say": "See you on Monday!",
+      "options": [
+        {"text": "on", "correct": true},
+        {"text": "in", "why": "Με τις μέρες της εβδομάδας λέμε «on»: «on Monday». Το «in» είναι για μήνες και χρόνια."},
+        {"text": "at", "why": "Με τις μέρες της εβδομάδας λέμε «on»: «on Monday». Το «at» είναι για την ώρα."}
+      ]
+    }
+  ],
+  "message": {"text": "Κάλεσέ με κάπου!", "starter": "Would you like to ", "help": ["come for dinner", "go for a walk", "see a film", "on Saturday", "at eight", "?"]}
+}

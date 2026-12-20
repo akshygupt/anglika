@@ -1,0 +1,77 @@
+{
+  "id": "health",
+  "level": "A2",
+  "title": "Στον γιατρό",
+  "image": "doctor",
+  "words": [
+    {"en": "headache", "el": "ο πονοκέφαλος", "image": "headache", "example": "I have a headache.", "exampleEl": "Έχω πονοκέφαλο."},
+    {"en": "fever", "el": "ο πυρετός", "image": "fever", "example": "The baby has a fever.", "exampleEl": "Το μωρό έχει πυρετό."},
+    {"en": "medicine", "el": "το φάρμακο", "image": "medicine", "example": "Take this medicine after dinner.", "exampleEl": "Πάρε αυτό το φάρμακο μετά το βραδινό."},
+    {"en": "doctor", "el": "ο γιατρός", "image": "doctor", "example": "You should see a doctor.", "exampleEl": "Θα έπρεπε να δεις έναν γιατρό."},
+    {"en": "tooth", "el": "το δόντι", "image": "tooth", "example": "My tooth hurts a lot.", "exampleEl": "Με πονάει πολύ το δόντι μου."},
+    {"en": "leg", "el": "το πόδι", "image": "leg", "example": "I broke my leg last year.", "exampleEl": "Έσπασα το πόδι μου πέρσι."},
+    {"en": "ear", "el": "το αυτί", "image": "ear", "example": "My left ear hurts.", "exampleEl": "Με πονάει το αριστερό μου αυτί."},
+    {"en": "cough", "el": "ο βήχας", "image": "cough", "example": "He has a bad cough.", "exampleEl": "Έχει άσχημο βήχα."},
+    {"en": "appointment", "el": "το ραντεβού", "image": "appointment", "example": "I have an appointment at ten.", "exampleEl": "Έχω ραντεβού στις δέκα."},
+    {"en": "rest", "el": "ξεκουράζομαι", "image": "rest", "example": "You should rest today.", "exampleEl": "Θα έπρεπε να ξεκουραστείς σήμερα."}
+  ],
+  "phrases": [
+    {"en": "I don't feel well.", "el": "Δεν νιώθω καλά."},
+    {"en": "It hurts here.", "el": "Με πονάει εδώ."},
+    {"en": "What is the matter?", "el": "Τι συμβαίνει;"},
+    {"en": "Where is the nearest pharmacy?", "el": "Πού είναι το πιο κοντινό φαρμακείο;"},
+    {"en": "Get well soon!", "el": "Περαστικά!"}
+  ],
+  "build": [
+    {
+      "frame": "My … hurts.",
+      "options": [
+        {"en": "tooth", "el": "Με πονάει το δόντι μου."},
+        {"en": "ear", "el": "Με πονάει το αυτί μου."},
+        {"en": "leg", "el": "Με πονάει το πόδι μου."},
+        {"en": "back", "el": "Με πονάει η πλάτη μου."}
+      ]
+    },
+    {
+      "frame": "You should ….",
+      "options": [
+        {"en": "see a doctor", "el": "Θα έπρεπε να δεις έναν γιατρό."},
+        {"en": "rest", "el": "Θα έπρεπε να ξεκουραστείς."},
+        {"en": "drink some water", "el": "Θα έπρεπε να πιεις λίγο νερό."},
+        {"en": "stay at home", "el": "Θα έπρεπε να μείνεις στο σπίτι."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Έχω πονοκέφαλο»;",
+      "options": [
+        {"text": "I have a headache.", "correct": true},
+        {"text": "I have headache.", "why": "Στα ελληνικά δεν βάζουμε άρθρο, αλλά στα αγγλικά χρειάζεται το «a»: «a headache»."},
+        {"text": "My head has pain.", "why": "Θα σε καταλάβουν, αλλά στα αγγλικά λέμε απλώς «I have a headache»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς δίνεις μια συμβουλή;",
+      "options": [{"text": "You should rest.", "correct": true}, {"text": "You should to rest.", "why": "Στα ελληνικά λέμε «θα έπρεπε να», αλλά μετά το «should» δεν βάζουμε «to»: «You should rest»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Πού είναι το πιο κοντινό φαρμακείο;",
+      "words": ["Where", "is", "the", "nearest", "pharmacy?"],
+      "why": "Ξεκίνα με «Where is». Το «nearest», δηλαδή «πιο κοντινό», μπαίνει πριν από το «pharmacy».",
+      "mistakes": [{"starts": "Where the", "why": "Το «is» μπαίνει αμέσως μετά το «Where»: «Where is»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "My legs ____.",
+      "hint": "Με πονάνε τα πόδια μου.",
+      "say": "My legs hurt.",
+      "options": [{"text": "hurt", "correct": true}, {"text": "hurts", "why": "Το «hurts» θέλει ενικό, όπως στο «my leg hurts». Τα «legs» είναι πολλά, άρα λέμε «hurt»."}]
+    }
+  ],
+  "message": {"text": "Γράψε πώς νιώθεις σήμερα.", "starter": "Today I feel ", "help": ["well", "tired", "better", "because", "I need to rest.", "and you?"]}
+}

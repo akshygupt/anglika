@@ -1,0 +1,84 @@
+{
+  "id": "regrets",
+  "level": "B2",
+  "title": "Αν είχα…",
+  "image": "yesterday",
+  "words": [
+    {"en": "regret", "el": "μετανιώνω", "image": "sad", "example": "I regret nothing.", "exampleEl": "Δεν μετανιώνω για τίποτα."},
+    {"en": "opportunity", "el": "η ευκαιρία", "image": "chance", "example": "It was a missed opportunity.", "exampleEl": "Ήταν μια χαμένη ευκαιρία."},
+    {"en": "realise", "el": "συνειδητοποιώ", "image": "reason", "example": "I didn't realise it was so late.", "exampleEl": "Δεν συνειδητοποίησα ότι ήταν τόσο αργά."},
+    {"en": "avoid", "el": "αποφεύγω", "image": "never", "example": "You can't avoid him forever.", "exampleEl": "Δεν μπορείς να τον αποφεύγεις για πάντα."},
+    {"en": "mistake", "el": "το λάθος", "image": "cancel", "example": "Everyone makes a mistake sometimes.", "exampleEl": "Όλοι κάνουν κάποιο λάθος μερικές φορές."},
+    {"en": "advice", "el": "η συμβουλή", "image": "opinions", "example": "She gave me good advice.", "exampleEl": "Μου έδωσε μια καλή συμβουλή."},
+    {"en": "warn", "el": "προειδοποιώ", "image": "problems", "example": "They tried to warn us.", "exampleEl": "Προσπάθησαν να μας προειδοποιήσουν."},
+    {"en": "pretend", "el": "προσποιούμαι", "image": "theatre", "example": "He likes to pretend he is asleep.", "exampleEl": "Του αρέσει να προσποιείται ότι κοιμάται."},
+    {"en": "relief", "el": "η ανακούφιση", "image": "relief", "example": "What a relief to see you!", "exampleEl": "Τι ανακούφιση που σε βλέπω!"},
+    {"en": "eventually", "el": "τελικά", "image": "finish", "example": "We eventually found the house.", "exampleEl": "Τελικά βρήκαμε το σπίτι."}
+  ],
+  "phrases": [
+    {"en": "I should have called you.", "el": "Έπρεπε να σου είχα τηλεφωνήσει."},
+    {"en": "I wish I had more time.", "el": "Μακάρι να είχα περισσότερο χρόνο."},
+    {"en": "If I had known, I would have come.", "el": "Αν το ήξερα, θα είχα έρθει."},
+    {"en": "It is no use crying over spilt milk.", "el": "Ό,τι έγινε, έγινε."},
+    {"en": "It could have been worse.", "el": "Θα μπορούσε να ήταν και χειρότερα."}
+  ],
+  "build": [
+    {
+      "frame": "I should have ….",
+      "options": [
+        {"en": "called you", "el": "Έπρεπε να σου είχα τηλεφωνήσει."},
+        {"en": "listened to you", "el": "Έπρεπε να σε είχα ακούσει."},
+        {"en": "left earlier", "el": "Έπρεπε να είχα φύγει νωρίτερα."},
+        {"en": "taken an umbrella", "el": "Έπρεπε να είχα πάρει ομπρέλα."}
+      ]
+    },
+    {
+      "frame": "I wish I ….",
+      "options": [
+        {"en": "had more time", "el": "Μακάρι να είχα περισσότερο χρόνο."},
+        {"en": "lived near you", "el": "Μακάρι να έμενα κοντά σου."},
+        {"en": "could sing", "el": "Μακάρι να μπορούσα να τραγουδήσω."},
+        {"en": "knew the answer", "el": "Μακάρι να ήξερα την απάντηση."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "If I had known, I would ____ come.",
+      "hint": "Αν το ήξερα, θα είχα έρθει.",
+      "say": "If I had known, I would have come.",
+      "options": [
+        {"text": "have", "correct": true},
+        {"text": "had", "why": "Μετά το «would» μπαίνει πάντα «have», ποτέ «had»: «would have come»."},
+        {"text": "to have", "why": "Μετά το «would» δεν βάζουμε «to»: «would have come»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I wish I ____ you yesterday.",
+      "hint": "Μακάρι να σε είχα δει χθες.",
+      "say": "I wish I had seen you yesterday.",
+      "options": [
+        {"text": "had seen", "correct": true},
+        {"text": "saw", "why": "Για κάτι στο παρελθόν που δεν αλλάζει πια, μετά το «I wish» λέμε «had seen»."},
+        {"text": "have seen", "why": "Μετά το «I wish» πηγαίνουμε ένα βήμα πιο πίσω στο παρελθόν: «had seen»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Μου έδωσε μια συμβουλή»;",
+      "options": [{"text": "She gave me some advice.", "correct": true}, {"text": "She gave me an advice.", "why": "Το «advice» δεν μετριέται στα αγγλικά. Λέμε «some advice» ή «a piece of advice»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Έπρεπε να σου είχα τηλεφωνήσει.",
+      "words": ["I", "should", "have", "called", "you."],
+      "why": "Ξεκίνα με «I should have», δηλαδή «έπρεπε να είχα». Μετά το «called», και το «you» στο τέλος.",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Τι θα ήθελες να είχες κάνει διαφορετικά;", "starter": "I wish I had ", "help": ["learned", "visited", "told you", "more often", "It is never too late.", "If I had known,"]}
+}

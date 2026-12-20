@@ -1,0 +1,75 @@
+{
+  "id": "food",
+  "level": "A1",
+  "title": "Φαγητό",
+  "image": "apple",
+  "words": [
+    {"en": "apple", "el": "το μήλο", "image": "apple", "example": "I eat an apple every day.", "exampleEl": "Τρώω ένα μήλο κάθε μέρα."},
+    {"en": "orange", "el": "το πορτοκάλι", "image": "orange", "example": "The orange is sweet.", "exampleEl": "Το πορτοκάλι είναι γλυκό."},
+    {"en": "banana", "el": "η μπανάνα", "image": "banana", "example": "I like bananas.", "exampleEl": "Μου αρέσουν οι μπανάνες."},
+    {"en": "tomato", "el": "η ντομάτα", "image": "tomato", "example": "The tomatoes are fresh.", "exampleEl": "Οι ντομάτες είναι φρέσκες."},
+    {"en": "potato", "el": "η πατάτα", "image": "potato", "example": "I am cooking potatoes.", "exampleEl": "Μαγειρεύω πατάτες."},
+    {"en": "egg", "el": "το αυγό", "image": "egg", "example": "I have two eggs.", "exampleEl": "Έχω δύο αυγά."},
+    {"en": "cheese", "el": "το τυρί", "image": "cheese", "example": "I love Greek cheese.", "exampleEl": "Λατρεύω το ελληνικό τυρί."},
+    {"en": "milk", "el": "το γάλα", "image": "milk", "example": "The milk is cold.", "exampleEl": "Το γάλα είναι κρύο."},
+    {"en": "rice", "el": "το ρύζι", "image": "rice", "example": "I eat rice with chicken.", "exampleEl": "Τρώω ρύζι με κοτόπουλο."},
+    {"en": "honey", "el": "το μέλι", "image": "honey", "example": "Tea with honey, please.", "exampleEl": "Τσάι με μέλι, παρακαλώ."}
+  ],
+  "phrases": [
+    {"en": "I am hungry.", "el": "Πεινάω."},
+    {"en": "I am thirsty.", "el": "Διψάω."},
+    {"en": "What do you want to eat?", "el": "Τι θέλεις να φας;"},
+    {"en": "I like Greek food.", "el": "Μου αρέσει το ελληνικό φαγητό."},
+    {"en": "I don't like milk.", "el": "Δεν μου αρέσει το γάλα."}
+  ],
+  "build": [
+    {
+      "frame": "I like ….",
+      "options": [{"en": "cheese", "el": "Μου αρέσει το τυρί."}, {"en": "apples", "el": "Μου αρέσουν τα μήλα."}, {"en": "rice", "el": "Μου αρέσει το ρύζι."}, {"en": "honey", "el": "Μου αρέσει το μέλι."}]
+    },
+    {
+      "frame": "We need … and some milk.",
+      "options": [
+        {"en": "some eggs", "el": "Χρειαζόμαστε μερικά αυγά και λίγο γάλα."},
+        {"en": "some potatoes", "el": "Χρειαζόμαστε μερικές πατάτες και λίγο γάλα."},
+        {"en": "some cheese", "el": "Χρειαζόμαστε λίγο τυρί και λίγο γάλα."},
+        {"en": "some honey", "el": "Χρειαζόμαστε λίγο μέλι και λίγο γάλα."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Πεινάω»;",
+      "options": [
+        {"text": "I am hungry.", "correct": true},
+        {"text": "I hungry.", "why": "Στα ελληνικά το «πεινάω» είναι μία λέξη. Στα αγγλικά λέμε «είμαι πεινασμένος», άρα χρειάζεται το «am»: «I am hungry»."},
+        {"text": "I have hungry.", "why": "Για την πείνα, στα αγγλικά χρησιμοποιούμε το «είμαι» και όχι το «έχω»: «I am hungry»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λες ότι γενικά σου αρέσει το τυρί;",
+      "options": [
+        {"text": "I like cheese.", "correct": true},
+        {"text": "I like the cheese.", "why": "Το «the cheese» δείχνει ένα συγκεκριμένο τυρί. Όταν μιλάμε γενικά, δεν βάζουμε «the»: «I like cheese»."},
+        {"text": "Me like cheese.", "why": "Στα ελληνικά λέμε «μου αρέσει», αλλά στα αγγλικά ξεκινάμε με το «I»: «I like»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Δεν μου αρέσει το γάλα.",
+      "words": ["I", "don't", "like", "milk."],
+      "why": "Η σειρά είναι: «I», μετά «don't» για την άρνηση, μετά «like» και στο τέλος τι δεν σου αρέσει.",
+      "mistakes": [{"starts": "I like", "why": "Το «don't» μπαίνει πριν από το «like», όπως το «δεν» πριν από το ρήμα: «I don't like»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Τι θέλεις να φας;",
+      "words": ["What", "do", "you", "want", "to", "eat?"],
+      "why": "Η ερώτηση ξεκινάει με «What do you want», δηλαδή «Τι θέλεις». Μετά λέμε «to eat», δηλαδή «να φας».",
+      "mistakes": [{"starts": "What you", "why": "Σε αυτή την ερώτηση χρειάζεται το «do» πριν από το «you»: «What do you want»."}]
+    }
+  ],
+  "message": {"text": "Τι μαγειρεύεις σήμερα;", "starter": "Today I am cooking ", "help": ["chicken", "potatoes", "rice", "with cheese", "for you", "and"]}
+}

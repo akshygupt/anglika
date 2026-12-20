@@ -1,0 +1,80 @@
+{
+  "id": "clothes",
+  "level": "A1",
+  "title": "Ρούχα",
+  "image": "dress",
+  "words": [
+    {"en": "dress", "el": "το φόρεμα", "image": "dress", "example": "I like this dress.", "exampleEl": "Μου αρέσει αυτό το φόρεμα."},
+    {"en": "T-shirt", "el": "το μπλουζάκι", "image": "t-shirt", "example": "The T-shirt is blue.", "exampleEl": "Το μπλουζάκι είναι μπλε."},
+    {"en": "trousers", "el": "το παντελόνι", "image": "trousers", "example": "The trousers are long.", "exampleEl": "Το παντελόνι είναι μακρύ."},
+    {"en": "shoes", "el": "τα παπούτσια", "image": "shoes", "example": "My shoes are new.", "exampleEl": "Τα παπούτσια μου είναι καινούρια."},
+    {"en": "coat", "el": "το παλτό", "image": "coat", "example": "Take your coat.", "exampleEl": "Πάρε το παλτό σου."},
+    {"en": "hat", "el": "το καπέλο", "image": "hat", "example": "This is a nice hat.", "exampleEl": "Αυτό είναι ένα ωραίο καπέλο."},
+    {"en": "socks", "el": "οι κάλτσες", "image": "socks", "example": "I need warm socks.", "exampleEl": "Χρειάζομαι ζεστές κάλτσες."},
+    {"en": "scarf", "el": "το κασκόλ", "image": "scarf", "example": "The scarf is soft.", "exampleEl": "Το κασκόλ είναι απαλό."},
+    {"en": "gloves", "el": "τα γάντια", "image": "gloves", "example": "Where are my gloves?", "exampleEl": "Πού είναι τα γάντια μου;"},
+    {"en": "glasses", "el": "τα γυαλιά", "image": "glasses", "example": "I can't find my glasses.", "exampleEl": "Δεν βρίσκω τα γυαλιά μου."}
+  ],
+  "phrases": [
+    {"en": "Can I try this on?", "el": "Μπορώ να το δοκιμάσω;"},
+    {"en": "Do you have a smaller size?", "el": "Έχετε μικρότερο μέγεθος;"},
+    {"en": "It is too big.", "el": "Είναι υπερβολικά μεγάλο."},
+    {"en": "It looks good on you.", "el": "Σου πάει."},
+    {"en": "What are you wearing?", "el": "Τι φοράς;"}
+  ],
+  "build": [
+    {
+      "frame": "I am wearing ….",
+      "options": [
+        {"en": "a dress", "el": "Φοράω ένα φόρεμα."},
+        {"en": "a coat", "el": "Φοράω ένα παλτό."},
+        {"en": "my glasses", "el": "Φοράω τα γυαλιά μου."},
+        {"en": "new shoes", "el": "Φοράω καινούρια παπούτσια."}
+      ]
+    },
+    {
+      "frame": "Do you have this … in black?",
+      "options": [
+        {"en": "dress", "el": "Έχετε αυτό το φόρεμα σε μαύρο;"},
+        {"en": "T-shirt", "el": "Έχετε αυτό το μπλουζάκι σε μαύρο;"},
+        {"en": "hat", "el": "Έχετε αυτό το καπέλο σε μαύρο;"},
+        {"en": "coat", "el": "Έχετε αυτό το παλτό σε μαύρο;"}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Το παντελόνι είναι μακρύ»;",
+      "options": [
+        {"text": "The trousers are long.", "correct": true},
+        {"text": "The trousers is long.", "why": "Στα ελληνικά το παντελόνι είναι ένα, αλλά στα αγγλικά το «trousers» είναι πάντα πληθυντικός. Γι' αυτό λέμε «are»."},
+        {"text": "The trousers long.", "why": "Λείπει το «είναι». Το «trousers» είναι πληθυντικός, άρα λέμε «are»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λες ότι τώρα φοράς παλτό;",
+      "options": [
+        {"text": "I am wearing a coat.", "correct": true},
+        {"text": "I wear a coat.", "why": "Το «I wear» δείχνει κάτι που κάνουμε συχνά. Για αυτό που φοράς τώρα, λέμε «I am wearing»."},
+        {"text": "I am wearing coat.", "why": "Στα ελληνικά λέμε «φοράω παλτό», αλλά στα αγγλικά χρειάζεται το «a»: «a coat»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Πού είναι τα γυαλιά μου;",
+      "words": ["Where", "are", "my", "glasses?"],
+      "why": "Ξεκίνα με «Where are», γιατί τα γυαλιά είναι πληθυντικός. Το «my» μπαίνει πριν από το «glasses».",
+      "mistakes": [{"starts": "Where my", "why": "Το «are» μπαίνει αμέσως μετά το «Where»: «Where are»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Μου αρέσει αυτό το φόρεμα.",
+      "words": ["I", "like", "this", "dress."],
+      "why": "Ξεκίνα με «I like», δηλαδή «μου αρέσει». Το «this» μπαίνει πριν από το «dress», και δεν χρειάζεται «the».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Τι φοράς σήμερα;", "starter": "Today I am wearing ", "help": ["a dress", "a coat", "my glasses", "new shoes", "a T-shirt", "and"]}
+}

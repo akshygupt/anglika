@@ -1,0 +1,81 @@
+{
+  "id": "family",
+  "level": "A1",
+  "title": "Οικογένεια",
+  "image": "family",
+  "words": [
+    {"en": "mother", "el": "η μητέρα", "image": "mother", "example": "My mother is at home.", "exampleEl": "Η μητέρα μου είναι στο σπίτι."},
+    {"en": "father", "el": "ο πατέρας", "image": "father", "example": "My father likes coffee.", "exampleEl": "Στον πατέρα μου αρέσει ο καφές."},
+    {"en": "son", "el": "ο γιος", "image": "son", "example": "My son is tall.", "exampleEl": "Ο γιος μου είναι ψηλός."},
+    {"en": "daughter", "el": "η κόρη", "image": "daughter", "example": "My daughter is at work.", "exampleEl": "Η κόρη μου είναι στη δουλειά."},
+    {"en": "baby", "el": "το μωρό", "image": "baby", "example": "The baby is sleeping.", "exampleEl": "Το μωρό κοιμάται."},
+    {"en": "grandmother", "el": "η γιαγιά", "image": "grandmother", "example": "My grandmother cooks very well.", "exampleEl": "Η γιαγιά μου μαγειρεύει πολύ καλά."},
+    {"en": "grandfather", "el": "ο παππούς", "image": "grandfather", "example": "My grandfather likes music.", "exampleEl": "Στον παππού μου αρέσει η μουσική."},
+    {"en": "family", "el": "η οικογένεια", "image": "family", "example": "I love my family.", "exampleEl": "Αγαπώ την οικογένειά μου."},
+    {"en": "house", "el": "το σπίτι", "image": "house", "example": "Our house is small.", "exampleEl": "Το σπίτι μας είναι μικρό."},
+    {"en": "dog", "el": "ο σκύλος", "image": "dog", "example": "The dog is happy.", "exampleEl": "Ο σκύλος είναι χαρούμενος."}
+  ],
+  "phrases": [
+    {"en": "I miss you.", "el": "Μου λείπεις."},
+    {"en": "How are you?", "el": "Τι κάνεις;"},
+    {"en": "I am fine, thank you.", "el": "Είμαι καλά, ευχαριστώ."},
+    {"en": "How was your day?", "el": "Πώς ήταν η μέρα σου;"},
+    {"en": "See you soon!", "el": "Θα τα πούμε σύντομα!"}
+  ],
+  "build": [
+    {
+      "frame": "This is my ….",
+      "options": [
+        {"en": "son", "el": "Αυτός είναι ο γιος μου."},
+        {"en": "daughter", "el": "Αυτή είναι η κόρη μου."},
+        {"en": "family", "el": "Αυτή είναι η οικογένειά μου."},
+        {"en": "house", "el": "Αυτό είναι το σπίτι μου."}
+      ]
+    },
+    {
+      "frame": "I am …. And you?",
+      "options": [
+        {"en": "fine", "el": "Είμαι καλά. Εσύ;"},
+        {"en": "at home", "el": "Είμαι στο σπίτι. Εσύ;"},
+        {"en": "at work", "el": "Είμαι στη δουλειά. Εσύ;"},
+        {"en": "in Greece", "el": "Είμαι στην Ελλάδα. Εσύ;"}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Μου λείπεις»;",
+      "options": [{"text": "I miss you.", "correct": true}, {"text": "You miss me.", "why": "Αυτό σημαίνει το αντίθετο: «Σου λείπω». Στα αγγλικά ξεκινάμε με αυτόν που το νιώθει: «I miss you»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Η μητέρα μου είναι στο σπίτι»;",
+      "options": [
+        {"text": "My mother is at home.", "correct": true},
+        {"text": "The my mother is at home.", "why": "Στα ελληνικά λέμε «η μητέρα μου», αλλά στα αγγλικά το «my» δεν θέλει «the»: «my mother»."},
+        {"text": "The mother my is at home.", "why": "Το «my» μπαίνει πριν από το «mother», χωρίς «the»: «my mother»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Η Μαρία είναι εδώ»;",
+      "options": [{"text": "Maria is here.", "correct": true}, {"text": "The Maria is here.", "why": "Στα ελληνικά λέμε «η Μαρία», αλλά στα αγγλικά δεν βάζουμε «the» μπροστά από ονόματα ανθρώπων."}]
+    },
+    {
+      "type": "order",
+      "hint": "Πώς ήταν η μέρα σου;",
+      "words": ["How", "was", "your", "day?"],
+      "why": "Ξεκίνα με «How was», δηλαδή «Πώς ήταν». Το «your» μπαίνει πριν από το «day».",
+      "mistakes": [{"starts": "How your", "why": "Το «was» μπαίνει αμέσως μετά το «How»: «How was»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Αγαπώ την οικογένειά μου.",
+      "words": ["I", "love", "my", "family."],
+      "why": "Ξεκίνα με «I love», δηλαδή «αγαπώ». Το «my» μπαίνει πριν από το «family».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Πώς ήταν η μέρα σου;", "starter": "Hello! My day was ", "help": ["very good", "beautiful", "and", "I miss you", "How are you?", "See you soon!"]}
+}

@@ -1,0 +1,76 @@
+{
+  "id": "weather",
+  "level": "A2",
+  "title": "Καιρός",
+  "image": "weather",
+  "words": [
+    {"en": "rain", "el": "η βροχή", "image": "rain", "example": "I don't like the rain.", "exampleEl": "Δεν μου αρέσει η βροχή."},
+    {"en": "snow", "el": "το χιόνι", "image": "snow", "example": "There is snow on the mountain.", "exampleEl": "Έχει χιόνι στο βουνό."},
+    {"en": "wind", "el": "ο άνεμος", "image": "wind", "example": "The wind is very strong today.", "exampleEl": "Ο άνεμος είναι πολύ δυνατός σήμερα."},
+    {"en": "cloud", "el": "το σύννεφο", "image": "cloud", "example": "I can see a black cloud.", "exampleEl": "Βλέπω ένα μαύρο σύννεφο."},
+    {"en": "storm", "el": "η καταιγίδα", "image": "storm", "example": "The storm was terrible.", "exampleEl": "Η καταιγίδα ήταν τρομερή."},
+    {"en": "hot", "el": "ζεστός", "image": "hot", "example": "July is hotter than May.", "exampleEl": "Ο Ιούλιος είναι πιο ζεστός από τον Μάιο."},
+    {"en": "cold", "el": "κρύος", "image": "cold", "example": "It is very cold outside.", "exampleEl": "Κάνει πολύ κρύο έξω."},
+    {"en": "summer", "el": "το καλοκαίρι", "image": "summer", "example": "I love summer in Greece.", "exampleEl": "Λατρεύω το καλοκαίρι στην Ελλάδα."},
+    {"en": "winter", "el": "ο χειμώνας", "image": "winter", "example": "The winter here is long.", "exampleEl": "Ο χειμώνας εδώ είναι μεγάλος."},
+    {"en": "umbrella", "el": "η ομπρέλα", "image": "umbrella", "example": "Take an umbrella with you.", "exampleEl": "Πάρε μαζί σου μια ομπρέλα."}
+  ],
+  "phrases": [
+    {"en": "What is the weather like?", "el": "Τι καιρό κάνει;"},
+    {"en": "It is raining.", "el": "Βρέχει."},
+    {"en": "It is going to snow.", "el": "Θα χιονίσει."},
+    {"en": "Today is colder than yesterday.", "el": "Σήμερα κάνει πιο πολύ κρύο από χθες."},
+    {"en": "It is the hottest day of the year.", "el": "Είναι η πιο ζεστή μέρα του χρόνου."}
+  ],
+  "build": [
+    {
+      "frame": "Today is … than yesterday.",
+      "options": [
+        {"en": "hotter", "el": "Σήμερα κάνει πιο πολλή ζέστη από χθες."},
+        {"en": "colder", "el": "Σήμερα κάνει πιο πολύ κρύο από χθες."},
+        {"en": "better", "el": "Σήμερα είναι καλύτερα από χθες."},
+        {"en": "worse", "el": "Σήμερα είναι χειρότερα από χθες."}
+      ]
+    },
+    {
+      "frame": "It is ….",
+      "options": [{"en": "raining", "el": "Βρέχει."}, {"en": "snowing", "el": "Χιονίζει."}, {"en": "very hot", "el": "Κάνει πολλή ζέστη."}, {"en": "cold and windy", "el": "Κάνει κρύο και φυσάει."}]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Βρέχει»;",
+      "options": [
+        {"text": "It is raining.", "correct": true},
+        {"text": "Is raining.", "why": "Στα ελληνικά το «βρέχει» στέκεται μόνο του. Στα αγγλικά χρειάζεται και το «it»: «It is raining»."},
+        {"text": "It makes rain.", "why": "Στα ελληνικά λέμε «κάνει κρύο», αλλά στα αγγλικά για τον καιρό χρησιμοποιούμε το «is»: «It is raining»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Κάνει κρύο»;",
+      "options": [{"text": "It is cold.", "correct": true}, {"text": "It does cold.", "why": "Στα ελληνικά ο καιρός «κάνει». Στα αγγλικά ο καιρός «είναι»: «It is cold»."}]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "Athens is ____ than London.",
+      "hint": "Η Αθήνα είναι πιο ζεστή από το Λονδίνο.",
+      "say": "Athens is hotter than London.",
+      "options": [
+        {"text": "hotter", "correct": true},
+        {"text": "more hot", "why": "Στις μικρές λέξεις δεν βάζουμε «more». Προσθέτουμε «er» στο τέλος: «hotter»."},
+        {"text": "hottest", "why": "Το «hottest» σημαίνει «ο πιο ζεστός απ' όλους». Όταν συγκρίνουμε δύο, λέμε «hotter than»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Τι καιρό κάνει;",
+      "words": ["What", "is", "the", "weather", "like?"],
+      "why": "Η ερώτηση ξεκινάει με «What is» και τελειώνει με «like». Κατά λέξη: «πώς μοιάζει ο καιρός;»",
+      "mistakes": [{"starts": "What the", "why": "Το «is» μπαίνει αμέσως μετά το «What»: «What is»."}]
+    }
+  ],
+  "message": {"text": "Τι καιρό κάνει εκεί που είσαι;", "starter": "Today it is ", "help": ["sunny", "raining", "cold", "hotter than yesterday", "I need an umbrella.", "and"]}
+}

@@ -1,0 +1,79 @@
+{
+  "id": "films",
+  "level": "A1",
+  "title": "Ταινίες",
+  "image": "film",
+  "words": [
+    {"en": "film", "el": "η ταινία", "image": "film", "example": "I like this film.", "exampleEl": "Μου αρέσει αυτή η ταινία."},
+    {"en": "cinema", "el": "ο κινηματογράφος", "image": "cinema", "example": "The cinema is full.", "exampleEl": "Ο κινηματογράφος είναι γεμάτος."},
+    {"en": "popcorn", "el": "το ποπκόρν", "image": "popcorn", "example": "I would like some popcorn.", "exampleEl": "Θα ήθελα λίγο ποπκόρν."},
+    {"en": "television", "el": "η τηλεόραση", "image": "television", "example": "The television is on.", "exampleEl": "Η τηλεόραση είναι ανοιχτή."},
+    {"en": "theatre", "el": "το θέατρο", "image": "theatre", "example": "We are going to the theatre.", "exampleEl": "Πηγαίνουμε στο θέατρο."},
+    {"en": "music", "el": "η μουσική", "image": "music", "example": "The music is beautiful.", "exampleEl": "Η μουσική είναι όμορφη."},
+    {"en": "love", "el": "η αγάπη", "image": "love", "example": "It is a film about love.", "exampleEl": "Είναι μια ταινία για την αγάπη."},
+    {"en": "funny", "el": "αστείο", "image": "funny", "example": "This film is funny.", "exampleEl": "Αυτή η ταινία είναι αστεία."},
+    {"en": "sad", "el": "λυπητερό", "image": "sad", "example": "The end is sad.", "exampleEl": "Το τέλος είναι λυπητερό."},
+    {"en": "scary", "el": "τρομακτικό", "image": "scary", "example": "It is too scary for me.", "exampleEl": "Είναι υπερβολικά τρομακτικό για μένα."}
+  ],
+  "phrases": [
+    {"en": "Let's watch a film.", "el": "Ας δούμε μια ταινία."},
+    {"en": "What is it about?", "el": "Τι θέμα έχει;"},
+    {"en": "I don't understand.", "el": "Δεν καταλαβαίνω."},
+    {"en": "Can you say that again?", "el": "Μπορείς να το ξαναπείς;"},
+    {"en": "I really liked it.", "el": "Μου άρεσε πολύ."}
+  ],
+  "build": [
+    {
+      "frame": "I like … films.",
+      "options": [
+        {"en": "funny", "el": "Μου αρέσουν οι αστείες ταινίες."},
+        {"en": "sad", "el": "Μου αρέσουν οι λυπητερές ταινίες."},
+        {"en": "scary", "el": "Μου αρέσουν οι τρομακτικές ταινίες."},
+        {"en": "old", "el": "Μου αρέσουν οι παλιές ταινίες."}
+      ]
+    },
+    {
+      "frame": "The film was ….",
+      "options": [
+        {"en": "very good", "el": "Η ταινία ήταν πολύ καλή."},
+        {"en": "funny", "el": "Η ταινία ήταν αστεία."},
+        {"en": "sad", "el": "Η ταινία ήταν λυπητερή."},
+        {"en": "too long", "el": "Η ταινία ήταν υπερβολικά μεγάλη."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Βλέπω τηλεόραση»;",
+      "options": [
+        {"text": "I watch television.", "correct": true},
+        {"text": "I see television.", "why": "Στα ελληνικά λέμε «βλέπω» για όλα. Στα αγγλικά, όταν παρακολουθούμε κάτι με προσοχή, όπως τηλεόραση, λέμε «watch»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Δεν καταλαβαίνω»;",
+      "options": [
+        {"text": "I don't understand.", "correct": true},
+        {"text": "I no understand.", "why": "Για να πούμε «δεν», εδώ δεν χρησιμοποιούμε το «no». Λέμε «I don't» και μετά το ρήμα."},
+        {"text": "I not understand.", "why": "Το «not» χρειάζεται μαζί του το «do»: «I do not» ή πιο σύντομα «I don't»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Ας δούμε μια ταινία.",
+      "words": ["Let's", "watch", "a", "film."],
+      "why": "Ξεκίνα με «Let's», δηλαδή «ας». Μετά το ρήμα «watch» και στο τέλος «a film».",
+      "mistakes": []
+    },
+    {
+      "type": "order",
+      "hint": "Τι θέμα έχει;",
+      "words": ["What", "is", "it", "about?"],
+      "why": "Στα αγγλικά ρωτάμε «για τι είναι». Το «about» μπαίνει στο τέλος: «What is it about?»",
+      "mistakes": [{"starts": "What it", "why": "Σε αυτή την ερώτηση, το «is» μπαίνει πριν από το «it»: «What is it»."}]
+    }
+  ],
+  "message": {"text": "Ποια είναι η αγαπημένη σου ταινία; Γράψε τον τίτλο και πώς είναι.", "starter": "My favourite film is ", "help": ["It is", "funny", "sad", "beautiful", "and", "Do you like it?"]}
+}

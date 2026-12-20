@@ -1,0 +1,74 @@
+{
+  "id": "park",
+  "level": "A1",
+  "title": "Στο πάρκο",
+  "image": "tree",
+  "words": [
+    {"en": "park", "el": "το πάρκο", "image": "park", "example": "The park is very big.", "exampleEl": "Το πάρκο είναι πολύ μεγάλο."},
+    {"en": "tree", "el": "το δέντρο", "image": "tree", "example": "The tree is tall.", "exampleEl": "Το δέντρο είναι ψηλό."},
+    {"en": "flower", "el": "το λουλούδι", "image": "flower", "example": "This flower is yellow.", "exampleEl": "Αυτό το λουλούδι είναι κίτρινο."},
+    {"en": "bird", "el": "το πουλί", "image": "bird", "example": "The bird is singing.", "exampleEl": "Το πουλί κελαηδάει."},
+    {"en": "sun", "el": "ο ήλιος", "image": "sun", "example": "The sun is hot today.", "exampleEl": "Ο ήλιος καίει σήμερα."},
+    {"en": "ball", "el": "η μπάλα", "image": "ball", "example": "The ball is in the tree.", "exampleEl": "Η μπάλα είναι στο δέντρο."},
+    {"en": "ice cream", "el": "το παγωτό", "image": "ice-cream", "example": "I would like an ice cream.", "exampleEl": "Θα ήθελα ένα παγωτό."},
+    {"en": "fountain", "el": "το σιντριβάνι", "image": "fountain", "example": "The fountain is beautiful.", "exampleEl": "Το σιντριβάνι είναι όμορφο."},
+    {"en": "butterfly", "el": "η πεταλούδα", "image": "butterfly", "example": "I can see a butterfly.", "exampleEl": "Βλέπω μια πεταλούδα."},
+    {"en": "kite", "el": "ο χαρταετός", "image": "kite", "example": "The kite is very high.", "exampleEl": "Ο χαρταετός είναι πολύ ψηλά."}
+  ],
+  "phrases": [
+    {"en": "Let's go for a walk.", "el": "Πάμε μια βόλτα."},
+    {"en": "It is a beautiful day.", "el": "Είναι μια όμορφη μέρα."},
+    {"en": "Can I sit here?", "el": "Μπορώ να καθίσω εδώ;"},
+    {"en": "The children are playing.", "el": "Τα παιδιά παίζουν."},
+    {"en": "Do you come here often?", "el": "Έρχεσαι συχνά εδώ;"}
+  ],
+  "build": [
+    {
+      "frame": "I can see ….",
+      "options": [{"en": "a bird", "el": "Βλέπω ένα πουλί."}, {"en": "a tree", "el": "Βλέπω ένα δέντρο."}, {"en": "two ducks", "el": "Βλέπω δύο πάπιες."}, {"en": "the sun", "el": "Βλέπω τον ήλιο."}]
+    },
+    {
+      "frame": "Let's go to ….",
+      "options": [
+        {"en": "the park", "el": "Πάμε στο πάρκο."},
+        {"en": "the beach", "el": "Πάμε στην παραλία."},
+        {"en": "the cinema", "el": "Πάμε στον κινηματογράφο."},
+        {"en": "the shop", "el": "Πάμε στο κατάστημα."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Είναι μια όμορφη μέρα»;",
+      "options": [
+        {"text": "It is a beautiful day.", "correct": true},
+        {"text": "Is a beautiful day.", "why": "Στα ελληνικά λέμε μόνο «είναι». Στα αγγλικά χρειάζεται και το «it»: «It is»."},
+        {"text": "It is a day beautiful.", "why": "Στα αγγλικά το «beautiful» μπαίνει πριν από το «day»: «a beautiful day»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "The children ____ playing.",
+      "hint": "Τα παιδιά παίζουν.",
+      "say": "The children are playing.",
+      "options": [{"text": "are", "correct": true}, {"text": "is", "why": "Το «children» σημαίνει «παιδιά» και είναι πληθυντικός, παρόλο που δεν τελειώνει σε «s». Άρα λέμε «are»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Μπορώ να καθίσω εδώ;",
+      "words": ["Can", "I", "sit", "here?"],
+      "why": "Ξεκίνα με «Can I», δηλαδή «μπορώ». Μετά «sit» χωρίς «to», και στο τέλος «here».",
+      "mistakes": [{"starts": "I can", "why": "Για να κάνουμε ερώτηση, το «can» πηγαίνει πρώτο: «Can I»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Πάμε μια βόλτα.",
+      "words": ["Let's", "go", "for", "a", "walk."],
+      "why": "Ξεκίνα με «Let's go», δηλαδή «πάμε». Μετά λέμε «for a walk», δηλαδή «για μια βόλτα».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Τι βλέπεις έξω σήμερα;", "starter": "Today I can see ", "help": ["the sun", "a bird", "a tree", "some flowers", "It is beautiful.", "and"]}
+}

@@ -1,0 +1,74 @@
+{
+  "id": "shopping",
+  "level": "A1",
+  "title": "Ψώνια",
+  "image": "shopping-bag",
+  "words": [
+    {"en": "shop", "el": "το κατάστημα", "image": "shop", "example": "The shop is closed.", "exampleEl": "Το κατάστημα είναι κλειστό."},
+    {"en": "bag", "el": "η τσάντα", "image": "shopping-bag", "example": "Can I have a bag, please?", "exampleEl": "Μπορώ να έχω μια τσάντα, παρακαλώ;"},
+    {"en": "basket", "el": "το καλάθι", "image": "basket", "example": "The basket is full.", "exampleEl": "Το καλάθι είναι γεμάτο."},
+    {"en": "money", "el": "τα χρήματα", "image": "money", "example": "I don't have much money.", "exampleEl": "Δεν έχω πολλά χρήματα."},
+    {"en": "card", "el": "η κάρτα", "image": "card", "example": "Can I pay by card?", "exampleEl": "Μπορώ να πληρώσω με κάρτα;"},
+    {"en": "receipt", "el": "η απόδειξη", "image": "bill", "example": "Here is your receipt.", "exampleEl": "Ορίστε η απόδειξή σας."},
+    {"en": "gift", "el": "το δώρο", "image": "gift", "example": "This is a gift for you.", "exampleEl": "Αυτό είναι ένα δώρο για σένα."},
+    {"en": "book", "el": "το βιβλίο", "image": "book", "example": "The book is interesting.", "exampleEl": "Το βιβλίο είναι ενδιαφέρον."},
+    {"en": "phone", "el": "το τηλέφωνο", "image": "phone", "example": "My phone is old.", "exampleEl": "Το τηλέφωνό μου είναι παλιό."},
+    {"en": "flowers", "el": "τα λουλούδια", "image": "flowers", "example": "The flowers are beautiful.", "exampleEl": "Τα λουλούδια είναι όμορφα."}
+  ],
+  "phrases": [
+    {"en": "How much is it?", "el": "Πόσο κάνει;"},
+    {"en": "I am just looking.", "el": "Απλώς κοιτάζω."},
+    {"en": "It is too expensive.", "el": "Είναι υπερβολικά ακριβό."},
+    {"en": "I will take it.", "el": "Θα το πάρω."},
+    {"en": "What time do you close?", "el": "Τι ώρα κλείνετε;"}
+  ],
+  "build": [
+    {
+      "frame": "How much is this …?",
+      "options": [
+        {"en": "book", "el": "Πόσο κάνει αυτό το βιβλίο;"},
+        {"en": "bag", "el": "Πόσο κάνει αυτή η τσάντα;"},
+        {"en": "phone", "el": "Πόσο κάνει αυτό το τηλέφωνο;"},
+        {"en": "dress", "el": "Πόσο κάνει αυτό το φόρεμα;"}
+      ]
+    },
+    {
+      "frame": "I am looking for ….",
+      "options": [{"en": "a gift", "el": "Ψάχνω ένα δώρο."}, {"en": "a book", "el": "Ψάχνω ένα βιβλίο."}, {"en": "a bag", "el": "Ψάχνω μια τσάντα."}, {"en": "some flowers", "el": "Ψάχνω μερικά λουλούδια."}]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς ρωτάς «Πόσο κάνει;»",
+      "options": [
+        {"text": "How much is it?", "correct": true},
+        {"text": "How much it is?", "why": "Σε αυτή την ερώτηση, το «is» μπαίνει πριν από το «it»: «How much is it?»"},
+        {"text": "How much does?", "why": "Εδώ δεν μεταφράζουμε το «κάνει» λέξη προς λέξη. Ρωτάμε «πόσο είναι αυτό»: «How much is it?»"}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "The money ___ on the table.",
+      "hint": "Τα χρήματα είναι στο τραπέζι.",
+      "say": "The money is on the table.",
+      "options": [{"text": "is", "correct": true}, {"text": "are", "why": "Στα ελληνικά τα χρήματα είναι πληθυντικός, αλλά στα αγγλικά το «money» είναι πάντα ενικός. Λέμε «The money is»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Μπορώ να πληρώσω με κάρτα;",
+      "words": ["Can", "I", "pay", "by", "card?"],
+      "why": "Ξεκίνα με «Can I pay», δηλαδή «μπορώ να πληρώσω». Στο τέλος λέμε «by card».",
+      "mistakes": [{"starts": "I can", "why": "Για να κάνουμε ερώτηση, το «can» πηγαίνει πρώτο: «Can I»."}]
+    },
+    {
+      "type": "order",
+      "hint": "Θα το πάρω.",
+      "words": ["I", "will", "take", "it."],
+      "why": "Στα ελληνικά το «το» μπαίνει πριν από το ρήμα. Στα αγγλικά το «it» μπαίνει μετά: «I will take it».",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Τι χρειάζεται να αγοράσεις;", "starter": "I need to buy ", "help": ["some bread", "some milk", "a gift", "some flowers", "for you", "and"]}
+}

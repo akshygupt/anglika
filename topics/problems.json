@@ -1,0 +1,84 @@
+{
+  "id": "problems",
+  "level": "B1",
+  "title": "Προβλήματα στο ταξίδι",
+  "image": "problems",
+  "words": [
+    {"en": "delay", "el": "η καθυστέρηση", "image": "yet", "example": "There is a delay of two hours.", "exampleEl": "Υπάρχει καθυστέρηση δύο ωρών."},
+    {"en": "luggage", "el": "οι αποσκευές", "image": "suitcase", "example": "My luggage hasn't arrived.", "exampleEl": "Οι αποσκευές μου δεν έχουν φτάσει."},
+    {"en": "noisy", "el": "θορυβώδης", "image": "noisy", "example": "The room is too noisy.", "exampleEl": "Το δωμάτιο έχει υπερβολικό θόρυβο."},
+    {"en": "broken", "el": "χαλασμένος", "image": "broken", "example": "The air conditioning is broken.", "exampleEl": "Ο κλιματισμός είναι χαλασμένος."},
+    {"en": "complain", "el": "παραπονιέμαι", "image": "complain", "example": "I would like to complain.", "exampleEl": "Θα ήθελα να παραπονεθώ."},
+    {"en": "refund", "el": "η επιστροφή χρημάτων", "image": "how-much", "example": "Can I get a refund?", "exampleEl": "Μπορώ να πάρω τα χρήματά μου πίσω;"},
+    {"en": "cancel", "el": "ακυρώνω", "image": "cancel", "example": "They had to cancel the flight.", "exampleEl": "Αναγκάστηκαν να ακυρώσουν την πτήση."},
+    {"en": "miss", "el": "χάνω, δεν προλαβαίνω", "image": "miss", "example": "Hurry up or we will miss the bus!", "exampleEl": "Βιάσου, αλλιώς θα χάσουμε το λεωφορείο!"},
+    {"en": "steal", "el": "κλέβω", "image": "steal", "example": "Someone tried to steal my bag.", "exampleEl": "Κάποιος προσπάθησε να κλέψει την τσάντα μου."},
+    {"en": "embassy", "el": "η πρεσβεία", "image": "embassy", "example": "Where is the Greek embassy?", "exampleEl": "Πού είναι η ελληνική πρεσβεία;"}
+  ],
+  "phrases": [
+    {"en": "There is a problem with my room.", "el": "Υπάρχει ένα πρόβλημα με το δωμάτιό μου."},
+    {"en": "I have lost my passport.", "el": "Έχασα το διαβατήριό μου."},
+    {"en": "Could you help me, please?", "el": "Θα μπορούσατε να με βοηθήσετε, παρακαλώ;"},
+    {"en": "The shower doesn't work.", "el": "Το ντους δεν λειτουργεί."},
+    {"en": "Can I speak to the manager?", "el": "Μπορώ να μιλήσω με τον υπεύθυνο;"}
+  ],
+  "build": [
+    {
+      "frame": "I have lost my ….",
+      "options": [
+        {"en": "passport", "el": "Έχασα το διαβατήριό μου."},
+        {"en": "phone", "el": "Έχασα το τηλέφωνό μου."},
+        {"en": "luggage", "el": "Έχασα τις αποσκευές μου."},
+        {"en": "ticket", "el": "Έχασα το εισιτήριό μου."}
+      ]
+    },
+    {
+      "frame": "The … doesn't work.",
+      "options": [
+        {"en": "shower", "el": "Το ντους δεν λειτουργεί."},
+        {"en": "key", "el": "Το κλειδί δεν δουλεύει."},
+        {"en": "television", "el": "Η τηλεόραση δεν λειτουργεί."},
+        {"en": "lift", "el": "Το ασανσέρ δεν λειτουργεί."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Θέλεις να ζητήσεις βοήθεια πολύ ευγενικά. Τι λες;",
+      "options": [
+        {"text": "Could you help me, please?", "correct": true},
+        {"text": "Help me!", "why": "Αυτό ακούγεται σαν επείγουσα κραυγή για βοήθεια. Για ευγενική παράκληση λέμε «Could you help me, please?»"},
+        {"text": "Could you to help me, please?", "why": "Μετά το «could» το ρήμα μπαίνει χωρίς «to»: «Could you help me»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "My luggage ____ heavy.",
+      "hint": "Οι αποσκευές μου είναι βαριές.",
+      "say": "My luggage is heavy.",
+      "options": [{"text": "is", "correct": true}, {"text": "are", "why": "Στα ελληνικά οι αποσκευές είναι πληθυντικός, αλλά το «luggage» στα αγγλικά είναι πάντα ενικός."}]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Έχασα το τρένο»;",
+      "options": [
+        {"text": "I missed the train.", "correct": true},
+        {"text": "I lost the train.", "why": "Το «lost» σημαίνει ότι δεν ξέρεις πού βρίσκεται κάτι. Όταν δεν προλαβαίνεις το τρένο, λες «I missed the train»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Μπορώ να μιλήσω με τον υπεύθυνο;",
+      "words": ["Can", "I", "speak", "to", "the", "manager?"],
+      "why": "Ξεκίνα με «Can I speak». Στα ελληνικά λέμε «μιλάω με», αλλά στα αγγλικά λέμε «speak to».",
+      "mistakes": [{"starts": "I can", "why": "Για να κάνουμε ερώτηση, το «can» πηγαίνει πρώτο: «Can I»."}]
+    }
+  ],
+  "message": {
+    "text": "Φαντάσου ότι έχεις ένα πρόβλημα στο ξενοδοχείο. Γράψε στη ρεσεψιόν.",
+    "starter": "Hello, there is a problem with ",
+    "help": ["my room", "the shower", "It is too noisy.", "Could you", "help me", "please"]
+  }
+}

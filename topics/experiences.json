@@ -1,0 +1,84 @@
+{
+  "id": "experiences",
+  "level": "B1",
+  "title": "Εμπειρίες",
+  "image": "experiences",
+  "words": [
+    {"en": "abroad", "el": "στο εξωτερικό", "image": "travel", "example": "I have never lived abroad.", "exampleEl": "Δεν έχω ζήσει ποτέ στο εξωτερικό."},
+    {"en": "ever", "el": "ποτέ, κάποτε", "image": "how", "example": "Have you ever ridden a horse?", "exampleEl": "Έχεις ιππεύσει ποτέ άλογο;"},
+    {"en": "never", "el": "ποτέ, καμία φορά", "image": "never", "example": "She has never seen snow.", "exampleEl": "Δεν έχει δει ποτέ χιόνι."},
+    {"en": "already", "el": "ήδη", "image": "already", "example": "I have already eaten.", "exampleEl": "Έχω ήδη φάει."},
+    {"en": "yet", "el": "ακόμα", "image": "yet", "example": "He hasn't arrived yet.", "exampleEl": "Δεν έχει φτάσει ακόμα."},
+    {"en": "since", "el": "από τότε που, από", "image": "since", "example": "I have known her since 2005.", "exampleEl": "Τη γνωρίζω από το 2005."},
+    {"en": "adventure", "el": "η περιπέτεια", "image": "adventure", "example": "It was a real adventure.", "exampleEl": "Ήταν μια πραγματική περιπέτεια."},
+    {"en": "memory", "el": "η ανάμνηση", "image": "memory", "example": "That is my favourite memory.", "exampleEl": "Αυτή είναι η αγαπημένη μου ανάμνηση."},
+    {"en": "brave", "el": "γενναίος", "image": "brave", "example": "You were very brave.", "exampleEl": "Ήσουν πολύ γενναίος."},
+    {"en": "forget", "el": "ξεχνάω", "image": "forget", "example": "I will never forget that day.", "exampleEl": "Δεν θα ξεχάσω ποτέ εκείνη τη μέρα."}
+  ],
+  "phrases": [
+    {"en": "Have you ever been to London?", "el": "Έχεις πάει ποτέ στο Λονδίνο;"},
+    {"en": "I have been there twice.", "el": "Έχω πάει δύο φορές."},
+    {"en": "I have lived here for ten years.", "el": "Μένω εδώ δέκα χρόνια."},
+    {"en": "It was the best trip of my life.", "el": "Ήταν το καλύτερο ταξίδι της ζωής μου."},
+    {"en": "I can't wait to go back.", "el": "Ανυπομονώ να ξαναπάω."}
+  ],
+  "build": [
+    {
+      "frame": "I have never ….",
+      "options": [
+        {"en": "flown before", "el": "Δεν έχω ξαναπετάξει ποτέ."},
+        {"en": "been to Italy", "el": "Δεν έχω πάει ποτέ στην Ιταλία."},
+        {"en": "eaten sushi", "el": "Δεν έχω φάει ποτέ σούσι."},
+        {"en": "seen this film", "el": "Δεν έχω δει ποτέ αυτή την ταινία."}
+      ]
+    },
+    {
+      "frame": "I have lived here ….",
+      "options": [
+        {"en": "for ten years", "el": "Μένω εδώ δέκα χρόνια."},
+        {"en": "since 2010", "el": "Μένω εδώ από το 2010."},
+        {"en": "all my life", "el": "Μένω εδώ όλη μου τη ζωή."},
+        {"en": "for a long time", "el": "Μένω εδώ πολύ καιρό."}
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choose",
+      "question": "Πώς λέμε «Μένω εδώ δέκα χρόνια»;",
+      "options": [
+        {"text": "I have lived here for ten years.", "correct": true},
+        {"text": "I live here ten years.", "why": "Στα ελληνικά λέμε «μένω», στον ενεστώτα. Στα αγγλικά, για κάτι που ξεκίνησε παλιά και συνεχίζεται, λέμε «I have lived» και «for»."},
+        {"text": "I have lived here since ten years.", "why": "Το «since» δείχνει πότε ξεκίνησε κάτι, όπως «since 2010». Για διάρκεια λέμε «for ten years»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Τι λείπει;",
+      "prompt": "I have known Maria ____ 2005.",
+      "hint": "Γνωρίζω τη Μαρία από το 2005.",
+      "say": "I have known Maria since 2005.",
+      "options": [
+        {"text": "since", "correct": true},
+        {"text": "for", "why": "Το «for» δείχνει διάρκεια, όπως «for ten years». Το 2005 είναι η αρχή, άρα λέμε «since»."},
+        {"text": "from", "why": "Στα ελληνικά λέμε «από το 2005», αλλά με το «I have known» λέμε «since»."}
+      ]
+    },
+    {
+      "type": "choose",
+      "question": "Πώς λες ότι πήγες πέρσι;",
+      "options": [
+        {"text": "I went there last year.", "correct": true},
+        {"text": "I have been there last year.", "why": "Όταν λέμε πότε ακριβώς έγινε κάτι, όπως «last year», χρησιμοποιούμε το απλό παρελθόν: «I went»."}
+      ]
+    },
+    {
+      "type": "order",
+      "hint": "Δεν έχω δει ποτέ αυτή την ταινία.",
+      "words": ["I", "have", "never", "seen", "this", "film."],
+      "why": "Το «never» μπαίνει ανάμεσα στο «have» και το «seen». Δεν χρειάζεται άλλη άρνηση.",
+      "mistakes": []
+    }
+  ],
+  "message": {"text": "Γράψε για κάτι που δεν έχεις κάνει ποτέ, αλλά θα ήθελες.", "starter": "I have never ", "help": ["been to", "seen", "but I would like to", "one day", "with you", "because"]}
+}
