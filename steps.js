@@ -1,7 +1,7 @@
-import { checkOrder, fillFrame, shuffle } from './lesson.js';
+import { checkOrder, fillFrame, shuffle, spoken } from './lesson.js';
 import { markActive } from './progress.js';
 import { stopwatch } from './scores.js';
-import { clear, clearFeedback, el, image, langOf, main, mascot, phrase, picture, play, setBack, setBar, setNext, showBuddy, soft, sounds, tell } from './ui.js';
+import { clear, clearFeedback, el, image, langOf, main, mascot, phrase, picture, play, setBack, setBar, setNext, showBuddy, soft, sounds, tell, trickOf } from './ui.js';
 
 let run;
 
@@ -10,7 +10,9 @@ const PRAISE = ['Σωστά!', 'Τέλεια!', 'Μπράβο!', 'Ακριβώς
 const ENCOURAGE = ['Παραλίγο!', 'Καλή προσπάθεια!', 'Κοντά είσαι!'];
 
 function hintFor(s) {
+  if (s.tip || s.trick) return s.tip || s.trick;
   if (s.clues) return 'Πάτα «Κι άλλο στοιχείο» όσες φορές χρειαστείς.';
+  if (s.type === 'choose' && s.question === 'Τι απαντάς;') return 'Φαντάσου ότι κάποιος σου μιλάει. Τι θα του έλεγες;';
   if (s.type === 'choose' && s.hint) return 'Διάβασε πρώτα τα ελληνικά. Ποια λέξη τους λείπει από τα αγγλικά;';
   if (s.type === 'choose' && s.audio) return 'Πάτα «Πιο αργά» και άκουσε άλλη μία φορά.';
   if (s.type === 'order') return s.question ? 'Σκέψου πρώτα ποια λέξη είναι η χειρότερη απ’ όλες.' : 'Ξεκίνα με κεφαλαίο γράμμα και τέλειωσε με τελεία ή ερωτηματικό.';
@@ -21,6 +23,9 @@ function hintFor(s) {
     message: 'Γράψε κάτι μικρό. Ακόμα και τρεις λέξεις είναι υπέροχες!',
     memory: 'Πες δυνατά πού είδες κάθε κάρτα. Βοηθάει τη μνήμη!',
     matching: 'Ξεκίνα από τις λέξεις που ξέρεις σίγουρα.',
+    clock: 'Το «past» σημαίνει «και» και το «to» σημαίνει «παρά». Βάλε πρώτα την ώρα και μετά τα λεπτά.',
+    hidden: 'Πες τη λέξη αργά και σκέψου με ποιον ήχο ξεκινάει. Αν διστάζεις, πάτα «Άκουσε».',
+    mistake: 'Διάβασε την πρόταση δυνατά. Σε ποια λέξη σκοντάφτεις;',
     shelf: 'Φαντάσου κάθε πράγμα μέσα στο καλάθι σου καθώς το ακούς.',
     pay: 'Ξεκίνα από το μεγαλύτερο χαρτονόμισμα και συμπλήρωσε με κέρματα.',
   }[s.type] || 'Διάλεξε αυτό που σου φαίνεται πιο σωστό. Αν κάνεις λάθος, θα το δούμε μαζί!';
@@ -69,9 +74,10 @@ export function forward() {
   if (!run.pause?.(() => go(to), to)) go(to);
 }
 
-export function succeed(say) {
+// note: something worth knowing even after a right answer.
+export function succeed(say, note) {
   tick(false);
-  tell('good', run.misses ? 'Τα κατάφερες!' : oneOf(PRAISE));
+  tell('good', run.misses ? 'Τα κατάφερες!' : oneOf(PRAISE), note);
   if (say) play(say);
   if (!run.misses) run.score++;
   const word = run.steps[run.step].learns;
@@ -107,9 +113,15 @@ export const screens = {
       el('div', { className: 'panel' },
         el('p', { className: 'english', lang: 'en', textContent: s.example }),
         el('p', { className: 'greek', textContent: s.exampleEl }),
-        soft('🔊 Άκουσε τη φράση', () => play(s.example))));
+        soft('🔊 Άκουσε τη φράση', () => play(s.example))), trickOf(s.trick));
     setNext('Συνέχισε', forward);
     play(s.en);
+  },
+
+  rule(s) {
+    main.append(el('h1', { textContent: s.title }), el('div', { className: 'panel' }, ...s.explain.map(text => el('p', { textContent: text }))),
+      ...s.examples.map(x => el('div', { className: 'example' }, phrase(x.en), el('p', { className: 'greek', textContent: x.el }))), trickOf(s.trick));
+    setNext('Πάμε για εξάσκηση', forward);
   },
 
   phrase(s) {
@@ -122,6 +134,7 @@ export const screens = {
 
   choose(s) {
     main.append(el('h1', { textContent: s.question }));
+    if (s.before) main.append(el('div', { className: 'before', lang: 'en' }, ...s.before.map((text, i) => el('p', { className: i ? 'mine' : '', textContent: text }))));
     if (s.prompt) main.append(el('p', { className: 'english', lang: 'en', textContent: s.prompt }));
     if (s.hint) main.append(el('p', { className: 'greek', textContent: s.hint }));
     if (s.audio) { main.append(sounds(s.audio)); play(s.audio); }
@@ -146,7 +159,7 @@ export const screens = {
         const all = [...list.children];
         all.forEach(b => { b.disabled = true; });
         button.classList.add(option.correct ? 'good' : 'wrong');
-        if (option.correct) return succeed(s.say ?? option.text);
+        if (option.correct) return succeed(s.say ?? spoken(s), option.note);
         fail(option.why, () => {
           all.forEach(b => { b.disabled = false; });
           button.classList.remove('wrong');

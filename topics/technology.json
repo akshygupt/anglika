@@ -1,0 +1,232 @@
+{
+ "id": "technology",
+ "level": "B1",
+ "title": "Τεχνολογία",
+ "image": "computer",
+ "words": [
+  {
+   "en": "password",
+   "el": "ο κωδικός",
+   "image": "key",
+   "example": "I have forgotten my password.",
+   "exampleEl": "Ξέχασα τον κωδικό μου."
+  },
+  {
+   "en": "screen",
+   "el": "η οθόνη",
+   "image": "television",
+   "example": "The screen is too dark.",
+   "exampleEl": "Η οθόνη είναι πολύ σκοτεινή."
+  },
+  {
+   "en": "battery",
+   "el": "η μπαταρία",
+   "image": "battery",
+   "example": "My battery is almost empty.",
+   "exampleEl": "Η μπαταρία μου έχει σχεδόν τελειώσει."
+  },
+  {
+   "en": "charge",
+   "el": "φορτίζω",
+   "image": "charge",
+   "example": "You need to charge the phone every night.",
+   "exampleEl": "Πρέπει να φορτίζεις το κινητό κάθε βράδυ."
+  },
+  {
+   "en": "download",
+   "el": "κατεβάζω από το ίντερνετ",
+   "image": "download",
+   "example": "It is easy to download the app.",
+   "exampleEl": "Είναι εύκολο να κατεβάσεις την εφαρμογή."
+  },
+  {
+   "en": "search",
+   "el": "ψάχνω",
+   "image": "search",
+   "example": "I often search for new recipes.",
+   "exampleEl": "Ψάχνω συχνά για νέες συνταγές."
+  },
+  {
+   "en": "computer",
+   "el": "ο υπολογιστής",
+   "image": "computer",
+   "example": "My computer is very slow today.",
+   "exampleEl": "Ο υπολογιστής μου είναι πολύ αργός σήμερα."
+  },
+  {
+   "en": "delete",
+   "el": "διαγράφω",
+   "image": "no",
+   "example": "I didn't want to delete the photo.",
+   "exampleEl": "Δεν ήθελα να διαγράψω τη φωτογραφία."
+  },
+  {
+   "en": "save",
+   "el": "αποθηκεύω",
+   "image": "save",
+   "example": "Don't forget to save your work.",
+   "exampleEl": "Μην ξεχάσεις να αποθηκεύσεις τη δουλειά σου."
+  },
+  {
+   "en": "safe",
+   "el": "ασφαλής",
+   "image": "embassy",
+   "example": "This page is not safe.",
+   "exampleEl": "Αυτή η σελίδα δεν είναι ασφαλής."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "Could you show me how it works?",
+   "el": "Μπορείς να μου δείξεις πώς λειτουργεί;"
+  },
+  {
+   "en": "Is there free Wi-Fi here?",
+   "el": "Υπάρχει δωρεάν ασύρματο ίντερνετ εδώ;"
+  },
+  {
+   "en": "It has stopped working.",
+   "el": "Σταμάτησε να λειτουργεί."
+  },
+  {
+   "en": "Try turning it off and on again.",
+   "el": "Δοκίμασε να το κλείσεις και να το ανοίξεις ξανά."
+  },
+  {
+   "en": "I will never share my password.",
+   "el": "Δεν θα δώσω ποτέ τον κωδικό μου."
+  }
+ ],
+ "build": [
+  {
+   "frame": "Could you help me …?",
+   "options": [
+    {
+     "en": "send this photo",
+     "el": "Μπορείς να με βοηθήσεις να στείλω αυτή τη φωτογραφία;"
+    },
+    {
+     "en": "change my password",
+     "el": "Μπορείς να με βοηθήσεις να αλλάξω τον κωδικό μου;"
+    },
+    {
+     "en": "find my messages",
+     "el": "Μπορείς να με βοηθήσεις να βρω τα μηνύματά μου;"
+    },
+    {
+     "en": "make a video call",
+     "el": "Μπορείς να με βοηθήσεις να κάνω μια βιντεοκλήση;"
+    }
+   ]
+  },
+  {
+   "frame": "I have already ….",
+   "options": [
+    {
+     "en": "saved it",
+     "el": "Το έχω ήδη αποθηκεύσει."
+    },
+    {
+     "en": "charged the phone",
+     "el": "Έχω ήδη φορτίσει το κινητό."
+    },
+    {
+     "en": "downloaded the app",
+     "el": "Έχω ήδη κατεβάσει την εφαρμογή."
+    },
+    {
+     "en": "sent the message",
+     "el": "Έχω ήδη στείλει το μήνυμα."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "My phone has stopped ____.",
+   "hint": "Το κινητό μου σταμάτησε να λειτουργεί.",
+   "say": "My phone has stopped working.",
+   "options": [
+    {
+     "text": "working",
+     "correct": true
+    },
+    {
+     "text": "to work",
+     "why": "Μετά το «stop», για κάτι που δεν συνεχίζεται πια, βάζουμε το ρήμα με «-ing»: «stopped working»."
+    },
+    {
+     "text": "work",
+     "why": "Μετά το «stop» βάζουμε το ρήμα με «-ing»: «stopped working»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "If the battery is empty, you ____ charge it.",
+   "hint": "Αν η μπαταρία είναι άδεια, πρέπει να τη φορτίσεις.",
+   "say": "If the battery is empty, you should charge it.",
+   "options": [
+    {
+     "text": "should",
+     "correct": true
+    },
+    {
+     "text": "should to",
+     "why": "Μετά το «should» το ρήμα μπαίνει χωρίς «to»."
+    },
+    {
+     "text": "shoulds",
+     "why": "Το «should» δεν αλλάζει ποτέ και δεν παίρνει «s»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Σου γράφουν «Send us your password». Τι κάνεις;",
+   "options": [
+    {
+     "text": "I don't answer.",
+     "correct": true
+    },
+    {
+     "text": "I send it at once.",
+     "why": "Ποτέ! Μια τράπεζα ή εταιρεία δεν ζητάει τον κωδικό σου με μήνυμα. Το «at once» σημαίνει «αμέσως»."
+    },
+    {
+     "text": "I send half of it.",
+     "why": "Ούτε τον μισό! Τον κωδικό δεν τον δίνουμε σε κανέναν. Το «half» σημαίνει «μισό»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Μπορείς να μου δείξεις πώς λειτουργεί;",
+   "words": [
+    "Could",
+    "you",
+    "show",
+    "me",
+    "how",
+    "it",
+    "works?"
+   ],
+   "why": "Μετά το «Could you show me» λέμε «how it works». Δεν είναι ευθεία ερώτηση, γι’ αυτό δεν μπαίνει «does».",
+   "mistakes": []
+  }
+ ],
+ "message": {
+  "text": "Ζήτησε βοήθεια με το κινητό σου.",
+  "starter": "Could you help me? ",
+  "help": [
+   "My phone has stopped working.",
+   "I have forgotten my password.",
+   "The screen is dark.",
+   "I tried to",
+   "Thank you!"
+  ]
+ }
+}

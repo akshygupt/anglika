@@ -1,0 +1,236 @@
+{
+ "id": "cooking",
+ "level": "B1",
+ "title": "Μαγειρική",
+ "image": "cooked",
+ "words": [
+  {
+   "en": "recipe",
+   "el": "η συνταγή",
+   "image": "book",
+   "example": "This recipe has been in my family for years.",
+   "exampleEl": "Αυτή η συνταγή είναι στην οικογένειά μου εδώ και χρόνια."
+  },
+  {
+   "en": "ingredient",
+   "el": "το συστατικό",
+   "image": "tomato",
+   "example": "The most important ingredient is olive oil.",
+   "exampleEl": "Το πιο σημαντικό συστατικό είναι το ελαιόλαδο."
+  },
+  {
+   "en": "boil",
+   "el": "βράζω",
+   "image": "soup",
+   "example": "You should boil the pasta for ten minutes.",
+   "exampleEl": "Πρέπει να βράσεις τα ζυμαρικά δέκα λεπτά."
+  },
+  {
+   "en": "fry",
+   "el": "τηγανίζω",
+   "image": "pan",
+   "example": "My mother used to fry fish on Fridays.",
+   "exampleEl": "Η μητέρα μου συνήθιζε να τηγανίζει ψάρια τις Παρασκευές."
+  },
+  {
+   "en": "bake",
+   "el": "ψήνω στον φούρνο",
+   "image": "cake",
+   "example": "I have never tried to bake bread.",
+   "exampleEl": "Δεν έχω δοκιμάσει ποτέ να ψήσω ψωμί."
+  },
+  {
+   "en": "oven",
+   "el": "ο φούρνος",
+   "image": "oven",
+   "example": "The oven is still hot.",
+   "exampleEl": "Ο φούρνος είναι ακόμα ζεστός."
+  },
+  {
+   "en": "knife",
+   "el": "το μαχαίρι",
+   "image": "knife",
+   "example": "Be careful, the knife is sharp.",
+   "exampleEl": "Πρόσεχε, το μαχαίρι κόβει."
+  },
+  {
+   "en": "spoon",
+   "el": "το κουτάλι",
+   "image": "spoon",
+   "example": "The spoon is next to the plate.",
+   "exampleEl": "Το κουτάλι είναι δίπλα στο πιάτο."
+  },
+  {
+   "en": "taste",
+   "el": "δοκιμάζω τη γεύση",
+   "image": "ate",
+   "example": "You can taste the sauce now.",
+   "exampleEl": "Μπορείς να δοκιμάσεις τη σάλτσα τώρα."
+  },
+  {
+   "en": "delicious",
+   "el": "πεντανόστιμος",
+   "image": "love",
+   "example": "The pie smells delicious.",
+   "exampleEl": "Η πίτα μυρίζει υπέροχα."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "It is made with cheese and honey.",
+   "el": "Φτιάχνεται με τυρί και μέλι."
+  },
+  {
+   "en": "You need to add some salt.",
+   "el": "Πρέπει να προσθέσεις λίγο αλάτι."
+  },
+  {
+   "en": "Would you like to try it?",
+   "el": "Θα ήθελες να το δοκιμάσεις;"
+  },
+  {
+   "en": "It has been in the oven for an hour.",
+   "el": "Είναι στον φούρνο εδώ και μία ώρα."
+  },
+  {
+   "en": "I am allergic to nuts.",
+   "el": "Είμαι αλλεργική στους ξηρούς καρπούς."
+  }
+ ],
+ "build": [
+  {
+   "frame": "This dish is made with ….",
+   "options": [
+    {
+     "en": "olive oil and lemon",
+     "el": "Αυτό το πιάτο φτιάχνεται με ελαιόλαδο και λεμόνι."
+    },
+    {
+     "en": "fresh fish",
+     "el": "Αυτό το πιάτο φτιάχνεται με φρέσκο ψάρι."
+    },
+    {
+     "en": "aubergines",
+     "el": "Αυτό το πιάτο φτιάχνεται με μελιτζάνες."
+    },
+    {
+     "en": "rice and herbs",
+     "el": "Αυτό το πιάτο φτιάχνεται με ρύζι και μυρωδικά."
+    }
+   ]
+  },
+  {
+   "frame": "First you … the onions.",
+   "options": [
+    {
+     "en": "cut",
+     "el": "Πρώτα κόβεις τα κρεμμύδια."
+    },
+    {
+     "en": "wash",
+     "el": "Πρώτα πλένεις τα κρεμμύδια."
+    },
+    {
+     "en": "fry",
+     "el": "Πρώτα τηγανίζεις τα κρεμμύδια."
+    },
+    {
+     "en": "peel",
+     "el": "Πρώτα ξεφλουδίζεις τα κρεμμύδια."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "The bread ____ in this oven every morning.",
+   "hint": "Το ψωμί ψήνεται σε αυτόν τον φούρνο κάθε πρωί.",
+   "say": "The bread is baked in this oven every morning.",
+   "options": [
+    {
+     "text": "is baked",
+     "correct": true
+    },
+    {
+     "text": "bakes itself",
+     "why": "Στα ελληνικά λέμε «ψήνεται». Στα αγγλικά χρησιμοποιούμε το «is» με το «baked»."
+    },
+    {
+     "text": "is baking by",
+     "why": "Όταν κάποιος άλλος κάνει τη δουλειά και γίνεται κάθε μέρα, λέμε «is baked»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "I ____ cooking since nine.",
+   "hint": "Μαγειρεύω από τις εννέα.",
+   "say": "I have been cooking since nine.",
+   "options": [
+    {
+     "text": "have been",
+     "correct": true
+    },
+    {
+     "text": "am",
+     "why": "Στα ελληνικά λέμε «μαγειρεύω από τις εννέα». Στα αγγλικά, με το «since», λέμε «have been cooking»."
+    },
+    {
+     "text": "was",
+     "why": "Το «was cooking» σημαίνει ότι μαγείρευα κάποια στιγμή στο παρελθόν. Εδώ συνεχίζω ακόμα: «have been»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Ποια πρόταση είναι σωστή;",
+   "options": [
+    {
+     "text": "There is too much salt.",
+     "correct": true
+    },
+    {
+     "text": "There is too many salt.",
+     "why": "Το αλάτι δεν το μετράμε ένα ένα. Άρα λέμε «much» και όχι «many»."
+    },
+    {
+     "text": "There are too much salt.",
+     "why": "Το «salt» είναι ενικός, άρα λέμε «there is»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Θα ήθελες να το δοκιμάσεις;",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "to",
+    "try",
+    "it?"
+   ],
+   "why": "Ξεκίνα με «Would you like», δηλαδή «θα ήθελες», και μετά «to try it».",
+   "mistakes": [
+    {
+     "starts": "You would",
+     "why": "Για να κάνουμε ερώτηση, το «would» πηγαίνει πρώτο."
+    }
+   ]
+  }
+ ],
+ "message": {
+  "text": "Εξήγησε με λίγα λόγια την αγαπημένη σου συνταγή.",
+  "starter": "First you ",
+  "help": [
+   "Then you add",
+   "Put it in the oven",
+   "for an hour.",
+   "It is made with",
+   "It is delicious!"
+  ]
+ }
+}

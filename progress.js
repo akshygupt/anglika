@@ -1,5 +1,5 @@
 const KEY = 'athina';
-const empty = { step: {}, done: {}, learned: {}, goal: 0, level: '', at: 'A1', passed: {}, praised: '', days: [], cards: {}, scores: {}, stories: {} };
+const empty = { step: {}, done: {}, learned: {}, goal: 0, level: '', at: 'A1', passed: {}, praised: '', days: [], cards: {}, scores: {}, stories: {}, rules: {}, slow: false };
 
 // days: dates with activity. cards: word -> { box, due }. scores: results per Game, { at, points, seconds }.
 export let progress = { ...empty };

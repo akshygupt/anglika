@@ -1,0 +1,232 @@
+{
+ "id": "arts",
+ "level": "B2",
+ "title": "Βιβλία και τέχνες",
+ "image": "theatre",
+ "words": [
+  {
+   "en": "plot",
+   "el": "η πλοκή",
+   "image": "book",
+   "example": "The plot was hard to follow.",
+   "exampleEl": "Η πλοκή ήταν δύσκολο να την παρακολουθήσεις."
+  },
+  {
+   "en": "character",
+   "el": "ο χαρακτήρας, ο ήρωας",
+   "image": "masks",
+   "example": "The main character reminds me of my aunt.",
+   "exampleEl": "Ο βασικός χαρακτήρας μού θυμίζει τη θεία μου."
+  },
+  {
+   "en": "review",
+   "el": "η κριτική",
+   "image": "news",
+   "example": "The film got a terrible review.",
+   "exampleEl": "Η ταινία πήρε μια απαίσια κριτική."
+  },
+  {
+   "en": "audience",
+   "el": "το κοινό",
+   "image": "family",
+   "example": "The audience stood up and clapped.",
+   "exampleEl": "Το κοινό σηκώθηκε και χειροκρότησε."
+  },
+  {
+   "en": "performance",
+   "el": "η παράσταση, η ερμηνεία",
+   "image": "theatre",
+   "example": "Her performance was unforgettable.",
+   "exampleEl": "Η ερμηνεία της ήταν αξέχαστη."
+  },
+  {
+   "en": "ending",
+   "el": "το τέλος μιας ιστορίας",
+   "image": "finish",
+   "example": "I didn't expect that ending.",
+   "exampleEl": "Δεν περίμενα αυτό το τέλος."
+  },
+  {
+   "en": "masterpiece",
+   "el": "το αριστούργημα",
+   "image": "colours",
+   "example": "Many people consider it a masterpiece.",
+   "exampleEl": "Πολλοί το θεωρούν αριστούργημα."
+  },
+  {
+   "en": "moving",
+   "el": "συγκινητικός",
+   "image": "love",
+   "example": "It was a moving story about two sisters.",
+   "exampleEl": "Ήταν μια συγκινητική ιστορία για δύο αδελφές."
+  },
+  {
+   "en": "recommend",
+   "el": "προτείνω, συστήνω",
+   "image": "agree",
+   "example": "I would recommend it to anyone.",
+   "exampleEl": "Θα το πρότεινα σε όλους."
+  },
+  {
+   "en": "subtitles",
+   "el": "οι υπότιτλοι",
+   "image": "television",
+   "example": "We watched it with subtitles.",
+   "exampleEl": "Το είδαμε με υπότιτλους."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "It is based on a true story.",
+   "el": "Βασίζεται σε αληθινή ιστορία."
+  },
+  {
+   "en": "I couldn't put the book down.",
+   "el": "Δεν μπορούσα να αφήσω το βιβλίο."
+  },
+  {
+   "en": "It is worth seeing.",
+   "el": "Αξίζει να το δεις."
+  },
+  {
+   "en": "It wasn't as good as I expected.",
+   "el": "Δεν ήταν τόσο καλό όσο περίμενα."
+  },
+  {
+   "en": "Who is it written by?",
+   "el": "Ποιος το έχει γράψει;"
+  }
+ ],
+ "build": [
+  {
+   "frame": "What I liked most was ….",
+   "options": [
+    {
+     "en": "the ending",
+     "el": "Αυτό που μου άρεσε πιο πολύ ήταν το τέλος."
+    },
+    {
+     "en": "the music",
+     "el": "Αυτό που μου άρεσε πιο πολύ ήταν η μουσική."
+    },
+    {
+     "en": "the acting",
+     "el": "Αυτό που μου άρεσε πιο πολύ ήταν η ηθοποιία."
+    },
+    {
+     "en": "how funny it was",
+     "el": "Αυτό που μου άρεσε πιο πολύ ήταν το πόσο αστείο ήταν."
+    }
+   ]
+  },
+  {
+   "frame": "It is a film about ….",
+   "options": [
+    {
+     "en": "friendship",
+     "el": "Είναι μια ταινία για τη φιλία."
+    },
+    {
+     "en": "a family secret",
+     "el": "Είναι μια ταινία για ένα οικογενειακό μυστικό."
+    },
+    {
+     "en": "growing old",
+     "el": "Είναι μια ταινία για τα γηρατειά."
+    },
+    {
+     "en": "a woman who travels alone",
+     "el": "Είναι μια ταινία για μια γυναίκα που ταξιδεύει μόνη."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "The film is worth ____.",
+   "hint": "Η ταινία αξίζει να τη δεις.",
+   "say": "The film is worth seeing.",
+   "options": [
+    {
+     "text": "seeing",
+     "correct": true
+    },
+    {
+     "text": "to see",
+     "why": "Μετά το «worth» βάζουμε το ρήμα με «-ing», χωρίς «to»."
+    },
+    {
+     "text": "see",
+     "why": "Μετά το «worth» βάζουμε το ρήμα με «-ing»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "It is the book ____ made me cry.",
+   "hint": "Είναι το βιβλίο που με έκανε να κλάψω.",
+   "say": "It is the book that made me cry.",
+   "options": [
+    {
+     "text": "that",
+     "correct": true
+    },
+    {
+     "text": "who",
+     "why": "Το «who» το λέμε μόνο για ανθρώπους. Για πράγματα λέμε «that» ή «which»."
+    },
+    {
+     "text": "what",
+     "why": "Το ελληνικό «που» δεν είναι «what». Εδώ λέμε «that» ή «which»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Πώς λέμε «Βαρέθηκα με την ταινία»;",
+   "options": [
+    {
+     "text": "I was bored by the film.",
+     "correct": true
+    },
+    {
+     "text": "I was boring by the film.",
+     "why": "Το «boring» είναι αυτό που προκαλεί βαρεμάρα. Όποιος τη νιώθει είναι «bored»."
+    },
+    {
+     "text": "I bored the film.",
+     "why": "Έτσι λες ότι εσύ έκανες την ταινία να βαρεθεί! Λέμε «I was bored»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Βασίζεται σε αληθινή ιστορία.",
+   "words": [
+    "It",
+    "is",
+    "based",
+    "on",
+    "a",
+    "true",
+    "story."
+   ],
+   "why": "Λέμε «based on», δηλαδή «βασισμένο σε». Το «true» μπαίνει πριν από το «story».",
+   "mistakes": []
+  }
+ ],
+ "message": {
+  "text": "Πρότεινε μια ταινία ή ένα βιβλίο.",
+  "starter": "I would recommend ",
+  "help": [
+   "It is about",
+   "The plot",
+   "What I liked most was",
+   "It is based on a true story.",
+   "It is worth seeing."
+  ]
+ }
+}

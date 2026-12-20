@@ -1,0 +1,235 @@
+{
+ "id": "time",
+ "level": "A1",
+ "title": "Μέρες και ώρα",
+ "image": "clock",
+ "words": [
+  {
+   "en": "morning",
+   "el": "το πρωί",
+   "image": "morning",
+   "example": "I drink coffee in the morning.",
+   "exampleEl": "Πίνω καφέ το πρωί."
+  },
+  {
+   "en": "afternoon",
+   "el": "το απόγευμα",
+   "image": "afternoon",
+   "example": "We walk in the afternoon.",
+   "exampleEl": "Περπατάμε το απόγευμα."
+  },
+  {
+   "en": "evening",
+   "el": "το βράδυ, νωρίς",
+   "image": "evening",
+   "example": "This evening I am at home.",
+   "exampleEl": "Απόψε είμαι στο σπίτι."
+  },
+  {
+   "en": "night",
+   "el": "η νύχτα",
+   "image": "night",
+   "example": "The night is quiet.",
+   "exampleEl": "Η νύχτα είναι ήσυχη."
+  },
+  {
+   "en": "today",
+   "el": "σήμερα",
+   "image": "today",
+   "example": "Today is a good day.",
+   "exampleEl": "Σήμερα είναι μια καλή μέρα."
+  },
+  {
+   "en": "week",
+   "el": "η εβδομάδα",
+   "image": "week",
+   "example": "A week has seven days.",
+   "exampleEl": "Μια εβδομάδα έχει επτά μέρες."
+  },
+  {
+   "en": "Monday",
+   "el": "η Δευτέρα",
+   "image": "monday",
+   "example": "The shop is open on Monday.",
+   "exampleEl": "Το κατάστημα είναι ανοιχτό τη Δευτέρα."
+  },
+  {
+   "en": "Friday",
+   "el": "η Παρασκευή",
+   "image": "friday",
+   "example": "My birthday is on Friday.",
+   "exampleEl": "Τα γενέθλιά μου είναι την Παρασκευή."
+  },
+  {
+   "en": "Sunday",
+   "el": "η Κυριακή",
+   "image": "sunday",
+   "example": "We eat together on Sunday.",
+   "exampleEl": "Την Κυριακή τρώμε μαζί."
+  },
+  {
+   "en": "clock",
+   "el": "το ρολόι του τοίχου",
+   "image": "clock",
+   "example": "The clock is in the kitchen.",
+   "exampleEl": "Το ρολόι είναι στην κουζίνα."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "What time is it?",
+   "el": "Τι ώρα είναι;"
+  },
+  {
+   "en": "It is three o'clock.",
+   "el": "Είναι τρεις η ώρα."
+  },
+  {
+   "en": "What day is it today?",
+   "el": "Τι μέρα είναι σήμερα;"
+  },
+  {
+   "en": "Good morning!",
+   "el": "Καλημέρα!"
+  },
+  {
+   "en": "Have a nice week.",
+   "el": "Καλή εβδομάδα."
+  }
+ ],
+ "build": [
+  {
+   "frame": "It is … o'clock.",
+   "options": [
+    {
+     "en": "one",
+     "el": "Είναι μία η ώρα."
+    },
+    {
+     "en": "five",
+     "el": "Είναι πέντε η ώρα."
+    },
+    {
+     "en": "eight",
+     "el": "Είναι οκτώ η ώρα."
+    },
+    {
+     "en": "ten",
+     "el": "Είναι δέκα η ώρα."
+    }
+   ]
+  },
+  {
+   "frame": "See you on ….",
+   "options": [
+    {
+     "en": "Monday",
+     "el": "Τα λέμε τη Δευτέρα."
+    },
+    {
+     "en": "Friday",
+     "el": "Τα λέμε την Παρασκευή."
+    },
+    {
+     "en": "Saturday",
+     "el": "Τα λέμε το Σάββατο."
+    },
+    {
+     "en": "Sunday evening",
+     "el": "Τα λέμε την Κυριακή το βράδυ."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "See you ____ Friday.",
+   "hint": "Τα λέμε την Παρασκευή.",
+   "say": "See you on Friday.",
+   "options": [
+    {
+     "text": "on",
+     "correct": true
+    },
+    {
+     "text": "in",
+     "why": "Με τις μέρες λέμε «on»: «on Friday». Το «in» το λέμε με το πρωί: «in the morning»."
+    },
+    {
+     "text": "at",
+     "why": "Το «at» το λέμε με την ώρα: «at three». Με τις μέρες λέμε «on»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "The bus leaves ____ nine.",
+   "hint": "Το λεωφορείο φεύγει στις εννέα.",
+   "say": "The bus leaves at nine.",
+   "options": [
+    {
+     "text": "at",
+     "correct": true
+    },
+    {
+     "text": "on",
+     "why": "Με την ώρα λέμε «at»: «at nine». Το «on» το λέμε με τις μέρες."
+    },
+    {
+     "text": "in",
+     "why": "Με την ώρα λέμε «at»: «at nine»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Πας για ύπνο. Τι λες;",
+   "options": [
+    {
+     "text": "Good night!",
+     "correct": true
+    },
+    {
+     "text": "Good evening!",
+     "why": "Το «Good evening» σημαίνει «καλησπέρα» και το λέμε όταν συναντάμε κάποιον. Πριν από τον ύπνο λέμε «Good night»."
+    },
+    {
+     "text": "Good morning!",
+     "why": "Το «Good morning» σημαίνει «καλημέρα»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Τι ώρα είναι;",
+   "words": [
+    "What",
+    "time",
+    "is",
+    "it?"
+   ],
+   "why": "Ξεκίνα με «What time», δηλαδή «τι ώρα», και μετά «is it».",
+   "mistakes": [
+    {
+     "starts": "What is",
+     "why": "Το «what» και το «time» μένουν μαζί: «What time»."
+    }
+   ]
+  }
+ ],
+ "message": {
+  "text": "Κλείσε ένα ραντεβού με ένα αγαπημένο σου πρόσωπο.",
+  "starter": "Can we meet on ",
+  "help": [
+   "Friday",
+   "Sunday",
+   "in the morning",
+   "in the afternoon",
+   "at five o'clock",
+   "See you!"
+  ]
+ }
+}

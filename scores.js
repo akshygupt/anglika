@@ -1,5 +1,5 @@
 // Seconds a relaxed player needs. Up to this time nothing is lost; at three times as long the speed share is gone.
-const RELAXED = { memory: 90, matching: 80, roots: 70, math: 80, emotions: 110, sentences: 130, sounds: 60, guess: 75, list: 130, pay: 110, friends: 70 };
+const RELAXED = { memory: 90, matching: 80, roots: 70, math: 80, emotions: 110, sentences: 130, sounds: 60, guess: 75, list: 130, pay: 110, friends: 70, talk: 80, odd: 80, clock: 120, hidden: 120, packing: 120, mistake: 110 };
 const KEEP = 50;
 
 export function stopwatch(now = () => performance.now()) {
@@ -15,6 +15,7 @@ export function stopwatch(now = () => performance.now()) {
 export function accuracy(id, { right, total, slips }) {
   if (id === 'memory') return Math.min(1, 10 / (6 + slips));
   if (id === 'matching') return 10 / (10 + slips);
+  if (id === 'hidden') return 20 / (20 + slips);
   return right / total;
 }
 

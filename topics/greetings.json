@@ -1,0 +1,397 @@
+{
+ "id": "greetings",
+ "level": "A1",
+ "title": "Γνωριμία",
+ "image": "hello",
+ "words": [
+  {
+   "en": "hello",
+   "el": "γεια σου",
+   "image": "hello",
+   "example": "Hello, how are you?",
+   "exampleEl": "Γεια σου, τι κάνεις;"
+  },
+  {
+   "en": "name",
+   "el": "το όνομα",
+   "image": "name",
+   "example": "My name is Maria.",
+   "exampleEl": "Το όνομά μου είναι Μαρία."
+  },
+  {
+   "en": "fine",
+   "el": "καλά, μια χαρά",
+   "image": "agree",
+   "example": "I am fine, thank you.",
+   "exampleEl": "Είμαι καλά, ευχαριστώ."
+  },
+  {
+   "en": "thank you",
+   "el": "ευχαριστώ",
+   "image": "thank-you",
+   "example": "Thank you for your help.",
+   "exampleEl": "Ευχαριστώ για τη βοήθειά σου."
+  },
+  {
+   "en": "country",
+   "el": "η χώρα",
+   "image": "country",
+   "example": "Greece is a beautiful country.",
+   "exampleEl": "Η Ελλάδα είναι μια όμορφη χώρα."
+  },
+  {
+   "en": "live",
+   "el": "μένω, ζω",
+   "image": "house",
+   "example": "I live in Athens.",
+   "exampleEl": "Μένω στην Αθήνα."
+  },
+  {
+   "en": "yes",
+   "el": "ναι",
+   "image": "yes",
+   "example": "Yes, I speak English.",
+   "exampleEl": "Ναι, μιλάω αγγλικά."
+  },
+  {
+   "en": "no",
+   "el": "όχι",
+   "image": "no",
+   "example": "No, I am not from London.",
+   "exampleEl": "Όχι, δεν είμαι από το Λονδίνο."
+  },
+  {
+   "en": "friend",
+   "el": "ο φίλος, η φίλη",
+   "image": "friend",
+   "example": "She is my best friend.",
+   "exampleEl": "Είναι η καλύτερή μου φίλη."
+  },
+  {
+   "en": "children",
+   "el": "τα παιδιά",
+   "image": "baby",
+   "example": "I have two children.",
+   "exampleEl": "Έχω δύο παιδιά."
+  },
+  {
+   "en": "English",
+   "el": "τα αγγλικά",
+   "image": "book",
+   "example": "I am learning English.",
+   "exampleEl": "Μαθαίνω αγγλικά."
+  },
+  {
+   "en": "please",
+   "el": "παρακαλώ, όταν ζητάμε κάτι",
+   "image": "please",
+   "example": "I would like some water, please.",
+   "exampleEl": "Θα ήθελα λίγο νερό, παρακαλώ."
+  },
+  {
+   "en": "sorry",
+   "el": "συγγνώμη",
+   "image": "sorry",
+   "example": "I am sorry, I am late.",
+   "exampleEl": "Συγγνώμη, άργησα."
+  },
+  {
+   "en": "welcome",
+   "el": "καλώς ήρθες",
+   "image": "gift",
+   "example": "You are welcome in our house.",
+   "exampleEl": "Είσαι καλοδεχούμενος στο σπίτι μας."
+  },
+  {
+   "en": "birthday",
+   "el": "τα γενέθλια",
+   "image": "cake",
+   "example": "My birthday is in May.",
+   "exampleEl": "Τα γενέθλιά μου είναι τον Μάιο."
+  },
+  {
+   "en": "goodbye",
+   "el": "αντίο",
+   "image": "goodbye",
+   "example": "My friend says goodbye.",
+   "exampleEl": "Ο φίλος μου λέει αντίο."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "What is your name?",
+   "el": "Πώς σε λένε;"
+  },
+  {
+   "en": "Nice to meet you.",
+   "el": "Χαίρω πολύ."
+  },
+  {
+   "en": "Where are you from?",
+   "el": "Από πού είσαι;"
+  },
+  {
+   "en": "Where do you live?",
+   "el": "Πού μένεις;"
+  },
+  {
+   "en": "Do you have children?",
+   "el": "Έχεις παιδιά;"
+  },
+  {
+   "en": "What do you do?",
+   "el": "Τι δουλειά κάνεις;"
+  },
+  {
+   "en": "Sorry, can you say that again?",
+   "el": "Συγγνώμη, μπορείς να το ξαναπείς;"
+  },
+  {
+   "en": "It was nice talking to you.",
+   "el": "Χάρηκα που μιλήσαμε."
+  }
+ ],
+ "build": [
+  {
+   "frame": "I am from ….",
+   "options": [
+    {
+     "en": "Greece",
+     "el": "Είμαι από την Ελλάδα."
+    },
+    {
+     "en": "Athens",
+     "el": "Είμαι από την Αθήνα."
+    },
+    {
+     "en": "a small village",
+     "el": "Είμαι από ένα μικρό χωριό."
+    },
+    {
+     "en": "an island",
+     "el": "Είμαι από ένα νησί."
+    }
+   ]
+  },
+  {
+   "frame": "I have ….",
+   "options": [
+    {
+     "en": "a son",
+     "el": "Έχω έναν γιο."
+    },
+    {
+     "en": "a daughter",
+     "el": "Έχω μια κόρη."
+    },
+    {
+     "en": "two children",
+     "el": "Έχω δύο παιδιά."
+    },
+    {
+     "en": "three grandchildren",
+     "el": "Έχω τρία εγγόνια."
+    }
+   ]
+  },
+  {
+   "frame": "I like ….",
+   "options": [
+    {
+     "en": "music",
+     "el": "Μου αρέσει η μουσική."
+    },
+    {
+     "en": "cooking",
+     "el": "Μου αρέσει η μαγειρική."
+    },
+    {
+     "en": "travelling",
+     "el": "Μου αρέσουν τα ταξίδια."
+    },
+    {
+     "en": "old films",
+     "el": "Μου αρέσουν οι παλιές ταινίες."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "What is your name?",
+   "hint": "Πώς σε λένε;",
+   "audio": "What is your name?",
+   "options": [
+    {
+     "text": "My name is Maria.",
+     "correct": true
+    },
+    {
+     "text": "I am fine, thank you.",
+     "why": "Έτσι απαντάμε στο «How are you?», δηλαδή «τι κάνεις;». Εδώ σε ρωτούν πώς σε λένε."
+    },
+    {
+     "text": "My name Maria.",
+     "why": "Λείπει το ρήμα. Στα αγγλικά χρειάζεται το «is»: «My name is»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "How are you?",
+   "hint": "Τι κάνεις;",
+   "audio": "How are you?",
+   "options": [
+    {
+     "text": "I am fine, thank you. And you?",
+     "correct": true
+    },
+    {
+     "text": "I am from Greece.",
+     "why": "Αυτό σημαίνει «είμαι από την Ελλάδα». Εδώ σε ρωτούν αν είσαι καλά."
+    },
+    {
+     "text": "I am Maria.",
+     "why": "Αυτό λέει ποια είσαι. Εδώ σε ρωτούν αν είσαι καλά."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "Where are you from?",
+   "hint": "Από πού είσαι;",
+   "audio": "Where are you from?",
+   "options": [
+    {
+     "text": "I am from Greece.",
+     "correct": true
+    },
+    {
+     "text": "I am Greece.",
+     "why": "Έτσι λες ότι εσύ είσαι η Ελλάδα! Λείπει το «from», δηλαδή «από»."
+    },
+    {
+     "text": "I am fine.",
+     "why": "Αυτό σημαίνει «είμαι καλά». Εδώ σε ρωτούν από πού είσαι."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "Nice to meet you!",
+   "hint": "Χαίρω πολύ!",
+   "audio": "Nice to meet you!",
+   "options": [
+    {
+     "text": "Nice to meet you too!",
+     "correct": true
+    },
+    {
+     "text": "Yes, please.",
+     "why": "Αυτό σημαίνει «ναι, παρακαλώ» και το λέμε όταν μας προσφέρουν κάτι."
+    },
+    {
+     "text": "Goodbye!",
+     "why": "Αυτό σημαίνει «αντίο». Μόλις γνωριστήκατε!"
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "Do you have children?",
+   "hint": "Έχεις παιδιά;",
+   "audio": "Do you have children?",
+   "options": [
+    {
+     "text": "Yes, I have a son.",
+     "correct": true
+    },
+    {
+     "text": "Yes, I am a son.",
+     "why": "Αυτό σημαίνει «είμαι γιος». Για να πεις «έχω», λες «I have»."
+    },
+    {
+     "text": "Yes, I do a son.",
+     "why": "Για να πεις «έχω», λες «I have»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι απαντάς;",
+   "prompt": "Thank you!",
+   "hint": "Ευχαριστώ!",
+   "audio": "Thank you!",
+   "options": [
+    {
+     "text": "You're welcome.",
+     "correct": true
+    },
+    {
+     "text": "Please.",
+     "why": "Στα ελληνικά λέμε «παρακαλώ» και εδώ. Στα αγγλικά το «please» το λέμε μόνο όταν ζητάμε κάτι."
+    },
+    {
+     "text": "Sorry.",
+     "why": "Το «sorry» σημαίνει «συγγνώμη»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "____ do you live?",
+   "hint": "Πού μένεις;",
+   "say": "Where do you live?",
+   "options": [
+    {
+     "text": "Where",
+     "correct": true
+    },
+    {
+     "text": "Who",
+     "why": "Το «who» σημαίνει «ποιος». Εδώ ρωτάμε για τόπο, άρα «where»."
+    },
+    {
+     "text": "When",
+     "why": "Το «when» σημαίνει «πότε». Εδώ ρωτάμε για τόπο, άρα «where»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Είμαι από την Ελλάδα.",
+   "words": [
+    "I",
+    "am",
+    "from",
+    "Greece."
+   ],
+   "why": "Πρώτα «I am», δηλαδή «είμαι», μετά «from», δηλαδή «από», και στο τέλος η χώρα.",
+   "mistakes": [
+    {
+     "starts": "From",
+     "why": "Στα αγγλικά ξεκινάμε με το «I am»."
+    }
+   ]
+  }
+ ],
+ "message": {
+  "text": "Συστήσου σε κάποιον καινούριο!",
+  "starter": "Hello! My name is ",
+  "help": [
+   "I am from Greece.",
+   "I live in",
+   "I have two children.",
+   "Nice to meet you.",
+   "What is your name?",
+   "and"
+  ]
+ }
+}

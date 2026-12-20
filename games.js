@@ -4,7 +4,7 @@ import { costumeFor } from './mascot.js';
 import { gameState, progress, save, today } from './progress.js';
 import { accuracy, addScore, bestOf, compare, points } from './scores.js';
 import { fail, runSteps, screens, slip, succeed } from './steps.js';
-import { clear, clearFeedback, dress, el, image, main, mascot, play, playAll, setBack, setNext, soft, sounds, tell } from './ui.js';
+import { clear, clearFeedback, dress, el, image, main, mascot, picture, play, playAll, setBack, setNext, soft, sounds, tell } from './ui.js';
 
 // Opening the site with ?preview shows every Game, so content can be reviewed.
 export const preview = new URLSearchParams(location.search).has('preview');
@@ -96,15 +96,15 @@ screens.shelf = s => {
   function check() {
     lock(true);
     if (s.items.every(w => chosen.has(w))) return succeed();
-    fail(`Η λίστα έλεγε: ${s.items.map(w => `${w.en} (${w.el})`).join(', ')}.`, () => {
+    fail(s.why || `Η λίστα έλεγε: ${s.items.map(w => `${w.en} (${w.el})`).join(', ')}.`, () => {
       chosen.clear();
       lock(false);
       [...shelf.children].forEach(b => { b.classList.remove('good'); b.setAttribute('aria-pressed', 'false'); });
     });
   }
-  main.append(el('h1', { textContent: `Άκουσε και βρες ${s.items.length} πράγματα` }),
-    el('div', { className: 'sounds' }, soft('🔊 Άκουσε τη λίστα', () => playAll(names))), shelf);
-  playAll(names);
+  main.append(el('h1', { textContent: s.title || `Άκουσε και βρες ${s.items.length} πράγματα` }),
+    s.audio ? sounds(s.audio) : el('div', { className: 'sounds' }, soft('🔊 Άκουσε τη λίστα', () => playAll(names))), shelf);
+  if (s.audio) play(s.audio); else playAll(names);
 };
 
 screens.pay = s => {
@@ -128,6 +128,83 @@ screens.pay = s => {
   main.append(el('h1', { textContent: 'Πόσα πρέπει να δώσεις;' }), sounds(s.audio), shown, coins, el('div', { className: 'sounds' }, reset));
   update(0);
   play(s.audio);
+};
+
+// A clock face: the short hand follows the minutes, as on a real one.
+function clockFace(hour, minutes) {
+  const hand = (turn, length, width, colour) => `<path d="M50 50V${50 - length}" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" transform="rotate(${turn} 50 50)"/>`;
+  const numbers = Array.from({ length: 12 }, (_, i) => {
+    const a = (i + 1) * Math.PI / 6;
+    return `<text x="${50 + 37 * Math.sin(a)}" y="${50 - 37 * Math.cos(a) + 3.5}" text-anchor="middle" font-size="10" font-weight="700">${i + 1}</text>`;
+  }).join('');
+  return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="#fff3d6" stroke="#ff6fb1" stroke-width="5"/>${numbers}${hand(hour * 30 + minutes / 2, 20, 5, '#241352')}${hand(minutes * 6, 29, 3.5, '#8a2769')}<circle cx="50" cy="50" r="3.5" fill="#241352"/></svg>`;
+}
+const digital = (hour, minutes) => `${hour}:${String(minutes).padStart(2, '0')}`;
+
+screens.clock = s => {
+  let hour = 12, minutes = 0;
+  const face = el('div', { className: 'clock' }), shown = el('p', { className: 'word center' });
+  shown.setAttribute('aria-live', 'polite');
+  const draw = () => { face.innerHTML = clockFace(hour, minutes); shown.textContent = digital(hour, minutes); };
+  const set = (label, name, change) => Object.assign(el('button', { className: 'option', textContent: label, onclick: () => { change(); draw(); } }), { ariaLabel: name });
+  const buttons = [
+    set('− Ώρα', 'Μία ώρα πίσω', () => { hour = (hour + 10) % 12 + 1; }), set('+ Ώρα', 'Μία ώρα μπροστά', () => { hour = hour % 12 + 1; }),
+    set('− Λεπτά', 'Δεκαπέντε λεπτά πίσω', () => { minutes = (minutes + 45) % 60; }), set('+ Λεπτά', 'Δεκαπέντε λεπτά μπροστά', () => { minutes = (minutes + 15) % 60; }),
+  ];
+  const lock = on => buttons.forEach(b => { b.disabled = on; });
+  main.append(el('h1', { textContent: 'Τι ώρα άκουσες;' }), sounds(s.audio), face, shown, el('div', { className: 'options pairs' }, ...buttons));
+  draw();
+  play(s.audio);
+  setNext('Έλεγχος', function check() {
+    lock(true);
+    if (hour === s.hour && minutes === s.minutes) return succeed('', `${s.text} = ${s.el}`);
+    const rule = s.minutes === 45 ? ' Το «to» σημαίνει «παρά», άρα η ώρα δεν έχει έρθει ακόμα.' : s.minutes ? ' Το «past» σημαίνει «και», δηλαδή μετά την ώρα.' : '';
+    fail(`Το «${s.text}» σημαίνει «${s.el}», δηλαδή ${digital(s.hour, s.minutes)}.${rule}`, () => { lock(false); setNext('Έλεγχος', check); });
+  });
+};
+
+screens.hidden = s => {
+  const { word } = s, letters = [...word.en];
+  let at = 0;
+  const extra = shuffle([...'abcdefghiklmnoprstuwy'].filter(l => !letters.includes(l))).slice(0, 3);
+  const gaps = letters.map(() => el('span', { textContent: '_' }));
+  const keys = shuffle([...letters, ...extra]).map(letter => {
+    const key = el('button', { className: 'tile', lang: 'en', textContent: letter });
+    key.onclick = () => {
+      if (letter !== letters[at]) {
+        slip();
+        return tell('wrong', 'Όχι αυτό ακόμα', `Ψάχνουμε το ${at + 1}ο γράμμα. Πάτα «Άκουσε» για βοήθεια και δοκίμασε άλλο.`);
+      }
+      clearFeedback();
+      gaps[at++].textContent = letter;
+      key.disabled = true;
+      key.classList.add('used');
+      if (at < letters.length) return;
+      keys.forEach(k => { k.disabled = true; });
+      succeed(word.en, `${word.en} = ${word.el}`);
+    };
+    return key;
+  });
+  main.append(el('h1', { textContent: 'Ποια λέξη κρύβεται;' }), el('div', { className: 'center' }, picture(word.image), el('p', { className: 'greek', textContent: word.el })), sounds(word.en),
+    el('p', { className: 'gaps', lang: 'en' }, ...gaps), el('div', { className: 'tiles' }, ...keys));
+};
+
+screens.mistake = s => {
+  const line = el('div', { className: 'tiles' });
+  const buttons = s.words.map(text => el('button', { className: 'tile', lang: 'en', textContent: text }));
+  const lock = on => buttons.forEach(b => { b.disabled = on; });
+  const target = buttons[s.words.indexOf(s.wrong)];
+  buttons.forEach(button => {
+    button.onclick = () => {
+      lock(true);
+      if (button !== target) return fail(`Το «${button.textContent.replace(/[.,?!]$/, '')}» είναι μια χαρά. ${s.why}`, () => lock(false));
+      target.classList.add('fixed');
+      target.replaceChildren(el('s', { textContent: s.wrong }), s.right ? ` ${s.right}` : '');
+      succeed(s.say, s.why);
+    };
+  });
+  line.append(...buttons);
+  main.append(el('h1', { textContent: 'Πάτησε τη λέξη που είναι λάθος' }), el('p', { className: 'greek', textContent: s.el }), line);
 };
 
 const leave = () => location.assign('#/games');
@@ -161,7 +238,7 @@ function playGame(game, topics) {
       el('h1', { className: 'pixel', textContent: result.points < 50 ? 'Τέλος!' : 'Μπράβο!' }),
       el('p', { className: 'points' }, el('strong', { textContent: result.points }), ' από 100'))),
       el('p', { textContent: compare(before, result.points) }),
-      el('p', { className: 'greek', textContent: pairs ? `Βρήκες ${pairs} ζευγάρια. Λάθος δοκιμές: ${slips}.` : `Σωστά με την πρώτη: ${right} από ${total}.` })),
+      el('p', { className: 'greek', textContent: game.id === 'hidden' ? `Βρήκες ${total} λέξεις. Λάθος γράμματα: ${slips}.` : pairs ? `Βρήκες ${pairs} ζευγάρια. Λάθος δοκιμές: ${slips}.` : `Σωστά με την πρώτη: ${right} από ${total}.` })),
     scoreBoard(list),
     el('p', { className: 'count', textContent: 'Οι βαθμοί βγαίνουν κυρίως από τα σωστά και λίγο από τον χρόνο. Όσο διαβάζεις μια εξήγηση, ο χρόνος σταματάει.' }),
     el('div', { className: 'sounds' }, soft('Άλλο παιχνίδι', leave)));

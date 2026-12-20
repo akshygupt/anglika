@@ -1,0 +1,1694 @@
+[
+ {
+  "level": "A1",
+  "id": "be",
+  "title": "am, is, are: είμαι, είσαι, είναι",
+  "explain": [
+   "Το ρήμα «είμαι» αλλάζει ανάλογα με το πρόσωπο: I am, you are, he is, she is, it is, we are, they are.",
+   "Στα αγγλικά λέμε πάντα ποιος: «I am» και όχι σκέτο «am».",
+   "Για άρνηση βάζουμε «not» μετά: «I am not»."
+  ],
+  "examples": [
+   {
+    "en": "I am happy.",
+    "el": "Είμαι χαρούμενη."
+   },
+   {
+    "en": "She is my daughter.",
+    "el": "Είναι η κόρη μου."
+   },
+   {
+    "en": "They are not at home.",
+    "el": "Δεν είναι στο σπίτι."
+   }
+  ],
+  "trick": "Το «am» πάει μόνο με το «I», είναι αχώριστοι φίλοι. Ένας άλλος: «is». Πολλοί ή εσύ: «are».",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "We ____ from Greece.",
+    "hint": "Είμαστε από την Ελλάδα.",
+    "say": "We are from Greece.",
+    "options": [
+     {
+      "text": "are",
+      "correct": true
+     },
+     {
+      "text": "is",
+      "why": "Το «we» σημαίνει «εμείς», δηλαδή πολλοί. Άρα λέμε «are»."
+     },
+     {
+      "text": "am",
+      "why": "Το «am» πάει μόνο με το «I»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «Είναι ζεστό»;",
+    "options": [
+     {
+      "text": "It is hot.",
+      "correct": true
+     },
+     {
+      "text": "Is hot.",
+      "why": "Στα αγγλικά χρειάζεται πάντα υποκείμενο. Εδώ βάζουμε το «it»: «It is hot»."
+     },
+     {
+      "text": "It are hot.",
+      "why": "Το «it» είναι ένα πράγμα, άρα λέμε «is»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Δεν είμαι κουρασμένη.",
+    "words": [
+     "I",
+     "am",
+     "not",
+     "tired."
+    ],
+    "why": "Πρώτα «I am», μετά «not» και στο τέλος πώς νιώθεις."
+   }
+  ]
+ },
+ {
+  "level": "A1",
+  "id": "articles",
+  "title": "a, an, the: ένα και το",
+  "explain": [
+   "Το «a» σημαίνει «ένας, μία, ένα». Πριν από φωνήεν στον ήχο γίνεται «an»: «an apple».",
+   "Το «the» σημαίνει «ο, η, το, οι, τα». Είναι ίδιο για όλα!",
+   "Πριν από ονόματα ανθρώπων δεν βάζουμε τίποτα: «Maria» και όχι «the Maria»."
+  ],
+  "examples": [
+   {
+    "en": "I have a dog.",
+    "el": "Έχω έναν σκύλο."
+   },
+   {
+    "en": "She eats an apple.",
+    "el": "Τρώει ένα μήλο."
+   },
+   {
+    "en": "The dog is in the garden.",
+    "el": "Ο σκύλος είναι στον κήπο."
+   }
+  ],
+  "trick": "Το «n» στο «an» είναι γεφυράκι, για να μη σκοντάψουν δύο φωνήεντα: a-n-apple!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I would like ____ orange.",
+    "hint": "Θα ήθελα ένα πορτοκάλι.",
+    "say": "I would like an orange.",
+    "options": [
+     {
+      "text": "an",
+      "correct": true
+     },
+     {
+      "text": "a",
+      "why": "Το «orange» ξεκινάει με φωνήεν, άρα χρειάζεται το «n»: «an orange»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «Η Μαρία είναι εδώ»;",
+    "options": [
+     {
+      "text": "Maria is here.",
+      "correct": true
+     },
+     {
+      "text": "The Maria is here.",
+      "why": "Στα αγγλικά δεν βάζουμε άρθρο πριν από τα ονόματα των ανθρώπων."
+     },
+     {
+      "text": "A Maria is here.",
+      "why": "Το «a» σημαίνει «μία». Πριν από ονόματα δεν βάζουμε άρθρο."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I have a cat. ____ cat is black.",
+    "hint": "Έχω μια γάτα. Η γάτα είναι μαύρη.",
+    "say": "I have a cat. The cat is black.",
+    "options": [
+     {
+      "text": "The",
+      "correct": true
+     },
+     {
+      "text": "A",
+      "why": "Την ξέρουμε πια τη γάτα, την είπαμε ήδη. Άρα λέμε «the», δηλαδή «η»."
+     },
+     {
+      "text": "An",
+      "why": "Το «an» σημαίνει «μία» και μπαίνει πριν από φωνήεν. Εδώ θέλουμε «η», άρα «the»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A1",
+  "id": "plural",
+  "title": "Ένα και πολλά: cat, cats",
+  "explain": [
+   "Για τα πολλά βάζουμε «s» στο τέλος: «one cat, two cats».",
+   "Μετά από «s», «sh», «ch» και «x» βάζουμε «es»: «two buses».",
+   "Μερικές λέξεις αλλάζουν εντελώς: man, men. Woman, women. Child, children."
+  ],
+  "examples": [
+   {
+    "en": "I have two brothers.",
+    "el": "Έχω δύο αδελφούς."
+   },
+   {
+    "en": "The buses are late.",
+    "el": "Τα λεωφορεία έχουν αργήσει."
+   },
+   {
+    "en": "The children are happy.",
+    "el": "Τα παιδιά είναι χαρούμενα."
+   }
+  ],
+  "trick": "Το «s» είναι σαν ουρίτσα: όταν είναι πολλά, βγάζουν ουρά! Οι men, οι women και τα children βαριούνται τις ουρές.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I have three ____.",
+    "hint": "Έχω τρία βιβλία.",
+    "say": "I have three books.",
+    "options": [
+     {
+      "text": "books",
+      "correct": true
+     },
+     {
+      "text": "book",
+      "why": "Είναι τρία, άρα χρειάζεται «s» στο τέλος: «books»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Two ____ are waiting.",
+    "hint": "Δύο γυναίκες περιμένουν.",
+    "say": "Two women are waiting.",
+    "options": [
+     {
+      "text": "women",
+      "correct": true
+     },
+     {
+      "text": "womans",
+      "why": "Το «woman» δεν παίρνει «s». Αλλάζει και γίνεται «women»."
+     },
+     {
+      "text": "woman",
+      "why": "Το «woman» είναι μία γυναίκα. Οι δύο είναι «women»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «κόκκινα μήλα»;",
+    "options": [
+     {
+      "text": "red apples",
+      "correct": true
+     },
+     {
+      "text": "reds apples",
+      "why": "Μόνο το πράγμα παίρνει «s». Το «red» δεν αλλάζει ποτέ."
+     },
+     {
+      "text": "red apple",
+      "why": "Αυτό είναι ένα μήλο. Για πολλά λέμε «apples»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A1",
+  "id": "present",
+  "title": "Κάθε μέρα: I work, she works",
+  "explain": [
+   "Για όσα κάνουμε συχνά ή πάντα λέμε το ρήμα όπως είναι: «I work».",
+   "Με το «he», το «she» και το «it» βάζουμε «s»: «she works».",
+   "Για άρνηση λέμε «don't». Με το «he», το «she» και το «it» λέμε «doesn't», και τότε φεύγει το «s»."
+  ],
+  "examples": [
+   {
+    "en": "I drink coffee every morning.",
+    "el": "Πίνω καφέ κάθε πρωί."
+   },
+   {
+    "en": "My son lives in London.",
+    "el": "Ο γιος μου μένει στο Λονδίνο."
+   },
+   {
+    "en": "She doesn't eat meat.",
+    "el": "Δεν τρώει κρέας."
+   }
+  ],
+  "trick": "Η «she» και ο «he» έχουν ένα μόνο «s» για να το μοιραστούν. Αν το πάρει το «doesn't», δεν μένει άλλο για το ρήμα!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "My sister ____ in a bank.",
+    "hint": "Η αδελφή μου δουλεύει σε τράπεζα.",
+    "say": "My sister works in a bank.",
+    "options": [
+     {
+      "text": "works",
+      "correct": true
+     },
+     {
+      "text": "work",
+      "why": "Η αδελφή μου είναι «she», άρα το ρήμα παίρνει «s»: «works»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "He doesn't ____ fish.",
+    "hint": "Δεν του αρέσει το ψάρι.",
+    "say": "He doesn't like fish.",
+    "options": [
+     {
+      "text": "like",
+      "correct": true
+     },
+     {
+      "text": "likes",
+      "why": "Το «s» το έχει ήδη πάρει το «doesn't». Το ρήμα μένει σκέτο: «like»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «Δεν μιλάω γαλλικά»;",
+    "options": [
+     {
+      "text": "I don't speak French.",
+      "correct": true
+     },
+     {
+      "text": "I not speak French.",
+      "why": "Μόνο του το «not» δεν φτάνει. Λέμε «I don't speak»."
+     },
+     {
+      "text": "I doesn't speak French.",
+      "why": "Το «doesn't» πάει με το «he», το «she» και το «it». Με το «I» λέμε «don't»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A1",
+  "id": "questions-do",
+  "title": "Ερωτήσεις: Do you…?",
+  "explain": [
+   "Στα ελληνικά αλλάζουμε μόνο τον τόνο της φωνής. Στα αγγλικά βάζουμε στην αρχή το «Do»: «Do you like tea?».",
+   "Με το «he», το «she» και το «it» λέμε «Does», και το ρήμα μένει χωρίς «s».",
+   "Με το «είμαι» και το «can» δεν χρειάζεται «do». Απλώς έρχονται πρώτα: «Are you…?», «Can you…?»."
+  ],
+  "examples": [
+   {
+    "en": "Do you like tea?",
+    "el": "Σου αρέσει το τσάι;"
+   },
+   {
+    "en": "Does she live here?",
+    "el": "Μένει εδώ;"
+   },
+   {
+    "en": "Are you ready?",
+    "el": "Είσαι έτοιμη;"
+   }
+  ],
+  "trick": "Το «Do» είναι το κουδούνι της πόρτας: το χτυπάς πρώτα και μετά ρωτάς. Ντιν ντο!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "____ you speak English?",
+    "hint": "Μιλάς αγγλικά;",
+    "say": "Do you speak English?",
+    "options": [
+     {
+      "text": "Do",
+      "correct": true
+     },
+     {
+      "text": "Are",
+      "why": "Το «speak» είναι ρήμα που δείχνει πράξη, άρα η ερώτηση ξεκινάει με «Do»."
+     },
+     {
+      "text": "Does",
+      "why": "Το «does» πάει με το «he», το «she» και το «it». Με το «you» λέμε «Do»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Does he ____ coffee?",
+    "hint": "Του αρέσει ο καφές;",
+    "say": "Does he like coffee?",
+    "options": [
+     {
+      "text": "like",
+      "correct": true
+     },
+     {
+      "text": "likes",
+      "why": "Το «s» βρίσκεται ήδη μέσα στο «Does». Το ρήμα μένει σκέτο: «like»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Πού μένεις;",
+    "words": [
+     "Where",
+     "do",
+     "you",
+     "live?"
+    ],
+    "why": "Πρώτα η ερωτηματική λέξη «Where», μετά «do», μετά «you» και στο τέλος το ρήμα."
+   }
+  ]
+ },
+ {
+  "level": "A1",
+  "id": "in-on-at",
+  "title": "in, on, at: πότε και πού",
+  "explain": [
+   "Για χρόνο: «at» με την ώρα, «on» με τις μέρες, «in» με μήνες, χρόνια και το πρωί.",
+   "Για τόπο: «in» σημαίνει «μέσα σε» και «on» «πάνω σε».",
+   "Το «at» δείχνει ένα σημείο: «at home», «at the station»."
+  ],
+  "examples": [
+   {
+    "en": "I wake up at seven.",
+    "el": "Ξυπνάω στις επτά."
+   },
+   {
+    "en": "The party is on Friday.",
+    "el": "Το πάρτι είναι την Παρασκευή."
+   },
+   {
+    "en": "The keys are in my bag.",
+    "el": "Τα κλειδιά είναι στην τσάντα μου."
+   }
+  ],
+  "trick": "Σκέψου ένα τρίγωνο: κάτω το μεγάλο «in» για μήνες, στη μέση το «on» για μέρες, και στη μύτη το μικρό «at» για την ώρα.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "My birthday is ____ May.",
+    "hint": "Τα γενέθλιά μου είναι τον Μάιο.",
+    "say": "My birthday is in May.",
+    "options": [
+     {
+      "text": "in",
+      "correct": true
+     },
+     {
+      "text": "on",
+      "why": "Το «on» πάει με τις μέρες. Με τους μήνες λέμε «in»."
+     },
+     {
+      "text": "at",
+      "why": "Το «at» πάει με την ώρα. Με τους μήνες λέμε «in»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "The film starts ____ nine.",
+    "hint": "Η ταινία αρχίζει στις εννέα.",
+    "say": "The film starts at nine.",
+    "options": [
+     {
+      "text": "at",
+      "correct": true
+     },
+     {
+      "text": "in",
+      "why": "Με την ώρα λέμε πάντα «at»."
+     },
+     {
+      "text": "on",
+      "why": "Το «on» πάει με τις μέρες. Με την ώρα λέμε «at»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "The book is ____ the table.",
+    "hint": "Το βιβλίο είναι πάνω στο τραπέζι.",
+    "say": "The book is on the table.",
+    "options": [
+     {
+      "text": "on",
+      "correct": true
+     },
+     {
+      "text": "in",
+      "why": "Το «in» σημαίνει «μέσα». Το βιβλίο ακουμπάει πάνω, άρα «on»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "past",
+  "title": "Χθες: worked, went",
+  "explain": [
+   "Για όσα έγιναν και τελείωσαν, πολλά ρήματα παίρνουν «ed»: «work, worked».",
+   "Τα ανώμαλα αλλάζουν και θέλουν εξάσκηση: go, went. See, saw. Eat, ate.",
+   "Στις ερωτήσεις και στην άρνηση μπαίνει το «did», και το ρήμα γυρίζει στην απλή του μορφή."
+  ],
+  "examples": [
+   {
+    "en": "We watched a film yesterday.",
+    "el": "Χθες είδαμε μια ταινία."
+   },
+   {
+    "en": "I went to the market.",
+    "el": "Πήγα στην αγορά."
+   },
+   {
+    "en": "I didn't see him.",
+    "el": "Δεν τον είδα."
+   }
+  ],
+  "trick": "Το «did» είναι χρονομηχανή: ταξιδεύει μόνο αυτό στο παρελθόν, και το ρήμα μένει στο σήμερα!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "She ____ to Athens last week.",
+    "hint": "Πήγε στην Αθήνα την περασμένη εβδομάδα.",
+    "say": "She went to Athens last week.",
+    "options": [
+     {
+      "text": "went",
+      "correct": true
+     },
+     {
+      "text": "goed",
+      "why": "Το «go» είναι ανώμαλο. Δεν παίρνει «ed», γίνεται «went»."
+     },
+     {
+      "text": "goes",
+      "why": "Το «goes» είναι για το τώρα. Για την περασμένη εβδομάδα λέμε «went»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Did you ____ the film?",
+    "hint": "Είδες την ταινία;",
+    "say": "Did you see the film?",
+    "options": [
+     {
+      "text": "see",
+      "correct": true
+     },
+     {
+      "text": "saw",
+      "why": "Το παρελθόν το δείχνει ήδη το «did». Το ρήμα μένει απλό: «see»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Δεν αγόρασα ψωμί.",
+    "words": [
+     "I",
+     "didn't",
+     "buy",
+     "any",
+     "bread."
+    ],
+    "why": "Πρώτα «I didn't», μετά το ρήμα στην απλή του μορφή, «buy», και στο τέλος «any bread»."
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "now",
+  "title": "Τώρα ή συχνά; I am eating, I eat",
+  "explain": [
+   "Για κάτι που γίνεται αυτή τη στιγμή λέμε «am», «is» ή «are» και το ρήμα με «-ing».",
+   "Για κάτι που γίνεται συχνά λέμε απλώς το ρήμα: «I eat».",
+   "Στα ελληνικά και τα δύο είναι «τρώω»! Σκέψου αν εννοείς «τώρα» ή «συνήθως»."
+  ],
+  "examples": [
+   {
+    "en": "I am cooking now.",
+    "el": "Μαγειρεύω τώρα."
+   },
+   {
+    "en": "I cook every day.",
+    "el": "Μαγειρεύω κάθε μέρα."
+   },
+   {
+    "en": "They are watching television.",
+    "el": "Βλέπουν τηλεόραση αυτή τη στιγμή."
+   }
+  ],
+  "trick": "Άκου το «-ing» σαν κουδουνάκι: ινγκ! Χτυπάει τώρα, αυτή τη στιγμή.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Be quiet, the baby ____.",
+    "hint": "Ησυχία, το μωρό κοιμάται.",
+    "say": "Be quiet, the baby is sleeping.",
+    "options": [
+     {
+      "text": "is sleeping",
+      "correct": true
+     },
+     {
+      "text": "sleeps",
+      "why": "Το «sleeps» σημαίνει ότι κοιμάται συνήθως. Εδώ κοιμάται τώρα: «is sleeping»."
+     },
+     {
+      "text": "sleeping",
+      "why": "Λείπει το «is». Το «-ing» δεν πάει ποτέ μόνο του."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I ____ coffee every morning.",
+    "hint": "Πίνω καφέ κάθε πρωί.",
+    "say": "I drink coffee every morning.",
+    "options": [
+     {
+      "text": "drink",
+      "correct": true
+     },
+     {
+      "text": "am drinking",
+      "why": "Το «every morning» δείχνει συνήθεια, όχι «τώρα». Άρα λέμε «drink»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Τι κάνεις τώρα;",
+    "words": [
+     "What",
+     "are",
+     "you",
+     "doing",
+     "now?"
+    ],
+    "why": "Πρώτα «What», μετά «are you» και «doing», και στο τέλος «now»."
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "future",
+  "title": "Το μέλλον: going to και will",
+  "explain": [
+   "Για σχέδια που έχεις ήδη κάνει λέμε «going to»: «I am going to travel».",
+   "Για κάτι που αποφασίζεις αυτή τη στιγμή, για υποσχέσεις και προβλέψεις λέμε «will»: «I will help you».",
+   "Μετά το «will» το ρήμα μπαίνει χωρίς «to»."
+  ],
+  "examples": [
+   {
+    "en": "I am going to visit my son in May.",
+    "el": "Τον Μάιο θα επισκεφτώ τον γιο μου."
+   },
+   {
+    "en": "I will call you tonight.",
+    "el": "Θα σε πάρω τηλέφωνο απόψε."
+   },
+   {
+    "en": "It won't rain tomorrow.",
+    "el": "Δεν θα βρέξει αύριο."
+   }
+  ],
+  "trick": "Έκλεισες εισιτήριο; «Going to», πας ήδη! Χτύπησε το κουδούνι; «I will open», το αποφάσισες τώρα.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "The phone is ringing. I ____ answer it.",
+    "hint": "Χτυπάει το τηλέφωνο. Θα το σηκώσω εγώ.",
+    "say": "The phone is ringing. I will answer it.",
+    "options": [
+     {
+      "text": "will",
+      "correct": true
+     },
+     {
+      "text": "am going",
+      "why": "Το αποφασίζεις αυτή τη στιγμή, άρα λέμε «will». Επίσης, το «am going» θα ήθελε και «to»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "We have the tickets. We are ____ travel on Friday.",
+    "hint": "Έχουμε τα εισιτήρια. Θα ταξιδέψουμε την Παρασκευή.",
+    "say": "We have the tickets. We are going to travel on Friday.",
+    "options": [
+     {
+      "text": "going to",
+      "correct": true
+     },
+     {
+      "text": "will",
+      "why": "Μετά το «are» δεν μπαίνει «will». Για ένα έτοιμο σχέδιο λέμε «are going to»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «Θα σε βοηθήσω»;",
+    "options": [
+     {
+      "text": "I will help you.",
+      "correct": true
+     },
+     {
+      "text": "I will to help you.",
+      "why": "Μετά το «will» δεν μπαίνει ποτέ «to»."
+     },
+     {
+      "text": "I will helping you.",
+      "why": "Μετά το «will» το ρήμα μένει απλό: «help»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "comparing",
+  "title": "Συγκρίσεις: bigger, the best",
+  "explain": [
+   "Στις μικρές λέξεις βάζουμε «er»: «cheap, cheaper». Το «από» είναι «than».",
+   "Στις μεγάλες λέξεις βάζουμε μπροστά «more»: «more expensive».",
+   "Για «ο πιο» λέμε «the cheapest» ή «the most expensive». Εξαιρέσεις: good, better, the best. Bad, worse, the worst."
+  ],
+  "examples": [
+   {
+    "en": "The train is cheaper than the plane.",
+    "el": "Το τρένο είναι πιο φτηνό από το αεροπλάνο."
+   },
+   {
+    "en": "This hotel is more expensive.",
+    "el": "Αυτό το ξενοδοχείο είναι πιο ακριβό."
+   },
+   {
+    "en": "You make the best coffee.",
+    "el": "Φτιάχνεις τον καλύτερο καφέ."
+   }
+  ],
+  "trick": "Μικρή λέξη, μικρή ουρά: «-er». Μεγάλη λέξη; Είναι ήδη μακριά, βάλε το «more» μπροστά! Ποτέ και τα δύο μαζί.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Anna is taller ____ her mother.",
+    "hint": "Η Άννα είναι πιο ψηλή από τη μητέρα της.",
+    "say": "Anna is taller than her mother.",
+    "options": [
+     {
+      "text": "than",
+      "correct": true
+     },
+     {
+      "text": "from",
+      "why": "Το «από» στις συγκρίσεις είναι «than» και όχι «from»."
+     },
+     {
+      "text": "then",
+      "why": "Το «then» σημαίνει «μετά, τότε». Στις συγκρίσεις γράφουμε «than», με «a»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "This book is ____ than the film.",
+    "hint": "Αυτό το βιβλίο είναι καλύτερο από την ταινία.",
+    "say": "This book is better than the film.",
+    "options": [
+     {
+      "text": "better",
+      "correct": true
+     },
+     {
+      "text": "gooder",
+      "why": "Το «good» είναι εξαίρεση και γίνεται «better»."
+     },
+     {
+      "text": "more better",
+      "why": "Το «better» σημαίνει ήδη «πιο καλό». Δεν χρειάζεται «more»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Πώς λέμε «πιο όμορφο»;",
+    "options": [
+     {
+      "text": "more beautiful",
+      "correct": true
+     },
+     {
+      "text": "beautifuler",
+      "why": "Το «beautiful» είναι μεγάλη λέξη. Βάζουμε μπροστά το «more»."
+     },
+     {
+      "text": "most beautiful",
+      "why": "Το «most» σημαίνει «ο πιο απ' όλους». Για «πιο» λέμε «more»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "A2",
+  "id": "quantity",
+  "title": "some, any, much, many",
+  "explain": [
+   "Το «some» σημαίνει «λίγο» ή «μερικά» και μπαίνει σε καταφατικές προτάσεις.",
+   "Το «any» μπαίνει στις ερωτήσεις και στις αρνήσεις.",
+   "Το «many» πάει με όσα μετράμε ένα ένα και το «much» με όσα δεν μετράμε, όπως νερό και χρήματα."
+  ],
+  "examples": [
+   {
+    "en": "I need some sugar.",
+    "el": "Χρειάζομαι λίγη ζάχαρη."
+   },
+   {
+    "en": "We don't have any eggs.",
+    "el": "Δεν έχουμε καθόλου αυγά."
+   },
+   {
+    "en": "How many people are coming?",
+    "el": "Πόσοι άνθρωποι έρχονται;"
+   }
+  ],
+  "trick": "Μπορείς να πεις «ένα, δύο, τρία»; Τότε «many». Χύνεται ή λιώνει στα χέρια σου; Τότε «much»!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "There isn't ____ milk.",
+    "hint": "Δεν έχει καθόλου γάλα.",
+    "say": "There isn't any milk.",
+    "options": [
+     {
+      "text": "any",
+      "correct": true
+     },
+     {
+      "text": "some",
+      "why": "Η πρόταση είναι αρνητική, άρα λέμε «any»."
+     },
+     {
+      "text": "many",
+      "why": "Το γάλα δεν το μετράμε ένα ένα, άρα το «many» δεν ταιριάζει."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "How ____ water do you drink?",
+    "hint": "Πόσο νερό πίνεις;",
+    "say": "How much water do you drink?",
+    "options": [
+     {
+      "text": "much",
+      "correct": true
+     },
+     {
+      "text": "many",
+      "why": "Το νερό δεν το μετράμε ένα ένα, άρα λέμε «much»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I bought ____ flowers.",
+    "hint": "Αγόρασα μερικά λουλούδια.",
+    "say": "I bought some flowers.",
+    "options": [
+     {
+      "text": "some",
+      "correct": true
+     },
+     {
+      "text": "any",
+      "why": "Η πρόταση είναι καταφατική, άρα λέμε «some»."
+     },
+     {
+      "text": "much",
+      "why": "Τα λουλούδια τα μετράμε ένα ένα, άρα το «much» δεν ταιριάζει."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "perfect",
+  "title": "Έχω κάνει: I have been",
+  "explain": [
+   "Λέμε «have» ή «has» και την τρίτη μορφή του ρήματος: «I have seen».",
+   "Το χρησιμοποιούμε για εμπειρίες, χωρίς να λέμε πότε. Αν πούμε πότε, λέμε αόριστο: «I saw it yesterday».",
+   "Για κάτι που άρχισε πριν και συνεχίζεται λέμε πάλι «have», με «for» για διάρκεια και «since» για αρχή."
+  ],
+  "examples": [
+   {
+    "en": "I have been to Paris twice.",
+    "el": "Έχω πάει στο Παρίσι δύο φορές."
+   },
+   {
+    "en": "She has lived here for ten years.",
+    "el": "Μένει εδώ δέκα χρόνια."
+   },
+   {
+    "en": "We have known each other since 1990.",
+    "el": "Γνωριζόμαστε από το 1990."
+   }
+  ],
+  "trick": "«For» για φέτα χρόνου, «since» για το σημείο που έγινε η αρχή. Και αν πεις «yesterday», το «have» φεύγει τρέχοντας!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I ____ him yesterday.",
+    "hint": "Τον είδα χθες.",
+    "say": "I saw him yesterday.",
+    "options": [
+     {
+      "text": "saw",
+      "correct": true
+     },
+     {
+      "text": "have seen",
+      "why": "Το «yesterday» λέει πότε ακριβώς, άρα χρειάζεται αόριστος: «saw»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "We have lived here ____ 2005.",
+    "hint": "Μένουμε εδώ από το 2005.",
+    "say": "We have lived here since 2005.",
+    "options": [
+     {
+      "text": "since",
+      "correct": true
+     },
+     {
+      "text": "for",
+      "why": "Το 2005 είναι η αρχή, άρα λέμε «since». Το «for» θέλει διάρκεια: «for ten years»."
+     },
+     {
+      "text": "from",
+      "why": "Το «from» δεν πάει με το «have lived». Για την αρχή λέμε «since»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Δεν έχω πάει ποτέ στο Λονδίνο.",
+    "words": [
+     "I",
+     "have",
+     "never",
+     "been",
+     "to",
+     "London."
+    ],
+    "why": "Το «never» μπαίνει ανάμεσα στο «have» και στο «been»."
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "conditionals",
+  "title": "Αν…: If it rains, If I had",
+  "explain": [
+   "Για κάτι πιθανό: «if» με ενεστώτα, και μετά «will». «If it rains, I will stay home».",
+   "Για κάτι φανταστικό: «if» με αόριστο, και μετά «would». «If I had a boat, I would travel».",
+   "Δίπλα στο «if» δεν μπαίνει «will» ή «would»."
+  ],
+  "examples": [
+   {
+    "en": "If it rains, we will stay at home.",
+    "el": "Αν βρέξει, θα μείνουμε στο σπίτι."
+   },
+   {
+    "en": "If I had more time, I would learn to paint.",
+    "el": "Αν είχα περισσότερο χρόνο, θα μάθαινα ζωγραφική."
+   },
+   {
+    "en": "What would you do if you won the lottery?",
+    "el": "Τι θα έκανες αν κέρδιζες το λαχείο;"
+   }
+  ],
+  "trick": "Το «if» και το «will» μάλωσαν: δεν κάθονται ποτέ δίπλα δίπλα. Το ένα από τη μία πλευρά, το άλλο από την άλλη!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "If you ____ early, we will have coffee.",
+    "hint": "Αν έρθεις νωρίς, θα πιούμε καφέ.",
+    "say": "If you come early, we will have coffee.",
+    "options": [
+     {
+      "text": "come",
+      "correct": true
+     },
+     {
+      "text": "will come",
+      "why": "Δίπλα στο «if» δεν μπαίνει «will». Λέμε «if you come»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "If I had a car, I ____ drive to the sea.",
+    "hint": "Αν είχα αυτοκίνητο, θα πήγαινα στη θάλασσα.",
+    "say": "If I had a car, I would drive to the sea.",
+    "options": [
+     {
+      "text": "would",
+      "correct": true
+     },
+     {
+      "text": "will",
+      "why": "Είναι φανταστικό, δεν έχω αυτοκίνητο. Με το «if I had» πάει το «would»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Ποια πρόταση είναι σωστή;",
+    "options": [
+     {
+      "text": "If I were you, I would wait.",
+      "correct": true
+     },
+     {
+      "text": "If I would be you, I would wait.",
+      "why": "Δίπλα στο «if» δεν μπαίνει «would». Λέμε «If I were you»."
+     },
+     {
+      "text": "If I were you, I will wait.",
+      "why": "Το «if I were you» είναι φανταστικό, άρα πάει με το «would»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "used-to",
+  "title": "Κάποτε: I used to",
+  "explain": [
+   "Το «used to» λέει κάτι που κάναμε παλιά και τώρα όχι πια.",
+   "Μετά βάζουμε το ρήμα στην απλή του μορφή: «I used to smoke».",
+   "Στις ερωτήσεις και στην άρνηση με το «did» φεύγει το «d»: «Did you use to…?»."
+  ],
+  "examples": [
+   {
+    "en": "I used to live in a village.",
+    "el": "Παλιά έμενα σε χωριό."
+   },
+   {
+    "en": "She used to have long hair.",
+    "el": "Κάποτε είχε μακριά μαλλιά."
+   },
+   {
+    "en": "We used to go dancing every Saturday.",
+    "el": "Πηγαίναμε για χορό κάθε Σάββατο."
+   }
+  ],
+  "trick": "Σκέψου μια ασπρόμαυρη φωτογραφία. Ό,τι βλέπεις μέσα, το λες με «used to».",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "My father used to ____ us stories.",
+    "hint": "Ο πατέρας μου μας έλεγε ιστορίες.",
+    "say": "My father used to tell us stories.",
+    "options": [
+     {
+      "text": "tell",
+      "correct": true
+     },
+     {
+      "text": "told",
+      "why": "Το παρελθόν το δείχνει ήδη το «used to». Μετά το ρήμα μένει απλό."
+     },
+     {
+      "text": "telling",
+      "why": "Μετά το «used to», για παλιές συνήθειες, το ρήμα μπαίνει απλό: «tell»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Did you ____ to play here?",
+    "hint": "Έπαιζες εδώ παλιά;",
+    "say": "Did you use to play here?",
+    "options": [
+     {
+      "text": "use",
+      "correct": true
+     },
+     {
+      "text": "used",
+      "why": "Το παρελθόν το δείχνει ήδη το «did», άρα φεύγει το «d»: «use to»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Παλιά μου άρεσε αυτό το τραγούδι.",
+    "words": [
+     "I",
+     "used",
+     "to",
+     "like",
+     "this",
+     "song."
+    ],
+    "why": "Πρώτα «I used to», μετά το ρήμα «like» και στο τέλος τι σου άρεσε."
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "advice",
+  "title": "should, must, have to",
+  "explain": [
+   "Το «should» δίνει συμβουλή: «θα ήταν καλό να».",
+   "Το «must» και το «have to» σημαίνουν «πρέπει οπωσδήποτε».",
+   "Προσοχή στην άρνηση: «mustn't» σημαίνει «απαγορεύεται», ενώ «don't have to» σημαίνει «δεν είναι ανάγκη»."
+  ],
+  "examples": [
+   {
+    "en": "You should see a doctor.",
+    "el": "Θα ήταν καλό να δεις έναν γιατρό."
+   },
+   {
+    "en": "You must wear a seat belt.",
+    "el": "Πρέπει να φοράς ζώνη."
+   },
+   {
+    "en": "You don't have to come.",
+    "el": "Δεν είναι ανάγκη να έρθεις."
+   }
+  ],
+  "trick": "Το «should» το λέει ένας φίλος, το «must» ένας τροχονόμος. Και το «don't have to» η γιαγιά: «μη φέρεις τίποτα!».",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "It's free. You ____ pay.",
+    "hint": "Είναι δωρεάν. Δεν χρειάζεται να πληρώσεις.",
+    "say": "It's free. You don't have to pay.",
+    "options": [
+     {
+      "text": "don't have to",
+      "correct": true
+     },
+     {
+      "text": "mustn't",
+      "why": "Το «mustn't» σημαίνει ότι απαγορεύεται να πληρώσεις! Εδώ απλώς δεν είναι ανάγκη."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "You look tired. You ____ rest.",
+    "hint": "Φαίνεσαι κουρασμένη. Θα ήταν καλό να ξεκουραστείς.",
+    "say": "You look tired. You should rest.",
+    "options": [
+     {
+      "text": "should",
+      "correct": true
+     },
+     {
+      "text": "should to",
+      "why": "Μετά το «should» δεν μπαίνει ποτέ «to»."
+     },
+     {
+      "text": "have",
+      "why": "Το «have» θα ήθελε και «to», και ακούγεται σαν υποχρέωση. Για συμβουλή λέμε «should»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι σημαίνει «You mustn't smoke here»;",
+    "options": [
+     {
+      "text": "Απαγορεύεται το κάπνισμα.",
+      "correct": true
+     },
+     {
+      "text": "Δεν είναι ανάγκη να καπνίσεις.",
+      "why": "Αυτό θα ήταν «You don't have to smoke». Το «mustn't» σημαίνει ότι απαγορεύεται."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B1",
+  "id": "passive",
+  "title": "Έγινε από…: It was made",
+  "explain": [
+   "Όταν μας νοιάζει τι έγινε και όχι ποιος το έκανε, λέμε το «be» και την τρίτη μορφή του ρήματος.",
+   "Ο χρόνος φαίνεται στο «be»: «is made» τώρα, «was made» παλιά, «will be made» στο μέλλον.",
+   "Για να πούμε ποιος το έκανε, βάζουμε «by»."
+  ],
+  "examples": [
+   {
+    "en": "This cheese is made in Crete.",
+    "el": "Αυτό το τυρί φτιάχνεται στην Κρήτη."
+   },
+   {
+    "en": "The house was built in 1950.",
+    "el": "Το σπίτι χτίστηκε το 1950."
+   },
+   {
+    "en": "The song was written by a woman.",
+    "el": "Το τραγούδι γράφτηκε από μια γυναίκα."
+   }
+  ],
+  "trick": "Σκέψου την ετικέτα «Made in Greece» στα ρούχα: φτιαγμένο στην Ελλάδα. Δεν λέει ποιος, λέει μόνο τι έγινε!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "The letter ____ yesterday.",
+    "hint": "Το γράμμα στάλθηκε χθες.",
+    "say": "The letter was sent yesterday.",
+    "options": [
+     {
+      "text": "was sent",
+      "correct": true
+     },
+     {
+      "text": "sent",
+      "why": "Το γράμμα δεν έστειλε κάτι, το έστειλαν. Χρειάζεται το «was»."
+     },
+     {
+      "text": "is sent",
+      "why": "Έγινε χθες, άρα λέμε «was»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "It was painted ____ my grandfather.",
+    "hint": "Ζωγραφίστηκε από τον παππού μου.",
+    "say": "It was painted by my grandfather.",
+    "options": [
+     {
+      "text": "by",
+      "correct": true
+     },
+     {
+      "text": "from",
+      "why": "Εδώ το «από» δείχνει ποιος το έκανε, άρα λέμε «by»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Το σπίτι χτίστηκε το 1950.",
+    "words": [
+     "The",
+     "house",
+     "was",
+     "built",
+     "in",
+     "1950."
+    ],
+    "why": "Πρώτα «The house», μετά «was built» και στο τέλος πότε."
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "third-conditional",
+  "title": "Αν είχα…: If I had known",
+  "explain": [
+   "Για κάτι που δεν έγινε και δεν αλλάζει πια, λέμε «if» με «had» και την τρίτη μορφή του ρήματος.",
+   "Στο άλλο μισό λέμε «would have» και την τρίτη μορφή: «I would have come».",
+   "Δίπλα στο «if» δεν μπαίνει «would»."
+  ],
+  "examples": [
+   {
+    "en": "If I had known, I would have called.",
+    "el": "Αν το ήξερα, θα είχα τηλεφωνήσει."
+   },
+   {
+    "en": "If we had left earlier, we would have caught the train.",
+    "el": "Αν είχαμε φύγει νωρίτερα, θα προλαβαίναμε το τρένο."
+   },
+   {
+    "en": "She wouldn't have met him if she had stayed at home.",
+    "el": "Δεν θα τον είχε γνωρίσει αν είχε μείνει σπίτι."
+   }
+  ],
+  "trick": "Είναι ο κανόνας του «τι κρίμα». Δύο κομμάτια: «had» δίπλα στο «if», «would have» απέναντι. Κοιτάνε και τα δύο προς τα πίσω.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "If you ____ me, I would have helped.",
+    "hint": "Αν μου το είχες ζητήσει, θα σε είχα βοηθήσει.",
+    "say": "If you had asked me, I would have helped.",
+    "options": [
+     {
+      "text": "had asked",
+      "correct": true
+     },
+     {
+      "text": "would have asked",
+      "why": "Δίπλα στο «if» δεν μπαίνει «would». Λέμε «if you had asked»."
+     },
+     {
+      "text": "asked",
+      "why": "Το «if you asked» είναι για το τώρα. Για κάτι που πέρασε λέμε «had asked»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "If it had rained, we ____ at home.",
+    "hint": "Αν είχε βρέξει, θα είχαμε μείνει σπίτι.",
+    "say": "If it had rained, we would have stayed at home.",
+    "options": [
+     {
+      "text": "would have stayed",
+      "correct": true
+     },
+     {
+      "text": "would stay",
+      "why": "Μιλάμε για το παρελθόν, άρα χρειάζεται και το «have»: «would have stayed»."
+     },
+     {
+      "text": "had stayed",
+      "why": "Το «had» είναι ήδη δίπλα στο «if». Εδώ λέμε «would have stayed»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Αν το ήξερα, θα είχα έρθει.",
+    "words": [
+     "If",
+     "I",
+     "had",
+     "known,",
+     "I",
+     "would",
+     "have",
+     "come."
+    ],
+    "why": "Πρώτα το «If I had known» με το κόμμα του, και μετά «I would have come»."
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "reported",
+  "title": "Είπε ότι…: He said that",
+  "explain": [
+   "Όταν μεταφέρουμε τα λόγια κάποιου, ο χρόνος πηγαίνει ένα βήμα πίσω: «am» γίνεται «was», «will» γίνεται «would».",
+   "Το «tell» θέλει πάντα σε ποιον: «She told me». Το «say» όχι: «She said».",
+   "Στις πλάγιες ερωτήσεις δεν μπαίνει «do», και η σειρά είναι κανονική: «He asked where I lived»."
+  ],
+  "examples": [
+   {
+    "en": "She said that she was tired.",
+    "el": "Είπε ότι ήταν κουρασμένη."
+   },
+   {
+    "en": "He told me he would call.",
+    "el": "Μου είπε ότι θα τηλεφωνούσε."
+   },
+   {
+    "en": "They asked where I lived.",
+    "el": "Με ρώτησαν πού έμενα."
+   }
+  ],
+  "trick": "Το «tell» τηλεφωνεί πάντα σε κάποιον: «tell me». Το «say» μιλάει και μόνο του!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "He ____ me that he was ill.",
+    "hint": "Μου είπε ότι ήταν άρρωστος.",
+    "say": "He told me that he was ill.",
+    "options": [
+     {
+      "text": "told",
+      "correct": true
+     },
+     {
+      "text": "said",
+      "why": "Μετά το «said» δεν μπαίνει αμέσως το «me». Με πρόσωπο λέμε «told me»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "She asked me where ____.",
+    "hint": "Με ρώτησε πού έμενα.",
+    "say": "She asked me where I lived.",
+    "options": [
+     {
+      "text": "I lived",
+      "correct": true
+     },
+     {
+      "text": "did I live",
+      "why": "Δεν είναι πια ευθεία ερώτηση. Η σειρά είναι κανονική, χωρίς «did»."
+     },
+     {
+      "text": "do I live",
+      "why": "Στις πλάγιες ερωτήσεις δεν μπαίνει «do», και ο χρόνος πάει ένα βήμα πίσω."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Είπε: «I will come». Πώς το μεταφέρεις;",
+    "options": [
+     {
+      "text": "He said he would come.",
+      "correct": true
+     },
+     {
+      "text": "He said he will came.",
+      "why": "Μετά το «will» το ρήμα μένει απλό. Και το «will» εδώ γίνεται «would»."
+     },
+     {
+      "text": "He told he would come.",
+      "why": "Το «told» θέλει πρόσωπο: «He told me». Χωρίς πρόσωπο λέμε «He said»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "ing-or-to",
+  "title": "Με -ing ή με to;",
+  "explain": [
+   "Μετά από «enjoy», «avoid», «finish» και «suggest» το ρήμα παίρνει «-ing».",
+   "Μετά από «want», «decide», «hope» και «promise» βάζουμε «to».",
+   "Μερικά αλλάζουν νόημα: «I stopped smoking» σημαίνει «έκοψα το κάπνισμα», ενώ «I stopped to smoke» σημαίνει «σταμάτησα για να καπνίσω»."
+  ],
+  "examples": [
+   {
+    "en": "I enjoy walking by the sea.",
+    "el": "Μου αρέσει να περπατάω δίπλα στη θάλασσα."
+   },
+   {
+    "en": "We decided to stay.",
+    "el": "Αποφασίσαμε να μείνουμε."
+   },
+   {
+    "en": "He stopped to buy water.",
+    "el": "Σταμάτησε για να αγοράσει νερό."
+   }
+  ],
+  "trick": "Το «to» δείχνει μπροστά, σαν βελάκι: θέλω, ελπίζω, υπόσχομαι, όλα κοιτάνε στο μέλλον. Το «-ing» είναι κάτι που ήδη ζεις.",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Would you avoid ____ at night?",
+    "hint": "Θα απέφευγες να οδηγείς τη νύχτα;",
+    "say": "Would you avoid driving at night?",
+    "options": [
+     {
+      "text": "driving",
+      "correct": true
+     },
+     {
+      "text": "to drive",
+      "why": "Μετά το «avoid» το ρήμα παίρνει πάντα «-ing»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "She promised ____ me.",
+    "hint": "Υποσχέθηκε να με βοηθήσει.",
+    "say": "She promised to help me.",
+    "options": [
+     {
+      "text": "to help",
+      "correct": true
+     },
+     {
+      "text": "helping",
+      "why": "Η υπόσχεση κοιτάει μπροστά, στο μέλλον, άρα «to help»."
+     },
+     {
+      "text": "help",
+      "why": "Λείπει το «to»: «promised to help»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι σημαίνει «I stopped to talk to her»;",
+    "options": [
+     {
+      "text": "Σταμάτησα για να της μιλήσω.",
+      "correct": true
+     },
+     {
+      "text": "Σταμάτησα να της μιλάω.",
+      "why": "Αυτό θα ήταν «I stopped talking to her». Το «to talk» δείχνει τον σκοπό."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "relative",
+  "title": "Που: who, which, whose",
+  "explain": [
+   "Το ελληνικό «που» γίνεται «who» για ανθρώπους και «which» ή «that» για πράγματα.",
+   "Το «whose» δείχνει σε ποιον ανήκει κάτι: «του οποίου».",
+   "Όταν η πληροφορία είναι επιπλέον, μπαίνει μέσα σε κόμματα, και τότε δεν λέμε «that»."
+  ],
+  "examples": [
+   {
+    "en": "The woman who lives next door is a doctor.",
+    "el": "Η γυναίκα που μένει δίπλα είναι γιατρός."
+   },
+   {
+    "en": "I met a man whose son lives in Canada.",
+    "el": "Γνώρισα έναν άντρα που ο γιος του μένει στον Καναδά."
+   },
+   {
+    "en": "My house, which is very old, needs a new roof.",
+    "el": "Το σπίτι μου, που είναι πολύ παλιό, χρειάζεται καινούρια στέγη."
+   }
+  ],
+  "trick": "«Who» έχει «ο», όπως ο άνθρωπος. Και το «what» δεν είναι ποτέ «που», όσο κι αν σε κλείνει το μάτι!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "The man ____ called was my uncle.",
+    "hint": "Ο άντρας που τηλεφώνησε ήταν ο θείος μου.",
+    "say": "The man who called was my uncle.",
+    "options": [
+     {
+      "text": "who",
+      "correct": true
+     },
+     {
+      "text": "which",
+      "why": "Το «which» το λέμε για πράγματα. Για ανθρώπους λέμε «who»."
+     },
+     {
+      "text": "what",
+      "why": "Το «που» δεν είναι ποτέ «what». Για ανθρώπους λέμε «who»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "She is the writer ____ books I love.",
+    "hint": "Είναι η συγγραφέας που τα βιβλία της λατρεύω.",
+    "say": "She is the writer whose books I love.",
+    "options": [
+     {
+      "text": "whose",
+      "correct": true
+     },
+     {
+      "text": "who",
+      "why": "Τα βιβλία είναι δικά της, άρα χρειάζεται το «whose»."
+     },
+     {
+      "text": "who's",
+      "why": "Το «who's» σημαίνει «who is». Αυτό που δείχνει σε ποιον ανήκει γράφεται «whose»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "Athens, ____ is very old, is a busy city.",
+    "hint": "Η Αθήνα, που είναι πολύ παλιά, είναι μια πολυσύχναστη πόλη.",
+    "say": "Athens, which is very old, is a busy city.",
+    "options": [
+     {
+      "text": "which",
+      "correct": true
+     },
+     {
+      "text": "that",
+      "why": "Ανάμεσα σε κόμματα δεν λέμε «that». Λέμε «which»."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "level": "B2",
+  "id": "wishes",
+  "title": "Μακάρι: I wish",
+  "explain": [
+   "Για κάτι που θα ήθελες να είναι αλλιώς τώρα: «I wish» με αόριστο. «I wish I had a garden».",
+   "Για κάτι που μετανιώνεις: «I wish» με «had». «I wish I had studied».",
+   "Για κάτι που σε ενοχλεί και θέλεις να αλλάξει: «I wish» με «would»."
+  ],
+  "examples": [
+   {
+    "en": "I wish I spoke better English.",
+    "el": "Μακάρι να μιλούσα καλύτερα αγγλικά."
+   },
+   {
+    "en": "I wish I had listened to you.",
+    "el": "Μακάρι να σε είχα ακούσει."
+   },
+   {
+    "en": "I wish it would stop raining.",
+    "el": "Μακάρι να σταματούσε να βρέχει."
+   }
+  ],
+  "trick": "Το «wish» κάνει πάντα ένα βήμα πίσω στον χρόνο, σαν να παίρνει φόρα για να φυσήξει τα κεράκια!",
+  "questions": [
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I wish I ____ closer to the sea.",
+    "hint": "Μακάρι να έμενα πιο κοντά στη θάλασσα.",
+    "say": "I wish I lived closer to the sea.",
+    "options": [
+     {
+      "text": "lived",
+      "correct": true
+     },
+     {
+      "text": "live",
+      "why": "Μετά το «I wish» ο χρόνος πάει ένα βήμα πίσω: «lived»."
+     },
+     {
+      "text": "will live",
+      "why": "Μετά το «I wish» δεν μπαίνει «will»."
+     }
+    ]
+   },
+   {
+    "type": "choose",
+    "question": "Τι λείπει;",
+    "prompt": "I wish I ____ that yesterday.",
+    "hint": "Μακάρι να μην το είχα πει χθες.",
+    "say": "I wish I hadn't said that yesterday.",
+    "options": [
+     {
+      "text": "hadn't said",
+      "correct": true
+     },
+     {
+      "text": "didn't say",
+      "why": "Μιλάμε για χθες, άρα χρειάζεται ακόμα ένα βήμα πίσω: «hadn't said»."
+     }
+    ]
+   },
+   {
+    "type": "order",
+    "hint": "Μακάρι να είχα περισσότερο χρόνο.",
+    "words": [
+     "I",
+     "wish",
+     "I",
+     "had",
+     "more",
+     "time."
+    ],
+    "why": "Πρώτα «I wish», μετά «I had» και στο τέλος τι θα ήθελες."
+   }
+  ]
+ }
+]

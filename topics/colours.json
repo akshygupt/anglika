@@ -1,0 +1,228 @@
+{
+ "id": "colours",
+ "level": "A1",
+ "title": "Χρώματα",
+ "image": "colours",
+ "words": [
+  {
+   "en": "red",
+   "el": "κόκκινο",
+   "image": "colour-red",
+   "example": "The apple is red.",
+   "exampleEl": "Το μήλο είναι κόκκινο."
+  },
+  {
+   "en": "blue",
+   "el": "μπλε",
+   "image": "colour-blue",
+   "example": "The sea is blue.",
+   "exampleEl": "Η θάλασσα είναι μπλε."
+  },
+  {
+   "en": "green",
+   "el": "πράσινο",
+   "image": "colour-green",
+   "example": "I like the green dress.",
+   "exampleEl": "Μου αρέσει το πράσινο φόρεμα."
+  },
+  {
+   "en": "yellow",
+   "el": "κίτρινο",
+   "image": "colour-yellow",
+   "example": "The sun is yellow.",
+   "exampleEl": "Ο ήλιος είναι κίτρινος."
+  },
+  {
+   "en": "black",
+   "el": "μαύρο",
+   "image": "colour-black",
+   "example": "My shoes are black.",
+   "exampleEl": "Τα παπούτσια μου είναι μαύρα."
+  },
+  {
+   "en": "white",
+   "el": "άσπρο",
+   "image": "colour-white",
+   "example": "The house is white.",
+   "exampleEl": "Το σπίτι είναι άσπρο."
+  },
+  {
+   "en": "pink",
+   "el": "ροζ",
+   "image": "colour-pink",
+   "example": "She has a pink hat.",
+   "exampleEl": "Έχει ένα ροζ καπέλο."
+  },
+  {
+   "en": "purple",
+   "el": "μοβ",
+   "image": "colour-purple",
+   "example": "The flowers are purple.",
+   "exampleEl": "Τα λουλούδια είναι μοβ."
+  },
+  {
+   "en": "brown",
+   "el": "καφέ",
+   "image": "colour-brown",
+   "example": "My dog is brown.",
+   "exampleEl": "Ο σκύλος μου είναι καφέ."
+  },
+  {
+   "en": "grey",
+   "el": "γκρι",
+   "image": "colour-grey",
+   "example": "The sky is grey today.",
+   "exampleEl": "Ο ουρανός είναι γκρι σήμερα."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "What colour is it?",
+   "el": "Τι χρώμα είναι;"
+  },
+  {
+   "en": "My favourite colour is blue.",
+   "el": "Το αγαπημένο μου χρώμα είναι το μπλε."
+  },
+  {
+   "en": "Do you have it in black?",
+   "el": "Το έχετε σε μαύρο;"
+  },
+  {
+   "en": "It is light blue.",
+   "el": "Είναι γαλάζιο."
+  },
+  {
+   "en": "I don't like this colour.",
+   "el": "Δεν μου αρέσει αυτό το χρώμα."
+  }
+ ],
+ "build": [
+  {
+   "frame": "My favourite colour is ….",
+   "options": [
+    {
+     "en": "red",
+     "el": "Το αγαπημένο μου χρώμα είναι το κόκκινο."
+    },
+    {
+     "en": "green",
+     "el": "Το αγαπημένο μου χρώμα είναι το πράσινο."
+    },
+    {
+     "en": "pink",
+     "el": "Το αγαπημένο μου χρώμα είναι το ροζ."
+    },
+    {
+     "en": "white",
+     "el": "Το αγαπημένο μου χρώμα είναι το άσπρο."
+    }
+   ]
+  },
+  {
+   "frame": "I have a … bag.",
+   "options": [
+    {
+     "en": "black",
+     "el": "Έχω μια μαύρη τσάντα."
+    },
+    {
+     "en": "brown",
+     "el": "Έχω μια καφέ τσάντα."
+    },
+    {
+     "en": "yellow",
+     "el": "Έχω μια κίτρινη τσάντα."
+    },
+    {
+     "en": "small red",
+     "el": "Έχω μια μικρή κόκκινη τσάντα."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Πώς λέμε «το κόκκινο αυτοκίνητο»;",
+   "options": [
+    {
+     "text": "the red car",
+     "correct": true
+    },
+    {
+     "text": "the car red",
+     "why": "Στα αγγλικά το χρώμα μπαίνει πάντα πριν από το πράγμα: «the red car»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Πώς λέμε «μαύρα παπούτσια»;",
+   "options": [
+    {
+     "text": "black shoes",
+     "correct": true
+    },
+    {
+     "text": "blacks shoes",
+     "why": "Τα χρώματα δεν αλλάζουν στον πληθυντικό. Μόνο το «shoes» παίρνει «s»."
+    },
+    {
+     "text": "shoes black",
+     "why": "Το χρώμα μπαίνει πρώτο: «black shoes»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "Do you have it ____ black?",
+   "hint": "Το έχετε σε μαύρο;",
+   "say": "Do you have it in black?",
+   "options": [
+    {
+     "text": "in",
+     "correct": true
+    },
+    {
+     "text": "at",
+     "why": "Για χρώματα και μεγέθη λέμε «in»: «in black»."
+    },
+    {
+     "text": "on",
+     "why": "Για χρώματα και μεγέθη λέμε «in»: «in black»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Τι χρώμα είναι;",
+   "words": [
+    "What",
+    "colour",
+    "is",
+    "it?"
+   ],
+   "why": "Ξεκίνα με «What colour», δηλαδή «τι χρώμα», και μετά «is it».",
+   "mistakes": [
+    {
+     "starts": "What is",
+     "why": "Το «what» και το «colour» μένουν μαζί: «What colour»."
+    }
+   ]
+  }
+ ],
+ "message": {
+  "text": "Τι χρώματα φοράς σήμερα;",
+  "starter": "Today I am wearing ",
+  "help": [
+   "a blue dress",
+   "black shoes",
+   "a white T-shirt",
+   "brown",
+   "and",
+   "What about you?"
+  ]
+ }
+}

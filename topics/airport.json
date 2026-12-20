@@ -1,0 +1,232 @@
+{
+ "id": "airport",
+ "level": "A2",
+ "title": "Στο αεροδρόμιο",
+ "image": "plane",
+ "words": [
+  {
+   "en": "airport",
+   "el": "το αεροδρόμιο",
+   "image": "plane",
+   "example": "The airport is far from the city.",
+   "exampleEl": "Το αεροδρόμιο είναι μακριά από την πόλη."
+  },
+  {
+   "en": "flight",
+   "el": "η πτήση",
+   "image": "travel",
+   "example": "Our flight leaves at ten.",
+   "exampleEl": "Η πτήση μας φεύγει στις δέκα."
+  },
+  {
+   "en": "gate",
+   "el": "η πύλη",
+   "image": "gate",
+   "example": "The gate is on the left.",
+   "exampleEl": "Η πύλη είναι στα αριστερά."
+  },
+  {
+   "en": "boarding pass",
+   "el": "η κάρτα επιβίβασης",
+   "image": "ticket",
+   "example": "Here is my boarding pass.",
+   "exampleEl": "Ορίστε η κάρτα επιβίβασής μου."
+  },
+  {
+   "en": "passenger",
+   "el": "ο επιβάτης",
+   "image": "seat",
+   "example": "Every passenger needs a passport.",
+   "exampleEl": "Κάθε επιβάτης χρειάζεται διαβατήριο."
+  },
+  {
+   "en": "queue",
+   "el": "η ουρά αναμονής",
+   "image": "family",
+   "example": "The queue is very long.",
+   "exampleEl": "Η ουρά είναι πολύ μεγάλη."
+  },
+  {
+   "en": "arrive",
+   "el": "φτάνω",
+   "image": "came",
+   "example": "We arrive in the evening.",
+   "exampleEl": "Φτάνουμε το βράδυ."
+  },
+  {
+   "en": "leave",
+   "el": "φεύγω",
+   "image": "went",
+   "example": "They leave early tomorrow.",
+   "exampleEl": "Φεύγουν νωρίς αύριο."
+  },
+  {
+   "en": "weigh",
+   "el": "ζυγίζω",
+   "image": "weigh",
+   "example": "My bags weigh twenty kilos.",
+   "exampleEl": "Οι βαλίτσες μου ζυγίζουν είκοσι κιλά."
+  },
+  {
+   "en": "land",
+   "el": "προσγειώνομαι",
+   "image": "land",
+   "example": "The plane will land soon.",
+   "exampleEl": "Το αεροπλάνο θα προσγειωθεί σύντομα."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "Where is gate twelve?",
+   "el": "Πού είναι η πύλη δώδεκα;"
+  },
+  {
+   "en": "I would like a window seat.",
+   "el": "Θα ήθελα μια θέση στο παράθυρο."
+  },
+  {
+   "en": "Is the flight on time?",
+   "el": "Είναι η πτήση στην ώρα της;"
+  },
+  {
+   "en": "Can I take this bag with me?",
+   "el": "Μπορώ να πάρω αυτή την τσάντα μαζί μου;"
+  },
+  {
+   "en": "I am here on holiday.",
+   "el": "Είμαι εδώ για διακοπές."
+  }
+ ],
+ "build": [
+  {
+   "frame": "I am going to stay for ….",
+   "options": [
+    {
+     "en": "a week",
+     "el": "Θα μείνω μία εβδομάδα."
+    },
+    {
+     "en": "ten days",
+     "el": "Θα μείνω δέκα μέρες."
+    },
+    {
+     "en": "the weekend",
+     "el": "Θα μείνω το σαββατοκύριακο."
+    },
+    {
+     "en": "one month",
+     "el": "Θα μείνω έναν μήνα."
+    }
+   ]
+  },
+  {
+   "frame": "Excuse me, where is …?",
+   "options": [
+    {
+     "en": "the exit",
+     "el": "Με συγχωρείτε, πού είναι η έξοδος;"
+    },
+    {
+     "en": "passport control",
+     "el": "Με συγχωρείτε, πού είναι ο έλεγχος διαβατηρίων;"
+    },
+    {
+     "en": "the taxi rank",
+     "el": "Με συγχωρείτε, πού είναι η πιάτσα των ταξί;"
+    },
+    {
+     "en": "gate five",
+     "el": "Με συγχωρείτε, πού είναι η πύλη πέντε;"
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "We arrived ____ the airport at six.",
+   "hint": "Φτάσαμε στο αεροδρόμιο στις έξι.",
+   "say": "We arrived at the airport at six.",
+   "options": [
+    {
+     "text": "at",
+     "correct": true
+    },
+    {
+     "text": "to",
+     "why": "Μετά το «arrive» δεν λέμε ποτέ «to». Για ένα κτίριο λέμε «at» και για μια πόλη «in»."
+    },
+    {
+     "text": "on",
+     "why": "Για ένα κτίριο, όπως το αεροδρόμιο, λέμε «arrive at»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "The flight ____ at ten every day.",
+   "hint": "Η πτήση φεύγει στις δέκα κάθε μέρα.",
+   "say": "The flight leaves at ten every day.",
+   "options": [
+    {
+     "text": "leaves",
+     "correct": true
+    },
+    {
+     "text": "leave",
+     "why": "Η πτήση είναι «it», άρα το ρήμα παίρνει «s»: «leaves»."
+    },
+    {
+     "text": "leaving",
+     "why": "Για δρομολόγια λέμε «leaves». Το «leaving» χρειάζεται «is» πριν."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Σε ρωτούν «How long are you staying?». Τι θέλουν να μάθουν;",
+   "say": "How long are you staying?",
+   "options": [
+    {
+     "text": "Πόσο καιρό θα μείνεις.",
+     "correct": true
+    },
+    {
+     "text": "Πόσο μακριά μένεις.",
+     "why": "Το «How long» σημαίνει «πόσο καιρό». Για απόσταση λέμε «How far»."
+    },
+    {
+     "text": "Πού θα μείνεις.",
+     "why": "Το «πού» είναι «where». Το «How long» σημαίνει «πόσο καιρό»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Θα ήθελα μια θέση στο παράθυρο.",
+   "words": [
+    "I",
+    "would",
+    "like",
+    "a",
+    "window",
+    "seat."
+   ],
+   "why": "Πρώτα «I would like», δηλαδή «θα ήθελα». Το «window» μπαίνει πριν από το «seat».",
+   "mistakes": []
+  }
+ ],
+ "message": {
+  "text": "Γράψε στην οικογένεια ότι έφτασες!",
+  "starter": "I am at the airport. ",
+  "help": [
+   "The flight was good.",
+   "I will arrive at",
+   "I am waiting for my bag.",
+   "See you soon!",
+   "The flight is late."
+  ]
+ }
+}

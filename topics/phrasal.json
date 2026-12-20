@@ -1,0 +1,232 @@
+{
+ "id": "phrasal",
+ "level": "B2",
+ "title": "Ρήματα με δύο λέξεις",
+ "image": "puzzle",
+ "words": [
+  {
+   "en": "give up",
+   "el": "τα παρατάω",
+   "image": "finish",
+   "example": "Don't give up now, you are nearly there.",
+   "exampleEl": "Μην τα παρατάς τώρα, κοντεύεις."
+  },
+  {
+   "en": "put off",
+   "el": "αναβάλλω",
+   "image": "late",
+   "example": "They had to put off the wedding.",
+   "exampleEl": "Χρειάστηκε να αναβάλουν τον γάμο."
+  },
+  {
+   "en": "find out",
+   "el": "ανακαλύπτω, μαθαίνω",
+   "image": "detective",
+   "example": "We need to find out the truth.",
+   "exampleEl": "Πρέπει να μάθουμε την αλήθεια."
+  },
+  {
+   "en": "run out of",
+   "el": "ξεμένω από",
+   "image": "basket",
+   "example": "We must not run out of milk.",
+   "exampleEl": "Δεν πρέπει να ξεμείνουμε από γάλα."
+  },
+  {
+   "en": "turn down",
+   "el": "απορρίπτω, λέω όχι",
+   "image": "disagree",
+   "example": "She decided to turn down the offer.",
+   "exampleEl": "Αποφάσισε να απορρίψει την προσφορά."
+  },
+  {
+   "en": "carry on",
+   "el": "συνεχίζω",
+   "image": "train",
+   "example": "Let's carry on with the story.",
+   "exampleEl": "Ας συνεχίσουμε την ιστορία."
+  },
+  {
+   "en": "look forward to",
+   "el": "ανυπομονώ για",
+   "image": "tomorrow",
+   "example": "I look forward to your visit.",
+   "exampleEl": "Ανυπομονώ για την επίσκεψή σου."
+  },
+  {
+   "en": "work out",
+   "el": "βρίσκω τη λύση",
+   "image": "reason",
+   "example": "We can work out the problem together.",
+   "exampleEl": "Μπορούμε να λύσουμε μαζί το πρόβλημα."
+  },
+  {
+   "en": "bring up",
+   "el": "μεγαλώνω παιδί",
+   "image": "baby",
+   "example": "It is not easy to bring up three children.",
+   "exampleEl": "Δεν είναι εύκολο να μεγαλώνεις τρία παιδιά."
+  },
+  {
+   "en": "put up with",
+   "el": "ανέχομαι",
+   "image": "noisy",
+   "example": "I can't put up with this noise.",
+   "exampleEl": "Δεν ανέχομαι αυτόν τον θόρυβο."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "I am looking forward to seeing you.",
+   "el": "Ανυπομονώ να σε δω."
+  },
+  {
+   "en": "We have run out of time.",
+   "el": "Δεν έχουμε άλλο χρόνο."
+  },
+  {
+   "en": "It turned out well in the end.",
+   "el": "Τελικά πήγε καλά."
+  },
+  {
+   "en": "I was brought up in a village.",
+   "el": "Μεγάλωσα σε χωριό."
+  },
+  {
+   "en": "Don't put it off any longer.",
+   "el": "Μην το αναβάλλεις άλλο."
+  }
+ ],
+ "build": [
+  {
+   "frame": "I am looking forward to ….",
+   "options": [
+    {
+     "en": "the summer",
+     "el": "Ανυπομονώ για το καλοκαίρι."
+    },
+    {
+     "en": "seeing my family",
+     "el": "Ανυπομονώ να δω την οικογένειά μου."
+    },
+    {
+     "en": "trying it",
+     "el": "Ανυπομονώ να το δοκιμάσω."
+    },
+    {
+     "en": "hearing from you",
+     "el": "Ανυπομονώ να έχω νέα σου."
+    }
+   ]
+  },
+  {
+   "frame": "I will never give up ….",
+   "options": [
+    {
+     "en": "coffee",
+     "el": "Δεν θα κόψω ποτέ τον καφέ."
+    },
+    {
+     "en": "dancing",
+     "el": "Δεν θα σταματήσω ποτέ να χορεύω."
+    },
+    {
+     "en": "hope",
+     "el": "Δεν θα χάσω ποτέ την ελπίδα μου."
+    },
+    {
+     "en": "learning",
+     "el": "Δεν θα σταματήσω ποτέ να μαθαίνω."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "I look forward to ____ you.",
+   "hint": "Ανυπομονώ να σε δω.",
+   "say": "I look forward to seeing you.",
+   "options": [
+    {
+     "text": "seeing",
+     "correct": true
+    },
+    {
+     "text": "see",
+     "why": "Εδώ το «to» ανήκει στο «look forward to». Μετά από αυτό βάζουμε το ρήμα με «-ing»."
+    },
+    {
+     "text": "saw",
+     "why": "Το «saw» σημαίνει «είδα». Μετά το «look forward to» βάζουμε το ρήμα με «-ing»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Πού μπαίνει το «it»;",
+   "options": [
+    {
+     "text": "We put it off.",
+     "correct": true
+    },
+    {
+     "text": "We put off it.",
+     "why": "Όταν λέμε «it», «him» ή «them», η μικρή λέξη πηγαίνει στη μέση: «put it off»."
+    },
+    {
+     "text": "We it put off.",
+     "why": "Στα αγγλικά το «it» μπαίνει μετά το ρήμα: «put it off»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "He gave ____ smoking last year.",
+   "hint": "Έκοψε το κάπνισμα πέρσι.",
+   "say": "He gave up smoking last year.",
+   "options": [
+    {
+     "text": "up",
+     "correct": true
+    },
+    {
+     "text": "off",
+     "why": "Το «give off» σημαίνει «αναδίδω», π.χ. μια μυρωδιά. «Κόβω μια συνήθεια» είναι «give up»."
+    },
+    {
+     "text": "out",
+     "why": "Το «give out» σημαίνει «μοιράζω». «Κόβω μια συνήθεια» είναι «give up»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Μεγάλωσα σε χωριό.",
+   "words": [
+    "I",
+    "was",
+    "brought",
+    "up",
+    "in",
+    "a",
+    "village."
+   ],
+   "why": "Λέμε «I was brought up», δηλαδή «με μεγάλωσαν». Το μέρος μπαίνει στο τέλος: «in a village».",
+   "mistakes": []
+  }
+ ],
+ "message": {
+  "text": "Για ποιο πράγμα ανυπομονείς;",
+  "starter": "I am really looking forward to ",
+  "help": [
+   "seeing you",
+   "I will never give up",
+   "Let's carry on",
+   "We need to work out",
+   "It turned out well."
+  ]
+ }
+}

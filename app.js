@@ -1,22 +1,25 @@
 import { showFlashcards } from './flashcards.js';
 import { currentState, openGame, preview, showGames } from './games.js';
 import { watch } from './idle.js';
-import { lessonOf } from './lesson.js';
+import { lessonOf, ruleSteps } from './lesson.js';
 import { LEVELS, levelTest, openLevels, PASS } from './levels.js';
 import { costumeFor, costumes } from './mascot.js';
+import { playfulHello } from './playful.js';
 import { showPlacement } from './placement.js';
 import { isoDay, markActive, progress, save, today } from './progress.js';
 import { runSteps } from './steps.js';
-import { $, clear, dress, el, image, main, mascot, play, playAll, setBack, setNext, soft, tell } from './ui.js';
+import { $, clear, dress, el, image, main, mascot, play, playAll, setBack, setNext, setSpeed, soft, tell } from './ui.js';
 
 const read = async name => {
   const response = await fetch(`${name}.json`);
   if (!response.ok) throw new Error(`${name}: ${response.status}`);
   return response.json();
 };
-const [topics, stories] = await Promise.all([
-  read('topics/index').then(ids => Promise.all(ids.map(id => read(`topics/${id}`)))),
+const [topics, stories, grammar] = await Promise.all([
+  read('topics/index').then(ids => Promise.all([read('tricks'), ...ids.map(id => read(`topics/${id}`))]))
+    .then(([tricks, ...all]) => all.map(t => ({ ...t, words: t.words.map(w => ({ ...w, trick: tricks[w.en] })) }))),
   read('stories'),
+  read('grammar'),
 ]).catch(error => { $('failed').hidden = false; throw error; });
 
 const visit = path => location.assign(`#/${path}`);
@@ -53,12 +56,12 @@ function showHome() {
   const section = (path, name, title, text) => el('a', { className: 'section', href: `#/${path}` }, image(name), el('span', {}, title, el('span', { className: 'count', textContent: text })));
   // A different costume every day.
   const daily = costumes[1 + new Date().getDate() % (costumes.length - 1)];
-  main.append(el('div', { className: 'hello' }, mascot('idle', '', daily), el('h1', { className: 'pixel', textContent: 'Τι θα κάνουμε σήμερα;' })),
+  main.append(playfulHello(el('h1', { className: 'pixel', textContent: 'Τι θα κάνουμε σήμερα;' }), daily),
     section('learn', 'learn', 'Μάθε', 'Νέες λέξεις και φράσεις'),
     section('flashcards', 'cards', 'Κάρτες', 'Θυμήσου τις λέξεις σου'),
     section('stories', 'books', 'Ιστορίες', 'Διάβασε και άκουσε'),
     section('games', 'games', 'Παιχνίδια', 'Παίξε στα αγγλικά'),
-    el('p', { className: 'credit', textContent: 'Εικόνες: OpenMoji (CC BY-SA 4.0). Ο κατάλογος και το διαβατήριο είναι δικά μας σχέδια.' }));
+    el('p', { className: 'credit', textContent: 'Εικόνες: OpenMoji (CC BY-SA 4.0). Μερικές τις σχεδιάσαμε εμείς.' }));
 }
 
 const isOpen = level => preview || openLevels(progress).includes(level);
@@ -83,11 +86,27 @@ function showLearn() {
     })), todayPanel());
   if (isOpen(next) && left && !progress.passed[at]) main.append(note(`Το ${at} το προσπέρασες, αλλά μένει ανοιχτό για επανάληψη.`));
   main.append(el('h1', { textContent: 'Τι θέλεις να μάθεις;' }),
+    el('a', { className: 'section', href: `#/grammar/${at}` }, image('grammar'), el('span', {}, `Γραμματική ${at}`, el('span', { className: 'count', textContent: `${rulesDone(at)} από ${rulesAt(at).length} κανόνες` }))),
     el('div', { className: 'topics' }, ...topicsAt(at).map(t => el('a', { className: 'topic', href: `#/learn/${t.id}` }, image(t.image), t.title,
       el('span', { className: 'count', textContent: progress.done[t.id] ? '✓ Τέλειο' : `${learnedIn(t)} από ${t.words.length} λέξεις` })))));
   const text = progress.passed[at] ? '✓ Το πέρασες!' : left && !preview ? `Ανοίγει όταν τελειώσεις ${left === 1 ? 'άλλη 1 κατηγορία' : `άλλες ${left} κατηγορίες`}` : 'Δείξε τι έμαθες!';
   const inside = [image('learn'), el('span', {}, `${left && !preview && !progress.passed[at] ? '🔒 ' : ''}Τεστ ${at}`, el('span', { className: 'count', textContent: text }))];
   main.append(left && !preview && !progress.passed[at] ? el('div', { className: 'section test locked' }, ...inside) : el('a', { className: 'section test', href: `#/test/${at}` }, ...inside));
+}
+
+const rulesAt = level => grammar.filter(r => r.level === level);
+const rulesDone = level => rulesAt(level).filter(r => progress.rules[r.id]).length;
+
+function showGrammar(level) {
+  setBack(() => visit('learn'));
+  main.append(el('h1', { className: 'pixel', textContent: `Γραμματική ${level}` }), el('p', { className: 'greek', textContent: 'Κάθε κανόνας έχει εξήγηση, παραδείγματα, ένα κόλπο και λίγη εξάσκηση.' }),
+    ...rulesAt(level).map(r => el('a', { className: 'section rule', href: `#/grammar/${level}/${r.id}` }, el('span', {}, r.title, el('span', { className: 'count', textContent: progress.rules[r.id] ? '✓ Το έμαθες' : 'Νέος κανόνας' })))));
+}
+
+function openRule(rule) {
+  dress('teacher');
+  const list = () => visit(`grammar/${rule.level}`);
+  runSteps(ruleSteps(rule), { exit: list, finish: () => { progress.rules[rule.id] = true; markActive(); list(); } });
 }
 
 function openTest(level) {
@@ -137,22 +156,51 @@ function showStories() {
     el('span', {}, s.title, el('span', { className: 'count', textContent: progress.stories[s.id] ? `${s.level} ✓ Τη διάβασες` : `${s.level}, ${s.sentences.length} προτάσεις` })))));
 }
 
+const SLOW = 0.7;
+
+// A sentence whose words can each be tapped. Its own button reads all of it and shows the Greek.
+function storySentence(s, rate, choose) {
+  const note = el('p', { className: 'meaning', hidden: true }), greek = el('p', { className: 'greek', textContent: s.el, hidden: true });
+  const text = el('p', { className: 'words', lang: 'en' });
+  let at = 0;
+  for (const [en, meaning] of s.words) {
+    const from = s.en.indexOf(en, at);
+    const word = el('button', { className: 'tap', textContent: en });
+    word.onclick = () => {
+      choose(word, note);
+      note.replaceChildren(el('strong', { lang: 'en', textContent: en }), ` = ${meaning}`);
+      play(en, rate());
+    };
+    text.append(s.en.slice(at, from), word);
+    at = from + en.length;
+  }
+  text.append(s.en.slice(at));
+  const whole = soft('🔊 Όλη η πρόταση', () => { greek.hidden = false; play(s.en, rate()); });
+  note.setAttribute('aria-live', 'polite');
+  return el('div', { className: 'sentence' }, text, note, greek, whole);
+}
+
 function openStory(story) {
   dress(costumeFor(story.id));
   setBack(() => visit('stories'));
+  const rate = () => (progress.slow ? SLOW : 1);
+  let chosen, shown;
+  const choose = (word, note) => {
+    chosen?.classList.remove('chosen');
+    if (shown) shown.hidden = true;
+    chosen = word;
+    shown = note;
+    word.classList.add('chosen');
+    note.hidden = false;
+  };
+  const speeds = [['Κανονικά', false], ['🐢 Αργά', true]].map(([label, slow]) => el('button', { className: 'level', textContent: label, onclick: () => { progress.slow = slow; save(); setSpeed(rate()); mark(); } }));
+  const mark = () => speeds.forEach((b, i) => { const on = Boolean(i) === Boolean(progress.slow); b.classList.toggle('here', on); b.setAttribute('aria-pressed', on); });
+  mark();
   main.append(el('h1', { textContent: story.title }), el('div', { className: 'scene' }, ...story.images.map(image)),
-    el('p', { className: 'greek', textContent: 'Πάτησε μια πρόταση για να την ακούσεις και να δεις τι σημαίνει.' }),
-    el('div', { className: 'sounds' }, soft('🔊 Άκουσε όλη την ιστορία', () => playAll(story.sentences.map(s => s.en)))),
-    ...story.sentences.map(s => {
-      const greek = el('span', { className: 'greek', lang: 'el', textContent: s.el, hidden: true });
-      const button = el('button', { className: 'sentence', lang: 'en', onclick: () => {
-        greek.hidden = !greek.hidden;
-        button.setAttribute('aria-expanded', !greek.hidden);
-        if (!greek.hidden) play(s.en);
-      } }, s.en, greek);
-      button.setAttribute('aria-expanded', 'false');
-      return button;
-    }));
+    el('div', { className: 'speeds' }, el('span', { textContent: 'Ανάγνωση:' }), ...speeds),
+    el('div', { className: 'sounds' }, soft('🔊 Άκουσε όλη την ιστορία', () => playAll(story.sentences.map(s => s.en), rate()))),
+    el('p', { className: 'greek', textContent: 'Πάτησε μια λέξη για να την ακούσεις και να δεις τι σημαίνει.' }),
+    ...story.sentences.map(s => storySentence(s, rate, choose)));
   setNext('Πάμε στις ερωτήσεις', () => runSteps(story.questions, {
     exit: () => route(),
     finish: () => { progress.stories[story.id] = true; markActive(); visit('stories'); },
@@ -194,7 +242,7 @@ function frame(home = false) {
 }
 
 function route() {
-  const [page, id] = location.hash.replace(/^#\/?/, '').split('/');
+  const [page, id, part] = location.hash.replace(/^#\/?/, '').split('/');
   clear();
   if (page === 'goal') return showGoal();
   if (page === 'level') return showPlacement(() => visit(progress.goal ? '' : 'goal'));
@@ -205,6 +253,10 @@ function route() {
   const story = page === 'stories' && stories.find(s => s.id === id && isOpen(s.level));
   if (page === 'test' && isOpen(id) && topicsAt(id).length && (preview || progress.passed[id] || doneAt(id) === topicsAt(id).length)) return openTest(id);
   if (story) return openStory(story);
+  if (page === 'grammar' && isOpen(id)) {
+    const rule = rulesAt(id).find(r => r.id === part);
+    return rule ? openRule(rule) : showGrammar(id);
+  }
   if (page === 'games' && id && openGame(id, openTopics())) return;
   if (page === 'flashcards') return showFlashcards(openTopics());
   const pages = { learn: showLearn, stories: showStories, games: showGames, calendar: () => showCalendar() };

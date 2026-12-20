@@ -6,7 +6,7 @@ export const $ = id => document.getElementById(id);
 export const main = $('main');
 const next = $('next'), back = $('back'), feedback = $('feedback');
 const player = new Audio();
-let queue = [];
+let queue = [], speed = 1;
 
 export function el(tag, props = {}, ...children) {
   const node = document.createElement(tag);
@@ -17,17 +17,19 @@ export function el(tag, props = {}, ...children) {
   return node;
 }
 
-function start(text, rate) {
+function start(text) {
   player.src = `audio/${audioName(text)}.m4a`;
-  player.defaultPlaybackRate = rate;
-  player.playbackRate = rate;
+  player.defaultPlaybackRate = speed;
+  player.playbackRate = speed;
   // A browser may refuse sound before the first tap; the buttons still work.
   player.play().catch(() => {});
 }
-player.onended = () => { if (queue.length) start(queue.shift(), 1); };
+player.onended = () => { if (queue.length) start(queue.shift()); };
 
-export function play(text, rate = 1) { queue = []; start(text, rate); }
-export function playAll(texts) { queue = texts.slice(1); start(texts[0], 1); }
+export function play(text, rate = 1) { queue = []; speed = rate; start(text); }
+export function playAll(texts, rate = 1) { queue = texts.slice(1); speed = rate; start(texts[0]); }
+// Changes the speed of whatever is playing now.
+export function setSpeed(rate) { speed = rate; player.defaultPlaybackRate = rate; player.playbackRate = rate; }
 export function stop() { queue = []; player.pause(); }
 
 export const langOf = text => (/[Α-Ωα-ωάέήίόύώ]/.test(text) ? 'el' : 'en');
@@ -65,6 +67,9 @@ export function tell(kind, title, text = '', wear = costume) {
   feedback.className = `feedback ${kind}`;
   feedback.replaceChildren(mascot(MOOD[kind], '', wear), el('strong', { className: text ? '' : 'only', textContent: title }), text);
 }
+
+// A way to remember a word or a rule, said by the mascot.
+export const trickOf = text => el('div', { className: 'trick' }, mascot('wink'), el('p', {}, el('strong', { textContent: 'Κόλπο: ' }), text));
 
 const LINES = [
   'Είμαι όλος μυαλό. Κυριολεκτικά!',

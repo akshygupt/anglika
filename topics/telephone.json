@@ -1,0 +1,235 @@
+{
+ "id": "telephone",
+ "level": "A2",
+ "title": "Στο τηλέφωνο",
+ "image": "phone",
+ "words": [
+  {
+   "en": "message",
+   "el": "το μήνυμα",
+   "image": "message",
+   "example": "Can I leave a message?",
+   "exampleEl": "Μπορώ να αφήσω ένα μήνυμα;"
+  },
+  {
+   "en": "number",
+   "el": "ο αριθμός",
+   "image": "number",
+   "example": "My number has ten digits.",
+   "exampleEl": "Ο αριθμός μου έχει δέκα ψηφία."
+  },
+  {
+   "en": "answer",
+   "el": "απαντάω",
+   "image": "called",
+   "example": "I will answer the phone.",
+   "exampleEl": "Θα απαντήσω στο τηλέφωνο."
+  },
+  {
+   "en": "speak",
+   "el": "μιλάω",
+   "image": "hello",
+   "example": "Can you speak more slowly?",
+   "exampleEl": "Μπορείτε να μιλάτε πιο αργά;"
+  },
+  {
+   "en": "repeat",
+   "el": "επαναλαμβάνω",
+   "image": "repeat",
+   "example": "Could you repeat that, please?",
+   "exampleEl": "Μπορείτε να το επαναλάβετε, παρακαλώ;"
+  },
+  {
+   "en": "spell",
+   "el": "λέω γράμμα γράμμα",
+   "image": "name",
+   "example": "Can you spell your name?",
+   "exampleEl": "Μπορείτε να μου πείτε το όνομά σας γράμμα γράμμα;"
+  },
+  {
+   "en": "understand",
+   "el": "καταλαβαίνω",
+   "image": "reason",
+   "example": "I don't understand this word.",
+   "exampleEl": "Δεν καταλαβαίνω αυτή τη λέξη."
+  },
+  {
+   "en": "wait",
+   "el": "περιμένω",
+   "image": "yet",
+   "example": "Please wait a moment.",
+   "exampleEl": "Παρακαλώ περιμένετε μια στιγμή."
+  },
+  {
+   "en": "slowly",
+   "el": "αργά, με ησυχία",
+   "image": "slowly",
+   "example": "She speaks slowly and clearly.",
+   "exampleEl": "Μιλάει αργά και καθαρά."
+  },
+  {
+   "en": "hear",
+   "el": "ακούω, πιάνει το αυτί μου",
+   "image": "ear",
+   "example": "I can't hear you very well.",
+   "exampleEl": "Δεν σας ακούω πολύ καλά."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "Who is calling, please?",
+   "el": "Ποιος τηλεφωνεί, παρακαλώ;"
+  },
+  {
+   "en": "Can I speak to Anna?",
+   "el": "Μπορώ να μιλήσω με την Άννα;"
+  },
+  {
+   "en": "I will call you back.",
+   "el": "Θα σε πάρω πίσω."
+  },
+  {
+   "en": "Sorry, I didn't understand.",
+   "el": "Συγγνώμη, δεν κατάλαβα."
+  },
+  {
+   "en": "The line is very bad.",
+   "el": "Η γραμμή είναι πολύ κακή."
+  }
+ ],
+ "build": [
+  {
+   "frame": "Could you …, please?",
+   "options": [
+    {
+     "en": "repeat that",
+     "el": "Μπορείτε να το επαναλάβετε, παρακαλώ;"
+    },
+    {
+     "en": "speak more slowly",
+     "el": "Μπορείτε να μιλάτε πιο αργά, παρακαλώ;"
+    },
+    {
+     "en": "send me a message",
+     "el": "Μπορείτε να μου στείλετε ένα μήνυμα, παρακαλώ;"
+    },
+    {
+     "en": "wait a moment",
+     "el": "Μπορείτε να περιμένετε μια στιγμή, παρακαλώ;"
+    }
+   ]
+  },
+  {
+   "frame": "I am calling about ….",
+   "options": [
+    {
+     "en": "my ticket",
+     "el": "Τηλεφωνώ για το εισιτήριό μου."
+    },
+    {
+     "en": "the room",
+     "el": "Τηλεφωνώ για το δωμάτιο."
+    },
+    {
+     "en": "my appointment",
+     "el": "Τηλεφωνώ για το ραντεβού μου."
+    },
+    {
+     "en": "your message",
+     "el": "Τηλεφωνώ για το μήνυμά σας."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Απαντάς στο τηλέφωνο. Πώς λες ποια είσαι;",
+   "options": [
+    {
+     "text": "Hello, this is Maria.",
+     "correct": true
+    },
+    {
+     "text": "Hello, I am Maria here.",
+     "why": "Στο τηλέφωνο λέμε «this is» και το όνομά μας: «This is Maria»."
+    },
+    {
+     "text": "Hello, here Maria.",
+     "why": "Χρειάζεται ρήμα. Στο τηλέφωνο λέμε «This is Maria»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "Can I speak ____ Anna?",
+   "hint": "Μπορώ να μιλήσω με την Άννα;",
+   "say": "Can I speak to Anna?",
+   "options": [
+    {
+     "text": "to",
+     "correct": true
+    },
+    {
+     "text": "at",
+     "why": "Μετά το «speak» λέμε «to» ή «with»: «speak to Anna»."
+    },
+    {
+     "text": "in",
+     "why": "Το «in» σημαίνει «μέσα». Λέμε «speak to Anna»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "I ____ understand. Can you repeat that?",
+   "hint": "Δεν κατάλαβα. Μπορείς να το επαναλάβεις;",
+   "say": "I didn't understand. Can you repeat that?",
+   "options": [
+    {
+     "text": "didn't",
+     "correct": true
+    },
+    {
+     "text": "don't to",
+     "why": "Μετά το «don't» δεν μπαίνει ποτέ «to» πριν από το ρήμα."
+    },
+    {
+     "text": "not",
+     "why": "Μόνο του το «not» δεν φτάνει. Για κάτι που έγινε λέμε «didn't»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Θα σε πάρω πίσω.",
+   "words": [
+    "I",
+    "will",
+    "call",
+    "you",
+    "back."
+   ],
+   "why": "Πρώτα «I will», μετά «call», μετά ποιον, δηλαδή «you», και στο τέλος «back».",
+   "mistakes": [
+    {
+     "starts": "I will call back",
+     "why": "Το «you» μπαίνει ανάμεσα: «call you back»."
+    }
+   ]
+  }
+ ],
+ "message": {
+  "text": "Άφησε ένα μήνυμα σε κάποιον που δεν απαντάει.",
+  "starter": "Hello, this is ",
+  "help": [
+   "Please call me back.",
+   "I am calling about",
+   "I will call you",
+   "tomorrow",
+   "Thank you."
+  ]
+ }
+}

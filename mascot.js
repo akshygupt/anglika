@@ -16,6 +16,10 @@ const MOODS = {
   wow: { face: eyes([0, 0]) + '<ellipse cx="60" cy="86" rx="5" ry="6" fill="#2b1055"/>' + line('M42 50q6-5 12-1M66 49q6-4 12 1'), arms: 'M24 74q-12 0-16-10M96 74q12 0 16-10' },
   wink: { face: eye(48, [1, 1]) + line('M64 69q8-8 16 0M51 82q9 8 18 0') + '<path d="M60 86h9v5q-1 5-5 5t-4-5z" fill="#ff5fa8" stroke="#2b1055" stroke-width="2"/>', arms: 'M24 76q-9 5-8 14M96 72q12-6 12-20' },
   gum: { face: eyes([0, 2]) + '<circle class="bubble" cx="60" cy="87" r="15" fill="#ff8fc4" stroke="#2b1055" stroke-width="2"/>', arms: 'M24 76q-9 5-8 14M96 76q9 5 8 14' },
+  cross: { face: eye(48, [4, 1]) + eye(72, [-4, 1]) + line('M50 82h20') + '<path d="M56 82h11v9q-1 6-5.5 6t-5.5-6z" fill="#ff5fa8" stroke="#2b1055" stroke-width="2"/>', arms: 'M24 72q-14-2-14-18M96 72q14-2 14-18' },
+  dizzy: { face: line('M48 67m-8 0a8 8 0 1 1 8 8a5 5 0 1 1 3-9M72 67m-8 0a8 8 0 1 1 8 8a5 5 0 1 1 3-9M50 88q5-6 10 0t10 0'), arms: 'M24 76q-14 2-18-8M96 76q14 2 18-8' },
+  puff: { face: line('M41 66h14M65 66h14') + '<g fill="#ff8fc4" stroke="#2b1055" stroke-width="2"><circle cx="42" cy="83" r="11"/><circle cx="78" cy="83" r="11"/></g>' + line('M57 84q3-3 6 0'), arms: 'M24 76q-9 5-8 14M96 76q9 5 8 14' },
+  knock: { face: eyes([0, 1]) + line('M54 83q6 5 12 0') + '<g class="fist"><path d="M96 74q10 4 4 14" fill="none" stroke="#2b1055" stroke-width="6" stroke-linecap="round"/><rect x="82" y="84" width="26" height="22" rx="9" fill="#a55cf0" stroke="#2b1055" stroke-width="3"/><path d="M89 85v9M95 85v9M101 85v9" fill="none" stroke="#2b1055" stroke-width="2.5" stroke-linecap="round"/></g>', arms: 'M24 76q-9 5-8 14M96 74q4 2 5 6' },
   yawn: { face: line('M40 63l13 5-13 5M80 63l-13 5 13 5') + '<g class="maw"><ellipse cx="60" cy="87" rx="10" ry="11" fill="#2b1055"/><ellipse cx="60" cy="93" rx="6" ry="4" fill="#ff5fa8"/></g>', arms: 'M24 72q-14-8-14-26M96 72q14-8 14-26' },
   sleepy: { face: eyes([0, 2]) + lid(48) + lid(72) + line('M55 86h10'), arms: 'M24 78q-7 6-6 14M96 78q7 6 6 14' },
   sleep: { face: line('M40 68q8 7 16 0M64 68q8 7 16 0') + '<ellipse cx="60" cy="85" rx="4" ry="3.5" fill="#2b1055"/>' + `<g fill="none" stroke="#4de8ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">${zed(92, 36, 8)}${zed(102, 20, 10)}${zed(110, 0, 12)}</g>`, arms: 'M24 78q-7 6-6 14M96 78q7 6 6 14' },
@@ -50,7 +54,8 @@ const WEAR = {
   experiences: 'strawhat', work: 'tophat', opinions: 'crown', problems: 'captain', conditions: 'wizard',
   news: 'headphones', relationships: 'crown', idioms: 'pirate', debate: 'tophat', regrets: 'wizard',
   umbrella: 'umbrella', dance: 'party', letter: 'detective',
-  memory: 'wizard', matching: 'crown', roots: 'teacher', math: 'umbrella', emotions: 'none', sentences: 'helmet', sounds: 'headphones', guess: 'detective', list: 'chef', pay: 'tophat', friends: 'pirate',
+  memory: 'wizard', matching: 'crown', roots: 'teacher', math: 'umbrella', emotions: 'none', sentences: 'helmet', sounds: 'headphones', guess: 'detective', list: 'chef', pay: 'tophat', friends: 'pirate', talk: 'sunglasses', odd: 'party', clock: 'nightcap', hidden: 'detective', packing: 'strawhat', mistake: 'detective',
+  greetings: 'sunglasses', colours: 'party', time: 'nightcap', routine: 'headphones', telephone: 'headphones', airport: 'captain', cooking: 'chef', technology: 'detective', phrasal: 'wizard', arts: 'cinema',
   dinner: 'chef', suitcase: 'captain',
 };
 export const costumeFor = id => WEAR[id] || 'teacher';

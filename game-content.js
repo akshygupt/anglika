@@ -1,16 +1,23 @@
 import { orderQuestion, shuffle } from './lesson.js';
+import { GROUPS, MISTAKES, PACK, TALKS, TIMES, TRIPS } from './more-games.js';
 
 // days: the Streak that opens an Earned Game. Games without it are Starter Games.
 export const GAMES = [
   { id: 'memory', title: 'Κάρτες μνήμης', image: 'cards', text: 'Βρες τα ζευγάρια' },
   { id: 'matching', title: 'Ταίριαξε', image: 'puzzle', text: 'Αγγλικά με ελληνικά' },
   { id: 'roots', title: 'Το ξέρεις ήδη!', image: 'greece', text: 'Αγγλικές λέξεις με ελληνική ρίζα' },
-  { id: 'math', title: 'Σταγόνες', image: 'water', text: 'Αριθμοί στα αγγλικά' },
+  { id: 'math', title: 'Μαθηματικές φούσκες', image: 'bubbles', text: 'Αριθμοί στα αγγλικά' },
   { id: 'emotions', title: 'Συναισθήματα', image: 'theatre', text: 'Θετικά ή αρνητικά;' },
+  { id: 'talk', title: 'Διάλογος', image: 'hello', text: 'Τι θα απαντούσες;' },
+  { id: 'odd', title: 'Το παράξενο της παρέας', image: 'which', text: 'Ποια λέξη δεν ταιριάζει;' },
   { id: 'sentences', title: 'Φτιάξε προτάσεις', image: 'bricks', text: 'Λέξεις στη σωστή σειρά', days: 3 },
+  { id: 'clock', title: 'Τι ώρα είναι;', image: 'clock', text: 'Άκουσε και βάλε την ώρα', days: 6 },
   { id: 'sounds', title: 'Ship ή sheep;', image: 'sheep', text: 'Ήχοι που μοιάζουν', days: 10 },
+  { id: 'hidden', title: 'Κρυμμένη λέξη', image: 'search', text: 'Βρες τη γράμμα γράμμα', days: 15 },
   { id: 'guess', title: 'Μάντεψε τι είναι', image: 'why', text: 'Βρες το από τα στοιχεία', days: 20 },
+  { id: 'packing', title: 'Φτιάξε τη βαλίτσα', image: 'suitcase', text: 'Άκουσε τι θα πάρεις μαζί', days: 30 },
   { id: 'list', title: 'Λίστα για ψώνια', image: 'basket', text: 'Άκουσε και θυμήσου', days: 40 },
+  { id: 'mistake', title: 'Βρες το λάθος', image: 'detective', text: 'Μία λέξη είναι λάθος', days: 50 },
   { id: 'pay', title: 'Πλήρωσε', image: 'money', text: 'Δώσε το σωστό ποσό', days: 60 },
   { id: 'friends', title: 'Ψεύτικοι φίλοι', image: 'masks', text: 'Λέξεις που ξεγελούν', days: 100 },
 ];
@@ -76,7 +83,7 @@ function mathQuestion([a, b], sign) {
   const result = sign === '+' ? a + b : a - b;
   const why = `Το «${NUMBERS[a]}» είναι ${a}, το «${sign === '+' ? 'plus' : 'minus'}» σημαίνει «${sign === '+' ? 'συν' : 'πλην'}» και το «${NUMBERS[b]}» είναι ${b}. Άρα ${a} ${sign === '+' ? '+' : '−'} ${b} = ${result}.`;
   const prompt = `${NUMBERS[a]} ${sign === '+' ? 'plus' : 'minus'} ${NUMBERS[b]}`;
-  return { type: 'choose', look: 'drops', question: 'Πόσο κάνει;', prompt, audio: prompt, say: '', options: [
+  return { type: 'choose', look: 'bubbles', question: 'Πόσο κάνει;', prompt, audio: prompt, say: '', options: [
     { text: String(result), correct: true }, { text: String(result + 1), why }, { text: String(result ? result - 1 : 2), why },
   ] };
 }
@@ -131,6 +138,36 @@ export function gameSteps(id, topics, all = false) {
       const shelf = shuffle(GROCERIES).map(word).slice(0, 9);
       return { type: 'shelf', items: all ? GROCERIES.map(word) : shuffle(shelf).slice(0, n), shelf };
     });
+    case 'talk': {
+      // One scene a round, at the Learner's own Level or an easier one.
+      const scenes = TALKS.filter(t => all || t.level <= topics[0].level);
+      return pick(scenes, 1, all).flatMap(({ place, turns }) => turns.map(([prompt, hint, right, ...wrong], i) => ({
+        type: 'choose', question: `${place}: τι απαντάς;`, prompt, hint, audio: prompt, before: i ? [turns[i - 1][0], turns[i - 1][2]] : null,
+        tip: 'Φαντάσου ότι είσαι εκεί. Τι θα ήθελες να πεις;',
+        options: [{ text: right, correct: true }, ...wrong.map(([text, why]) => ({ text, why }))],
+      })));
+    }
+    case 'odd': {
+      const question = ([name, own], odd) => ({ type: 'choose', question: 'Ποια λέξη δεν ταιριάζει με τις άλλες;', tip: 'Τρεις από αυτές ανήκουν στην ίδια παρέα. Ποια παρέα είναι;', options: [
+        { text: odd[0], correct: true, note: `${odd[0]} = ${odd[1]}. Οι άλλες είναι ${name}.` },
+        ...shuffle(own).slice(0, 3).map(([en, el]) => ({ text: en, why: `Το «${en}» σημαίνει «${el}». Τρεις λέξεις είναι ${name}. Βρες αυτή που δεν είναι.` })),
+      ] });
+      // With all set, every word takes its turn as the odd one.
+      if (all) return GROUPS.flatMap((g, i) => GROUPS[(i + 1) % GROUPS.length][1].map(odd => question(g, odd)));
+      return pick(GROUPS, 8).map(g => question(g, shuffle(GROUPS.filter(other => other !== g).flatMap(other => other[1]))[0]));
+    }
+    case 'clock': return pick(TIMES, 6, all).map(([hour, minutes, text, el]) => ({ type: 'clock', hour, minutes, text, el, audio: `It's ${text}.` }));
+    case 'hidden': {
+      const some = near.filter(t => t.id !== 'questions').flatMap(t => t.words).filter(w => /^[a-z]{3,9}$/.test(w.en));
+      return pick([...new Map(some.map(w => [w.en, w])).values()], 5, all).map(word => ({ type: 'hidden', word }));
+    }
+    case 'packing': return pick(TRIPS, 5, all).map(([need, trap, audio, el]) => {
+      const rest = shuffle(PACK.filter(en => !need.includes(en) && !trap.includes(en)));
+      return { type: 'shelf', title: `Άκουσε και βάλε ${need.length} πράγματα στη βαλίτσα`, audio, why: `Άκουσες: «${el}»`, items: need.map(word), shelf: shuffle([...need, ...trap, ...rest].slice(0, 9)).map(word) };
+    });
+    case 'mistake': return pick(MISTAKES.filter(m => all || m[0] === topics[0].level), 6, all).map(([, text, wrong, right, el, why, full]) => ({
+      type: 'mistake', words: text.split(' '), wrong, right, el, why, say: full || text.split(' ').map(w => (w === wrong ? right : w)).join(' '),
+    }));
     case 'pay': return pick(BILLS, 5, all).map(([cents, text]) => ({ type: 'pay', cents, text, audio: `That's ${text}.` }));
     case 'friends': return pick(FALSE_FRIENDS, 8, all).map(([en, right, looks, real]) => ({
       type: 'choose', question: 'Τι σημαίνει στ’ αλήθεια;', prompt: en, audio: en, say: '', options: [

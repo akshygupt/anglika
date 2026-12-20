@@ -93,18 +93,31 @@ export function lessonOf(topic) {
   return steps;
 }
 
+// The right answer is read aloud, unless it is in Greek.
+export function spoken(s) {
+  const { text = '' } = s.options.find(o => o.correct);
+  return /[Α-Ωα-ωά-ώ]/.test(text) ? '' : text;
+}
+
+// A Grammar Rule: the Explanation with examples, then practice with the same trick as a hint.
+export const ruleSteps = rule => [{ type: 'rule', ...rule }, ...rule.questions.map(q => ({ ...q, tip: rule.trick }))];
+
 // Every English text a step can play, so recordings can be made and checked.
 export function stepTexts(s) {
   switch (s.type) {
     case 'word': return [s.en, s.example];
     case 'phrase': return [s.en];
+    case 'rule': return s.examples.map(x => x.en);
     case 'build': return s.options.map(o => fillFrame(s.frame, o.en));
-    case 'choose': return [s.audio, s.say ?? s.options.find(o => o.correct).text, ...(s.clues || [])].filter(Boolean);
+    case 'choose': return [s.audio, s.say ?? spoken(s), ...(s.clues || [])].filter(Boolean);
     case 'order': return [s.say ?? s.words.join(' ')].filter(Boolean);
     case 'done': return s.phrases;
     case 'pay': return [s.audio];
     case 'memory': case 'matching': return s.words.map(w => w.en);
-    case 'shelf': return s.items.map(w => w.en);
+    case 'clock': return [s.audio];
+    case 'mistake': return [s.say];
+    case 'hidden': return [s.word.en];
+    case 'shelf': return s.audio ? [s.audio] : s.items.map(w => w.en);
     default: return [];
   }
 }

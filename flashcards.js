@@ -1,7 +1,7 @@
 import { orderQuestion } from './lesson.js';
 import { makeDeck, markActive, progress, rate, save, today } from './progress.js';
 import { runSteps } from './steps.js';
-import { clear, dress, el, main, mascot, picture, play, setBack, setBar, setNext, showBuddy, soft, sounds } from './ui.js';
+import { clear, dress, el, main, mascot, picture, play, setBack, setBar, setNext, showBuddy, soft, sounds, trickOf } from './ui.js';
 
 const home = () => location.assign('#/');
 const remembered = () => Object.values(progress.cards).filter(c => c.box > 0).length;
@@ -53,7 +53,7 @@ export function showFlashcards(topics) {
     const task = orderQuestion(word.example, word.exampleEl);
     main.append(
       el('div', { className: 'flash' }, el('p', { className: 'word', textContent: word.el }), el('p', { className: 'greek', lang: 'en', textContent: word.en }),
-        el('p', { className: 'english', lang: 'en', textContent: word.example }), el('p', { className: 'greek', textContent: word.exampleEl })),
+        el('p', { className: 'english', lang: 'en', textContent: word.example }), el('p', { className: 'greek', textContent: word.exampleEl })), trickOf(word.trick),
       el('div', { className: 'sounds' }, soft('🔊 Άκουσε τη φράση', () => play(word.example)),
         task ? soft('Φτιάξε την πρόταση', () => runSteps([task], { exit: () => show(true), finish: () => show(true) })) : ''),
       el('div', { className: 'options pairs' },

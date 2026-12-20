@@ -1,0 +1,231 @@
+{
+ "id": "routine",
+ "level": "A1",
+ "title": "Η μέρα μου",
+ "image": "sun",
+ "words": [
+  {
+   "en": "wake up",
+   "el": "ξυπνάω",
+   "image": "clock",
+   "example": "I wake up at seven.",
+   "exampleEl": "Ξυπνάω στις επτά."
+  },
+  {
+   "en": "eat",
+   "el": "τρώω",
+   "image": "ate",
+   "example": "We eat at two.",
+   "exampleEl": "Τρώμε στις δύο."
+  },
+  {
+   "en": "drink",
+   "el": "πίνω",
+   "image": "drank",
+   "example": "I drink a lot of water.",
+   "exampleEl": "Πίνω πολύ νερό."
+  },
+  {
+   "en": "cook",
+   "el": "μαγειρεύω",
+   "image": "cooked",
+   "example": "I cook every day.",
+   "exampleEl": "Μαγειρεύω κάθε μέρα."
+  },
+  {
+   "en": "read",
+   "el": "διαβάζω",
+   "image": "books",
+   "example": "I read a book at night.",
+   "exampleEl": "Διαβάζω ένα βιβλίο τη νύχτα."
+  },
+  {
+   "en": "write",
+   "el": "γράφω",
+   "image": "pen",
+   "example": "I write to my daughter.",
+   "exampleEl": "Γράφω στην κόρη μου."
+  },
+  {
+   "en": "walk",
+   "el": "περπατάω",
+   "image": "shoes",
+   "example": "I walk in the park.",
+   "exampleEl": "Περπατάω στο πάρκο."
+  },
+  {
+   "en": "listen",
+   "el": "ακούω",
+   "image": "music",
+   "example": "I listen to the radio.",
+   "exampleEl": "Ακούω ραδιόφωνο."
+  },
+  {
+   "en": "watch",
+   "el": "βλέπω, παρακολουθώ",
+   "image": "television",
+   "example": "We watch a film on Sunday.",
+   "exampleEl": "Βλέπουμε μια ταινία την Κυριακή."
+  },
+  {
+   "en": "sleep",
+   "el": "κοιμάμαι",
+   "image": "slept",
+   "example": "My cat and I sleep early.",
+   "exampleEl": "Η γάτα μου κι εγώ κοιμόμαστε νωρίς."
+  }
+ ],
+ "phrases": [
+  {
+   "en": "I get up early.",
+   "el": "Σηκώνομαι νωρίς."
+  },
+  {
+   "en": "I have breakfast at eight.",
+   "el": "Τρώω πρωινό στις οκτώ."
+  },
+  {
+   "en": "What do you do in the evening?",
+   "el": "Τι κάνεις το βράδυ;"
+  },
+  {
+   "en": "She works every day.",
+   "el": "Δουλεύει κάθε μέρα."
+  },
+  {
+   "en": "I am free this afternoon.",
+   "el": "Είμαι ελεύθερη σήμερα το απόγευμα."
+  }
+ ],
+ "build": [
+  {
+   "frame": "In the morning I ….",
+   "options": [
+    {
+     "en": "drink coffee",
+     "el": "Το πρωί πίνω καφέ."
+    },
+    {
+     "en": "read the news",
+     "el": "Το πρωί διαβάζω τις ειδήσεις."
+    },
+    {
+     "en": "water my plants",
+     "el": "Το πρωί ποτίζω τα φυτά μου."
+    },
+    {
+     "en": "walk the dog",
+     "el": "Το πρωί βγάζω βόλτα τον σκύλο."
+    }
+   ]
+  },
+  {
+   "frame": "In the evening we ….",
+   "options": [
+    {
+     "en": "watch television",
+     "el": "Το βράδυ βλέπουμε τηλεόραση."
+    },
+    {
+     "en": "cook together",
+     "el": "Το βράδυ μαγειρεύουμε μαζί."
+    },
+    {
+     "en": "listen to music",
+     "el": "Το βράδυ ακούμε μουσική."
+    },
+    {
+     "en": "call our children",
+     "el": "Το βράδυ τηλεφωνούμε στα παιδιά μας."
+    }
+   ]
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "She ____ coffee every morning.",
+   "hint": "Πίνει καφέ κάθε πρωί.",
+   "say": "She drinks coffee every morning.",
+   "options": [
+    {
+     "text": "drinks",
+     "correct": true
+    },
+    {
+     "text": "drink",
+     "why": "Με το «she», το «he» και το «it» το ρήμα παίρνει «s»: «she drinks»."
+    },
+    {
+     "text": "drinking",
+     "why": "Για κάτι που γίνεται κάθε μέρα λέμε «she drinks». Το «drinking» χρειάζεται «is» πριν."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Τι λείπει;",
+   "prompt": "I listen ____ music.",
+   "hint": "Ακούω μουσική.",
+   "say": "I listen to music.",
+   "options": [
+    {
+     "text": "to",
+     "correct": true
+    },
+    {
+     "text": "at",
+     "why": "Μετά το «listen» λέμε πάντα «to»: «listen to music»."
+    },
+    {
+     "text": "for",
+     "why": "Μετά το «listen» λέμε πάντα «to»: «listen to music»."
+    }
+   ]
+  },
+  {
+   "type": "choose",
+   "question": "Πώς λέμε «Δεν μαγειρεύω κάθε μέρα»;",
+   "options": [
+    {
+     "text": "I don't cook every day.",
+     "correct": true
+    },
+    {
+     "text": "I no cook every day.",
+     "why": "Για την άρνηση χρειάζεται το «don't» πριν από το ρήμα: «I don't cook»."
+    },
+    {
+     "text": "I not cook every day.",
+     "why": "Μόνο του το «not» δεν φτάνει. Λέμε «I don't cook»."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "hint": "Τρώω πρωινό στις οκτώ.",
+   "words": [
+    "I",
+    "have",
+    "breakfast",
+    "at",
+    "eight."
+   ],
+   "why": "Για τα γεύματα λέμε «have»: «I have breakfast». Η ώρα μπαίνει στο τέλος.",
+   "mistakes": []
+  }
+ ],
+ "message": {
+  "text": "Πώς είναι η μέρα σου;",
+  "starter": "In the morning I ",
+  "help": [
+   "drink coffee",
+   "read",
+   "cook",
+   "In the evening",
+   "watch television",
+   "and"
+  ]
+ }
+}

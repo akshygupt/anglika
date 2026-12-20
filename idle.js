@@ -22,11 +22,13 @@ function rest(node) {
   draw(node, node.look.mood);
 }
 
-function act(node, mood, move, ms) {
+export function act(node, mood, move, ms) {
   clearInterval(node.timer);
   draw(node, mood, move);
   node.timer = setTimeout(() => rest(node), ms);
 }
+
+export const dance = node => act(node, TRICKS.dance.mood, 'dance', TRICKS.dance.ms);
 
 let recent = [];
 // A different trick each time; none returns until most of the others have been seen.
